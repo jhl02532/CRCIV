@@ -66,7 +66,6 @@
 
     <script src="assets/js/lab_info.js"></script>
     <script src="assets/js/layout.js"></script>
-    <script src="projects_data.js"></script>
 
     <script>
         document.addEventListener('DOMContentLoaded', () => {
@@ -75,8 +74,10 @@
             const tabs = document.querySelectorAll('.filter-tab');
             let currentFilter = 'all';
 
-            try {
-                if (typeof projectsDataRaw !== 'undefined') {
+            fetch('projects_data.json')
+                .then(response => response.json())
+                .then(data => {
+                    const projectsDataRaw = data.items || [];
                     projectsData = projectsDataRaw.sort((a, b) => {
                         const periodA = a.period || '';
                         const periodB = b.period || '';
@@ -84,12 +85,9 @@
                         const dateB = periodB.includes('~') ? periodB.split('~')[1] : periodB;
                         return dateB.localeCompare(dateA);
                     });
-                    
                     updateUI();
-                }
-            } catch (error) {
-                console.error('Error processing projects data:', error);
-            }
+                })
+                .catch(error => console.error('Error fetching projects data:', error));
 
             function isOngoing(period) {
                 if (!period) return false;

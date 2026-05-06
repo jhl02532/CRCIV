@@ -1,0 +1,146 @@
+backend:
+  name: github
+  repo: jhl02532/CRCIV # GitHub 저장소 경로
+  branch: main # 데이터가 저장될 브랜치
+
+media_folder: "assets/img"
+public_folder: "assets/img"
+
+collections:
+  - name: "news_data"
+    label: "언론 보도 및 소식 (News)"
+    files:
+      - file: "news_data.json"
+        label: "뉴스 데이터 관리"
+        name: "news"
+        fields:
+          - label: "뉴스 목록"
+            name: "items"
+            widget: "list"
+            fields:
+              - {label: "고유 ID (숫자)", name: "id", widget: "number"}
+              - {label: "언론사명", name: "source", widget: "string"}
+              - {label: "보도일자 (YYYY.MM.DD)", name: "date", widget: "string"}
+              - {label: "기사 제목", name: "title", widget: "string"}
+              - {label: "기사 요약", name: "summary", widget: "text"}
+              - {label: "기사 링크 URL", name: "link", widget: "string"}
+
+  - name: "blog_data"
+    label: "연구 리뷰 (Blog)"
+    files:
+      - file: "blog_data.json"
+        label: "블로그 데이터 관리"
+        name: "blog"
+        fields:
+          - label: "포스트 목록"
+            name: "items"
+            widget: "list"
+            fields:
+              - {label: "고유 ID", name: "id", widget: "number"}
+              - {label: "URL 슬러그", name: "slug", widget: "string"}
+              - {label: "제목", name: "title", widget: "string"}
+              - {label: "날짜", name: "date", widget: "string"}
+              - {label: "카테고리", name: "category", widget: "string"}
+              - {label: "태그", name: "tags", widget: "list"}
+              - {label: "요약", name: "summary", widget: "text"}
+              - {label: "썸네일 이미지", name: "image", widget: "image", required: false}
+              - {label: "읽는 시간", name: "readTime", widget: "string", required: false}
+              - {label: "포스트 링크", name: "link", widget: "string"}
+
+  - name: "projects_data"
+    label: "연구 과제 (Projects)"
+    files:
+      - file: "projects_data.json"
+        label: "연구 과제 관리"
+        name: "projects"
+        fields:
+          - label: "과제 목록"
+            name: "items"
+            widget: "list"
+            fields:
+              - {label: "책임자 (PI)", name: "pi", widget: "string"}
+              - {label: "지원 기관", name: "agency", widget: "string"}
+              - {label: "과제 구분", name: "category", widget: "string"}
+              - {label: "과제명", name: "title", widget: "string"}
+              - {label: "수행 기간 (예: 2024-01-01~2024-12-31)", name: "period", widget: "string"}
+              - {label: "연구비", name: "funding", widget: "string", required: false}
+
+  - name: "team_data"
+    label: "연구팀 소개 (Team)"
+    files:
+      - file: "team_data.json"
+        label: "연구팀 데이터 관리"
+        name: "team"
+        fields:
+          - label: "연구 책임자 (PI)"
+            name: "pi"
+            widget: "object"
+            fields:
+              - {label: "이름", name: "name", widget: "string"}
+              - {label: "직함", name: "title", widget: "string"}
+              - {label: "역할", name: "role", widget: "string"}
+              - {label: "소속", name: "affiliations", widget: "list"}
+              - {label: "학력", name: "education", widget: "list"}
+              - {label: "경력", name: "experience", widget: "list"}
+              - {label: "관심분야", name: "interests", widget: "list"}
+              - {label: "수상", name: "awards", widget: "list"}
+              - label: "통계 및 대표논문"
+                name: "stats"
+                widget: "object"
+                fields:
+                  - {label: "논문수", name: "publications", widget: "string"}
+                  - {label: "인용수", name: "citations", widget: "string"}
+                  - {label: "대표논문", name: "highlights", widget: "list"}
+              - {label: "사진", name: "image", widget: "image", required: false}
+              - label: "링크"
+                name: "links"
+                widget: "object"
+                fields:
+                  - {label: "이메일", name: "email", widget: "string"}
+                  - {label: "구글스칼라", name: "scholar", widget: "string"}
+                  - {label: "리서치게이트", name: "researchgate", widget: "string"}
+          
+          - label: "박사후 연구원 (Postdocs)"
+            name: "postdocs"
+            widget: "list"
+            fields:
+              - {label: "이름", name: "name", widget: "string"}
+              - {label: "직함", name: "title", widget: "string"}
+              - {label: "소개", name: "bio", widget: "text"}
+              - {label: "대표논문", name: "papers", widget: "list", required: false}
+              
+          - label: "박사과정 (Ph.D)"
+            name: "phd"
+            widget: "list"
+            fields:
+              - {label: "이름", name: "name", widget: "string"}
+              - {label: "직함", name: "title", widget: "string"}
+              - {label: "소개", name: "bio", widget: "text"}
+              - {label: "대표논문", name: "papers", widget: "list", required: false}
+              
+          - label: "석사과정 (Masters)"
+            name: "masters"
+            widget: "list"
+            fields:
+              - {label: "이름", name: "name", widget: "string"}
+              - {label: "직함", name: "title", widget: "string"}
+              - {label: "소개", name: "bio", widget: "text"}
+              - {label: "대표논문", name: "papers", widget: "list", required: false}
+              
+          - label: "연구원 (Researchers)"
+            name: "researchers"
+            widget: "list"
+            fields:
+              - {label: "이름", name: "name", widget: "string"}
+              - {label: "직함", name: "title", widget: "string"}
+              - {label: "소개", name: "bio", widget: "text"}
+              - {label: "사진", name: "image", widget: "image", required: false}
+              
+          - label: "학부연구생 (Undergrads)"
+            name: "undergrads"
+            widget: "list"
+            fields:
+              - {label: "이름", name: "name", widget: "string"}
+              - {label: "직함", name: "title", widget: "string"}
+              - {label: "소개", name: "bio", widget: "text"}
+              - {label: "사진", name: "image", widget: "image", required: false}

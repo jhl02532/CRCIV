@@ -166,7 +166,6 @@
     <!-- Scripts -->
     <script src="assets/js/lab_info.js"></script>
     <script src="assets/js/research_data.js"></script>
-    <script src="news_data.js"></script>
     <script src="assets/js/layout.js"></script>
     <script src="assets/js/main.js"></script>
     
@@ -176,9 +175,10 @@
             const moreBtn = document.getElementById('news-more-btn');
             const PAGE_SIZE = 6;
             let shown = 0;
+            let newsData = [];
 
             function renderNews() {
-                if (!newsContainer || typeof newsData === 'undefined') return;
+                if (!newsContainer || newsData.length === 0) return;
                 
                 const batch = newsData.slice(shown, shown + PAGE_SIZE);
                 batch.forEach(item => {
@@ -207,9 +207,15 @@
                 }
             }
 
-            if (newsContainer && typeof newsData !== 'undefined') {
-                renderNews();
-                moreBtn.addEventListener('click', renderNews);
+            if (newsContainer) {
+                fetch('news_data.json')
+                    .then(response => response.json())
+                    .then(data => {
+                        newsData = data.items || [];
+                        renderNews();
+                        moreBtn.addEventListener('click', renderNews);
+                    })
+                    .catch(error => console.error('Error fetching news data:', error));
             }
         });
     </script>
