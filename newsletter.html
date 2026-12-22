@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsletter | CRCIV</title>
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .nl-hero {
+            background: var(--bg-gray);
+            color: var(--primary-color);
+            padding: 10rem 2rem 5rem;
+            text-align: center;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .nl-hero h1 { font-size: 3rem; font-weight: 800; margin-bottom: 1rem; }
+        .nl-hero .subtitle { color: #475569; max-width: 640px; margin: 0 auto; line-height: 1.6; }
+
+        .nl-wrap { max-width: 1200px; margin: 3rem auto 6rem; padding: 0 2rem; }
+
+        .nl-year { font-size: 1.4rem; font-weight: 800; color: var(--primary-color); margin: 2.5rem 0 1.25rem; }
+        .nl-year:first-child { margin-top: 0; }
+
+        .nl-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 2rem;
+        }
+        .nl-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .nl-card:hover { transform: translateY(-6px); box-shadow: 0 14px 32px rgba(15, 23, 42, 0.12); }
+        .nl-cover { display: block; aspect-ratio: 210 / 297; overflow: hidden; background: #f1f5f9; border-bottom: 1px solid #e2e8f0; }
+        .nl-cover img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+        .nl-body { padding: 1.25rem 1.25rem 1.5rem; display: flex; flex-direction: column; flex-grow: 1; }
+        .nl-meta { font-size: 0.8rem; color: #64748b; margin-bottom: 0.5rem; display: flex; gap: 0.75rem; flex-wrap: wrap; }
+        .nl-issue { font-weight: 700; color: var(--accent-color); }
+        .nl-topic { font-size: 1.1rem; line-height: 1.4; color: #0f172a; margin-bottom: 0.75rem; }
+        .nl-highlights { list-style: none; padding: 0; margin: 0 0 1.25rem; font-size: 0.85rem; color: #475569; flex-grow: 1; }
+        .nl-highlights li { position: relative; padding-left: 0.9rem; margin-bottom: 0.35rem; line-height: 1.45; }
+        .nl-highlights li::before { content: ''; position: absolute; left: 0; top: 0.55em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent-color); }
+        .nl-actions { display: flex; gap: 0.5rem; }
+        .nl-btn {
+            flex: 1; text-align: center; padding: 0.6rem 0.5rem; border-radius: 8px;
+            font-size: 0.85rem; font-weight: 700; border: 1px solid var(--accent-color);
+            color: var(--accent-color); background: white; text-decoration: none;
+        }
+        .nl-btn.primary { background: var(--accent-color); color: white; }
+        .nl-btn:hover { opacity: 0.85; }
+        .nl-empty { text-align: center; color: #64748b; padding: 3rem 0; }
+
+        [data-theme="dark"] .nl-card { background: #1e293b; border-color: #334155; }
+        [data-theme="dark"] .nl-topic { color: #f1f5f9; }
+        [data-theme="dark"] .nl-highlights, [data-theme="dark"] .nl-hero .subtitle { color: #cbd5e1; }
+        [data-theme="dark"] .nl-btn { background: transparent; }
+        [data-theme="dark"] .nl-btn.primary { background: var(--accent-color); }
+
+        @media (max-width: 768px) {
+            .nl-hero { padding: 8rem 1.5rem 3.5rem; }
+            .nl-hero h1 { font-size: 2.2rem; }
+            .nl-grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.25rem; }
+        }
+    </style>
+</head>
+<body>
+    <header></header>
+
+    <section class="nl-hero">
+        <h1>CRCIV MAGAZINE</h1>
+        <p class="subtitle" id="nl-subtitle">매개체감염병연구소가 매달 발행하는 소식지입니다. 감염병 매개체 소식과 연구소의 연구·교류 활동을 전합니다.</p>
+    </section>
+
+    <main class="nl-wrap" id="nl-container"></main>
+
+    <footer></footer>
+
+    <script src="assets/js/lab_info.js"></script>
+    <script src="assets/js/layout.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const isEn = labInfo.currentLang === 'en';
+            const T = isEn
+                ? { sub: 'The monthly newsletter of the Convergence Research Center for Insect Vectors (CRCIV): vector-borne disease news and our research and outreach activities. (Korean only)',
+                    view: 'Read PDF', dl: 'Download', issue: n => `Issue ${n}`, pages: n => `${n} pages`, empty: 'No issues yet.', ym: (y, m) => `${y}.${String(m).padStart(2, '0')}` }
+                : { sub: null, view: 'PDF 보기', dl: '내려받기', issue: n => `${n}호`, pages: n => `${n}쪽`, empty: '등록된 뉴스레터가 없습니다.', ym: (y, m) => `${y}년 ${m}월` };
+            if (T.sub) document.getElementById('nl-subtitle').textContent = T.sub;
+
+            const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+            const container = document.getElementById('nl-container');
+
+            fetch('newsletter_data.json')
+                .then(r => r.json())
+                .then(data => {
+                    const items = (data.items || []).slice().sort((a, b) => b.issue - a.issue);
+                    if (!items.length) { container.innerHTML = `<p class="nl-empty">${T.empty}</p>`; return; }
+
+                    const byYear = {};
+                    items.forEach(it => (byYear[it.year] = byYear[it.year] || []).push(it));
+
+                    container.innerHTML = Object.keys(byYear).sort((a, b) => b - a).map(year => `
+                        <h2 class="nl-year">${year}</h2>
+                        <div class="nl-grid">
+                            ${byYear[year].map(it => {
+                                // Highlights: activity items, skipping the research-team header lines
+                                const hl = (it.sections || []).slice(1)
+                                    .flatMap(s => s.items)
+                                    .filter(x => !/연구팀\s*\(/.test(x))
+                                    .slice(0, 4);
+                                return `
+                                <article class="nl-card">
+                                    <a class="nl-cover" href="${esc(it.file)}" target="_blank" rel="noopener">
+                                        <img src="${esc(it.cover)}" alt="${esc(it.title)} 표지" loading="lazy">
+                                    </a>
+                                    <div class="nl-body">
+                                        <div class="nl-meta">
+                                            <span class="nl-issue">${T.issue(it.issue)}</span>
+                                            <span>${T.ym(it.year, it.month)}</span>
+                                            <span>${T.pages(it.pages)}</span>
+                                        </div>
+                                        <h3 class="nl-topic">${esc(it.topic)}</h3>
+                                        <ul class="nl-highlights">${hl.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+                                        <div class="nl-actions">
+                                            <a class="nl-btn primary" href="${esc(it.file)}" target="_blank" rel="noopener"><i class="far fa-file-pdf"></i> ${T.view}</a>
+                                            <a class="nl-btn" href="${esc(it.file)}" download><i class="fas fa-download"></i> ${T.dl}</a>
+                                        </div>
+                                    </div>
+                                </article>`;
+                            }).join('')}
+                        </div>`).join('');
+                })
+                .catch(err => {
+                    console.error('Error loading newsletter data:', err);
+                    container.innerHTML = `<p class="nl-empty">${T.empty}</p>`;
+                });
+        });
+    </script>
+</body>
+</html>

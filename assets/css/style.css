@@ -164,6 +164,12 @@ nav a {
     font-size: 0.95rem; 
     position: relative;
     padding-bottom: 5px;
+    white-space: nowrap;
+}
+
+@media (min-width: 769px) and (max-width: 1100px) {
+    #main-nav ul { gap: 1.1rem; }
+    nav a { font-size: 0.9rem; }
 }
 
 nav a::after {

@@ -21,6 +21,7 @@ const labInfo = {
             { name: "프로젝트", url: "projects.html" },
             { name: "논문", url: "publications.html" },
             { name: "블로그", url: "blog.html" },
+            { name: "뉴스레터", url: "newsletter.html" },
             { name: "팀원", url: "team.html" },
             { name: "문의", url: "contact.html" }
         ],
@@ -97,6 +98,7 @@ const labInfo = {
             { name: "Projects", url: "projects.html" },
             { name: "Publications", url: "publications.html" },
             { name: "Blog", url: "blog.html" },
+            { name: "Newsletter", url: "newsletter.html" },
             { name: "Team", url: "team.html" },
             { name: "Contact", url: "contact.html" }
         ],

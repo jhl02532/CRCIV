@@ -215,6 +215,19 @@ const publicationsData = [
         "category": "Collaborative"
     },
     {
+        "title": "HIVE: Hierarchical identification in visual entomology for pest recognition",
+        "authors": "Kim, M., Choi, J. H., Park, J., Frunze, O., Kahng, S., Choi, B., Kang, W., & Kwon, H. W.",
+        "year": 2026,
+        "date": "2026-08",
+        "venue": "Ecological Informatics",
+        "doi": "10.1016/j.ecoinf.2026.103911",
+        "labs": [
+            "SNBL",
+            "CRCIV"
+        ],
+        "category": "Biosensors"
+    },
+    {
         "title": "Diet Quality Shapes Metabolic and Immune Transcriptional Responses of Honey Bees Under Acute Heat Stress",
         "authors": "Kim, H., Frunze, O., Han, S. M., Woo, S. O., Jung, J., & Kwon, H.-W.",
         "year": 2026,
@@ -259,6 +272,19 @@ const publicationsData = [
         "date": "2026-06-30",
         "venue": "Journal of Apiculture",
         "doi": "10.17519/apiculture.2026.06.41.2.131",
+        "labs": [
+            "SNBL",
+            "CRCIV"
+        ],
+        "category": "Ecology"
+    },
+    {
+        "title": "Immune-derived biological age as a machine learning predictor of health in the honey bee model",
+        "authors": "Frunze, O., Kim, H., Yun, Y., Woo, S. O., Lee, S.-J., Bae, Y.-S., & Kwon, H.-W.",
+        "year": 2026,
+        "date": "2026-06",
+        "venue": "Ecological Informatics",
+        "doi": "10.1016/j.ecoinf.2026.103797",
         "labs": [
             "SNBL",
             "CRCIV"
@@ -441,6 +467,18 @@ const publicationsData = [
         "category": "Genomics"
     },
     {
+        "title": "Temporal metabolomics of pea seedlings reveals primary and secondary metabolism dynamics under varying light intensity",
+        "authors": "Lee, J. S., Shin, Y.-M., Kim, Y. J., Park, S. U., Ha, S.-H., Lee, H., Ra, J.-E., Kwon, H. W., Seo, W. D., & Kim, J. K.",
+        "year": 2025,
+        "date": "2025-07-11",
+        "venue": "Chemical and Biological Technologies in Agriculture",
+        "doi": "10.1186/s40538-025-00812-z",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
         "title": "Genus Halone Walker (Lepidoptera, Erebidae, Arctiinae) from Cambodia, with two new species and a newly recorded species",
         "authors": "Bayarsaikhan, U., Cha, Y.-B., Kwon, H. W., & Bae, Y.-S.",
         "year": 2025,
@@ -565,6 +603,18 @@ const publicationsData = [
         "category": "Ecology"
     },
     {
+        "title": "Elucidating the interactions of advanced glycation end products with RAGE, employing molecular docking and MD simulation approaches: Implications of potent therapeutic for diabetes and its related complications",
+        "authors": "Hayat, C., Yaseen, M., Ahmad, S., Khalid, K., Alamri, M. A., Khalid, A., Shah, S. Q., Ejiohuo, O., Wadood, A., Maigoro, A. Y., & Kwon, H. W.",
+        "year": 2024,
+        "date": "2024-12",
+        "venue": "Journal of Molecular Liquids",
+        "doi": "10.1016/j.molliq.2024.126467",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
         "title": "Synergistic ROS Reduction Through the Co-Inhibition of BRAF and p38 MAPK Ameliorates Senescence",
         "authors": "Kuk, M. U., Kim, D., Lee, Y. H., Yoon, J. H., Park, J. H., Lee, Y. J., So, B. H., Kim, M., Kwon, H. W., Byun, Y., & Park, J. T.",
         "year": 2024,
@@ -652,6 +702,18 @@ const publicationsData = [
         "category": "Ecology"
     },
     {
+        "title": "Hydrogen‐Bonding Interactions Between Terpolymers Enable Excellent Device Efficiency and Operational Stability of Non‐Halogenated Solvent‐Processed Polymer Solar Cells",
+        "authors": "Arshad, F., Haris, M., Oh, E. S., Ullah, Z., Ryu, D. H., Lee, S., Lee, H. K., Lee, S. K., Kim, T., Kwon, H., Song, C. E., & Shin, W. S.",
+        "year": 2024,
+        "date": "2024-04-05",
+        "venue": "Advanced Functional Materials",
+        "doi": "10.1002/adfm.202402045",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
         "title": "A single mutation in the mosquito (*Aedes aegypti*) olfactory receptor 8 causes loss of function to 1-octen-3-ol",
         "authors": "Frunze, O., Lee, D., Lee, S., & Kwon, H. W.",
         "year": 2024,
@@ -676,6 +738,18 @@ const publicationsData = [
             "CRCIV"
         ],
         "category": "Genomics"
+    },
+    {
+        "title": "An annotated checklist of the Arctiinae of Korea (Lepidoptera: Noctuoidea, Erebidae) with two newly recorded genera",
+        "authors": "Bayarsaikhan, U., Ko, J.-H., Lee, T.-G., Kwon, H. W., & Bae, Y.-S.",
+        "year": 2024,
+        "date": "2024-03",
+        "venue": "Journal of Asia-Pacific Biodiversity",
+        "doi": "10.1016/j.japb.2023.08.002",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "A new species of Siccia (Lepidoptera, Erebidae, Arctiinae) from Vietnam",
@@ -972,6 +1046,18 @@ const publicationsData = [
         ]
     },
     {
+        "title": "Porous Organic Cages",
+        "authors": "Yang, X., Ullah, Z., Stoddart, J. F., & Yavuz, C. T.",
+        "year": 2023,
+        "date": "2023-04-06",
+        "venue": "Chemical Reviews",
+        "doi": "10.1021/acs.chemrev.2c00667",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
         "title": "A novel hybrid promoter capable of continuously producing proteins in high yield",
         "authors": "Lee, H., Song, E. S., Lee, Y. H., Park, J. Y., Kuk, M. U., Kwon, H. W., Roh, H., & Park, J. T.",
         "year": 2023,
@@ -982,6 +1068,18 @@ const publicationsData = [
         "labs": [
             "CRCIV"
         ]
+    },
+    {
+        "title": "Substituent Effect on Ligand‐Centered Electrocatalytic Hydrogen Evolution of Phosphorus Corroles",
+        "authors": "Yang, G., Ullah, Z., Yang, W., Wook Kwon, H., Liang, Z., Zhan, X., Yuan, G., & Liu, H.",
+        "year": 2023,
+        "date": "2023-03-28",
+        "venue": "ChemSusChem",
+        "doi": "10.1002/cssc.202300211",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "One new species and one new record of Nephelomilta Hampson (Lepidoptera, Erebidae, Arctiinae) from Southeast Asia",
@@ -1864,6 +1962,18 @@ const publicationsData = [
         ]
     },
     {
+        "title": "Theoretical model study of adsorbed antimalarial-graphene dimers: doping effects, photophysical parameters, intermolecular interactions, edge adsorption, and SERS",
+        "authors": "Ullah, Z., Sonawane, P. M., Mary, Y. S., Mary, Y. S., Mane, P., Chakraborty, B., & Churchill, D. G.",
+        "year": 2021,
+        "date": "2021-10-19",
+        "venue": "Journal of Biomolecular Structure and Dynamics",
+        "doi": "10.1080/07391102.2021.1990129",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
         "title": "Investigation on Beam Alignment of a Microstrip-Line Butler Matrix and an SIW Butler Matrix for 5G Beamforming Antennas through RF-to-RF Wireless Sensing and 64-QAM Tests",
         "authors": "Jeon, M., Seo, Y., Cho, J., Lee, C., Jang, J., Lee, Y., Kwon, H.-W., & Kahng, S.",
         "year": 2021,
@@ -1971,6 +2081,18 @@ const publicationsData = [
         "labs": [
             "CRCIV"
         ]
+    },
+    {
+        "title": "A Planar Millimeter-Wave Resonator-Array to Sense the Permittivity of COP Film with the 5G Handset Back-Cover",
+        "authors": "Seo, Y., Lee, C., Moon, I., Ota, K., Omote, R., & Kahng, S.",
+        "year": 2021,
+        "date": "2021-06-24",
+        "venue": "Sensors",
+        "doi": "10.3390/s21134316",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "Monitoring Chigger Mites for *Orientia tsutsugamushi* in Field Small Mammals in Hwaseong-si, Gyeonggi-do, Korea, 2019-2020",
@@ -2105,6 +2227,18 @@ const publicationsData = [
         "labs": [
             "CRCIV"
         ]
+    },
+    {
+        "title": "Unscrambling for Subgap Density-of-States in Multilayered MoS2Field Effect Transistors under DC Bias Stress via Optical Charge-Pumping Capacitance-Voltage Spectroscopy",
+        "authors": "Yang, G. W., Seo, S. G., Choi, S., Kim, D. H., & Jin, S. H.",
+        "year": 2021,
+        "date": "2021",
+        "venue": "IEEE Access",
+        "doi": "10.1109/access.2021.3081095",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "A revision of subspecies structure of western honey bee *Apis mellifera*",

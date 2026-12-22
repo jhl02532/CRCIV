@@ -1,0 +1,294 @@
+{
+  "items": [
+    {
+      "issue": 57,
+      "year": 2026,
+      "month": 8,
+      "title": "CRCIV MAGAZINE 57호",
+      "topic": "꿀벌의 새로운 위협, 중국가시응애",
+      "sections": [
+        {
+          "title": "주간 감염병 소식",
+          "items": [
+            "꿀벌의 새로운 위협, 중국가시응애"
+          ]
+        },
+        {
+          "title": "08월 학술행사 및 연구활동",
+          "items": [
+            "감각인지 뇌과학연구팀 (권형욱)",
+            "AMV 2026 기조강연 (태국 파타야)",
+            "SCI 논문게재 – 라오스산 신종 Miltochrista marginipicta 기재",
+            "단백질공학 연구팀 (박준태)",
+            "SCI 논문게재 – KB3409의 미토콘드리아 기능 회복 기전",
+            "대사체학 연구팀 (김재광)",
+            "SCI 논문게재 – 대사체 분석 기반 GM 옥수수 안전성 평가"
+          ]
+        },
+        {
+          "title": "국제교류 및 대외행사",
+          "items": [
+            "카자흐스탄 국제공동연구 – 중국가시응애 대응 기술교류",
+            "러시아 페름 꿀벌 연구 교류",
+            "제42차 한국양봉학회 하계학술대회 및 업무협약식"
+          ]
+        }
+      ],
+      "pages": 13,
+      "file": "newsletter/crciv-magazine-057-2026-08.pdf",
+      "cover": "newsletter/covers/crciv-magazine-057.jpg",
+      "sizeKB": 1381
+    },
+    {
+      "issue": 56,
+      "year": 2026,
+      "month": 7,
+      "title": "CRCIV MAGAZINE 56호",
+      "topic": "폭염과 모기, 더 빨라지는 바이러스 전파",
+      "sections": [
+        {
+          "title": "주간 감염병 소식",
+          "items": [
+            "폭염과 모기, 더 빨라지는 바이러스 전파"
+          ]
+        },
+        {
+          "title": "07월 학술행사 및 연구활동",
+          "items": [
+            "감각인지 뇌과학연구팀 (권형욱)",
+            "SCI 논문게재 – HIVE: AI 해충 인식 대규모 데이터셋",
+            "SCI 논문게재 – 먹이 품질과 꿀벌 폭염 반응 (김현지)",
+            "SCI 논문게재 – 동아시아 등에모기 감각기 형태 (허다름)",
+            "SCI 논문게재 – 한국산 알락나방과 신종 기재 (Ulziijargal)",
+            "농진청 중간보고 · VectorScan 비교 · 초음파 실험",
+            "단백질공학 연구팀 (박준태)",
+            "국내 특허 등록 – ROSA26 BAC 내인성 프로모터",
+            "정보통신공학 연구팀 (강승택)",
+            "ICEE 2026 국제학술대회 조직위원장"
+          ]
+        },
+        {
+          "title": "대외행사",
+          "items": [
+            "캄보디아 해외 봉사활동 (7월 27일)"
+          ]
+        }
+      ],
+      "pages": 10,
+      "file": "newsletter/crciv-magazine-056-2026-07.pdf",
+      "cover": "newsletter/covers/crciv-magazine-056.jpg",
+      "sizeKB": 1014
+    },
+    {
+      "issue": 55,
+      "year": 2026,
+      "month": 6,
+      "title": "CRCIV MAGAZINE 55호",
+      "topic": "장마철, 일본뇌염 매개모기를 조심하세요",
+      "sections": [
+        {
+          "title": "주간 감염병 소식",
+          "items": [
+            "장마철, 일본뇌염 매개모기를 조심하세요"
+          ]
+        },
+        {
+          "title": "06월 교육 및 연구활동",
+          "items": [
+            "매개체 감시 전문가 양성 프로그램 운영",
+            "채집으로 분주한 여름, 현장에서 이어지는 연구 활동"
+          ]
+        }
+      ],
+      "pages": 5,
+      "file": "newsletter/crciv-magazine-055-2026-06.pdf",
+      "cover": "newsletter/covers/crciv-magazine-055.jpg",
+      "sizeKB": 559
+    },
+    {
+      "issue": 54,
+      "year": 2026,
+      "month": 5,
+      "title": "CRCIV MAGAZINE 54호",
+      "topic": "말라리아의 계절, AI로 모기를 감시하다",
+      "sections": [
+        {
+          "title": "주간 감염병 소식",
+          "items": [
+            "말라리아의 계절, AI로 모기를 감시하다"
+          ]
+        },
+        {
+          "title": "05월 학술행사 및 연구활동",
+          "items": [
+            "감각인지 뇌과학연구팀 (권형욱)",
+            "SCI 논문게재 – 면역 유전자 기반 꿀벌 생물학적 나이 예측",
+            "SCI 논문게재 – 여왕벌 페로몬 실시간 감지 바이오센서"
+          ]
+        },
+        {
+          "title": "대외행사",
+          "items": [
+            "제3회 전문가 세미나 – Teerapap Charoenwiriyapap 교수",
+            "제3회 포럼 및 MOU – 한국–잠비아 AI 협력 전략",
+            "제4회 전문가 세미나 – 이수안 교수(세명대)",
+            "스승의 날 행사"
+          ]
+        }
+      ],
+      "pages": 10,
+      "file": "newsletter/crciv-magazine-054-2026-05.pdf",
+      "cover": "newsletter/covers/crciv-magazine-054.jpg",
+      "sizeKB": 734
+    },
+    {
+      "issue": 53,
+      "year": 2026,
+      "month": 4,
+      "title": "CRCIV MAGAZINE 53호",
+      "topic": "꽃이 피면 깨어나는 꿀벌의 적, 꿀벌응애와 바이러스",
+      "sections": [
+        {
+          "title": "주간 감염병 소식",
+          "items": [
+            "꽃이 피면 깨어나는 꿀벌의 적, 꿀벌응애와 바이러스"
+          ]
+        },
+        {
+          "title": "04월 학술행사 및 연구활동",
+          "items": [
+            "감각인지 뇌과학연구팀 (권형욱)",
+            "봄철 개화기 꿀벌 현장조사",
+            "한국응용곤충학회 춘계학술발표회 포스터 발표 (2건)",
+            "9th Molecular Insect Science Conference 포스터 발표",
+            "단백질공학 연구팀 (박준태)",
+            "국내 특허 등록 – 옥사졸 유사체 항노화 조성물",
+            "국내 특허 출원 – 메틸니솔린 3-O-β-글루코사이드",
+            "SCI 논문게재 – 2-methoxystypandrone의 노화 회복 효과",
+            "대사체학 연구팀 (김재광)",
+            "한국대사체학회 우수 포스터상 수상 (김보경)"
+          ]
+        },
+        {
+          "title": "국제교류",
+          "items": [
+            "말레이시아 국립생명공학연구소(NIBM) 방문",
+            "말레이시아 현지 양봉장 현장 채집"
+          ]
+        }
+      ],
+      "pages": 17,
+      "file": "newsletter/crciv-magazine-053-2026-04.pdf",
+      "cover": "newsletter/covers/crciv-magazine-053.jpg",
+      "sizeKB": 1470
+    },
+    {
+      "issue": 52,
+      "year": 2026,
+      "month": 3,
+      "title": "CRCIV MAGAZINE 52호",
+      "topic": "모기 방재의 키, 마이크로 바이옴",
+      "sections": [
+        {
+          "title": "주간 감염병 소식",
+          "items": [
+            "모기 방재의 키, 마이크로 바이옴"
+          ]
+        },
+        {
+          "title": "02월 학술행사 및 연구활동",
+          "items": [
+            "감각인지 뇌과학연구팀 (권형욱)",
+            "SCI 논문게재 (Abdulkadir Yusif Maigoro)",
+            "단백질공학 연구팀 (박준태)",
+            "국내 특허 출원 – 옥사졸 유도체, 노화의 회복효과",
+            "미국 특허 출원 – RMCE 랜딩 패드 개발"
+          ]
+        },
+        {
+          "title": "대외행사",
+          "items": [
+            "방역소독 기술의 혁신을 넘어, 이제는 제도의 마련으로-국회포럼",
+            "제1차 전문가 세미나– 김주현 교수(서울대), 성건묵 교수(충남대)",
+            "제2차 전문가 세미나- 이승재 박사"
+          ]
+        }
+      ],
+      "pages": 13,
+      "file": "newsletter/crciv-magazine-052-2026-03.pdf",
+      "cover": "newsletter/covers/crciv-magazine-052.jpg",
+      "sizeKB": 1221
+    },
+    {
+      "issue": 51,
+      "year": 2026,
+      "month": 2,
+      "title": "CRCIV MAGAZINE 51호",
+      "topic": "토종벌의 위기",
+      "sections": [
+        {
+          "title": "주간 감염병 소식",
+          "items": [
+            "토종벌의 위기"
+          ]
+        },
+        {
+          "title": "02월 학술행사 및 연구활동",
+          "items": [
+            "감각인지 뇌과학연구팀 (권형욱)",
+            "옥신 제초제 잔류물이 꿀벌에 미치는 영향 (학술발표)",
+            "꿀벌의 생리적 노화에 관한 수학적 모델링 (학술발표)",
+            "단백질 공학 연구팀 (박준태)",
+            "항노화 조성물 개발"
+          ]
+        },
+        {
+          "title": "대외행사",
+          "items": [
+            "라오스 AI기반 매개체 감시 및 데이터 수집 현장 조사",
+            "국경 없는 방역 체계 구축: 매개체 감염병 연구소-태국 카세삿 대",
+            "학교 공동 협력",
+            "AI 기반 매개체 제어 기술, 잠비아와의 협력으로 전 세계 확산"
+          ]
+        }
+      ],
+      "pages": 10,
+      "file": "newsletter/crciv-magazine-051-2026-02.pdf",
+      "cover": "newsletter/covers/crciv-magazine-051.jpg",
+      "sizeKB": 969
+    },
+    {
+      "issue": 50,
+      "year": 2026,
+      "month": 1,
+      "title": "CRCIV MAGAZINE 50호",
+      "topic": "일벌들을 찾아서",
+      "sections": [
+        {
+          "title": "주간 감염병 소식",
+          "items": [
+            "일벌들을 찾아서"
+          ]
+        },
+        {
+          "title": "02월 학술행사 및 연구활동",
+          "items": [
+            "감각인지 뇌과학연구팀 (권형욱)",
+            "SCI 논문 게재"
+          ]
+        },
+        {
+          "title": "대외행사",
+          "items": [
+            "PAG 학회참가",
+            "태국 AI 기반 매개체 감시 시스템 실증 시험"
+          ]
+        }
+      ],
+      "pages": 7,
+      "file": "newsletter/crciv-magazine-050-2026-01.pdf",
+      "cover": "newsletter/covers/crciv-magazine-050.jpg",
+      "sizeKB": 677
+    }
+  ]
+}
