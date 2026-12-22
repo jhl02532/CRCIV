@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- 화면을 그리기 전에 테마·언어를 적용해 깜박임을 막습니다 -->
-    <script>(function(){try{var d=document.documentElement,t=localStorage.getItem('theme'),l=localStorage.getItem('lang');if(t)d.setAttribute('data-theme',t);if(l==='en'){d.lang='en';d.classList.add('i18n-pending');setTimeout(function(){d.classList.remove('i18n-pending')},2000);}}catch(e){}})();</script>
+    <script>(function(){try{var d=document.documentElement,t=localStorage.getItem('theme'),q=(location.search.match(/[?&]lang=(en|ko)(?:&|$)/)||[])[1],l=q||localStorage.getItem('lang');if(q)localStorage.setItem('lang',q);if(t)d.setAttribute('data-theme',t);if(l==='en'){d.lang='en';d.classList.add('i18n-pending');setTimeout(function(){d.classList.remove('i18n-pending')},2000);}}catch(e){}})();</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap">
@@ -15,6 +15,17 @@
     <meta property="og:title" content="CRCIV | Convergence Research Center for Insect Vector">
     <meta property="og:description" content="곤충 매개 감염병 해결을 위한 차세대 연구 기관. 곤충 감각생리, 벡터 제어, 비교 게노믹스 융합 연구.">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jhl02532.github.io/CRCIV/">
+    <meta property="og:image" content="https://jhl02532.github.io/CRCIV/assets/img/og_image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="CRCIV">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="alternate" hreflang="ko" href="https://jhl02532.github.io/CRCIV/">
+    <link rel="alternate" hreflang="en" href="https://jhl02532.github.io/CRCIV/?lang=en">
+    <link rel="alternate" hreflang="x-default" href="https://jhl02532.github.io/CRCIV/">
 
     <!-- Styles -->
     <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
@@ -190,7 +201,13 @@
             let shown = 0;
             let newsData = [];
 
-            const safeUrl = url => /^https?:\/\//i.test(String(url || '')) ? url : '#';
+            // http(s) 주소와 사이트 내부 상대경로만 허용 (javascript: 등 차단)
+            const safeUrl = url => {
+                const u = String(url || '').trim();
+                if (/^https?:\/\//i.test(u)) return u;
+                if (u && !/^[a-z][a-z0-9+.-]*:/i.test(u) && !u.startsWith('//')) return u;
+                return '#';
+            };
 
             function hideMore() {
                 if (moreBtn) moreBtn.style.display = 'none';
@@ -213,7 +230,7 @@
                             <span class="news-source"><i class="far fa-newspaper" aria-hidden="true"></i> ${escapeHtml(L(item, 'source'))}</span>
                             <span class="news-date">${escapeHtml(item.date)}</span>
                         </div>
-                        <a href="${escapeHtml(safeUrl(item.link))}" target="_blank" rel="noopener" class="news-title">
+                        <a href="${escapeHtml(safeUrl(L(item, 'link')))}" target="_blank" rel="noopener" class="news-title">
                             <h3>${escapeHtml(L(item, 'title'))}</h3>
                         </a>
                         <p class="news-summary">${escapeHtml(L(item, 'summary'))}</p>

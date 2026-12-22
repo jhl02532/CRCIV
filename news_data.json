@@ -2,6 +2,198 @@
   "items": [
     {
       "id": 1,
+      "source": "CRCIV MAGAZINE 60호",
+      "source_en": "CRCIV MAGAZINE No. 60",
+      "date": "2026.11",
+      "title": "이정현 연구원, 생명과학기술대학 바이오 페스티벌 포스터 장려상 수상",
+      "title_en": "Jeong-Hyeon Lee Receives Poster Encouragement Award at the Bio Festival",
+      "summary": "한국 재래꿀벌의 염색체 수준 참조 유전체와 442개체 전장 유전체 분석으로 대륙 계통 유입을 밝힌 연구로 포스터 장려상을 받았습니다.",
+      "summary_en": "The poster, which used a chromosome-level reference genome and whole-genome data from 442 individuals to reveal continental introgression in the Korean native honey bee, received an Encouragement Award.",
+      "link": "newsletter/crciv-magazine-060-2026-11.pdf",
+      "link_en": "newsletter-issue.html?issue=60"
+    },
+    {
+      "id": 2,
+      "source": "CRCIV MAGAZINE 59호",
+      "source_en": "CRCIV MAGAZINE No. 59",
+      "date": "2026.10.19",
+      "title": "이집트 One World, One Health 국제학술대회 참가",
+      "title_en": "CRCIV Joins the One World, One Health International Conference in Egypt",
+      "summary": "10월 19~21일 이집트 바드르대학교(BUC) 수의과대학 국제학술대회에 참가해 원헬스 관점의 매개체 감염병 국제 협력 방향을 모색했습니다.",
+      "summary_en": "From October 19 to 21, CRCIV took part in the 3rd BUC Faculty of Veterinary Medicine International Conference in Egypt, exploring international cooperation on vector-borne diseases from a One Health perspective.",
+      "link": "newsletter/crciv-magazine-059-2026-10.pdf",
+      "link_en": "newsletter-issue.html?issue=59"
+    },
+    {
+      "id": 3,
+      "source": "CRCIV MAGAZINE 59호",
+      "source_en": "CRCIV MAGAZINE No. 59",
+      "date": "2026.10.12",
+      "title": "기상이변 대응 꿀벌보호 다부처 공동연구 성과공유 심포지엄",
+      "title_en": "Outcome-Sharing Symposium on Protecting Honey Bees from Extreme Weather",
+      "summary": "제47차 전국 양봉인의 날과 함께 열린 심포지엄에서 5개 기관의 4년간 연구 성과가 공유되었고, 한국양봉학회장인 권형욱 교수가 축사를 했습니다.",
+      "summary_en": "Held alongside the 47th National Beekeepers’ Day, the symposium shared four years of results from five institutions; Prof. Hyung Wook Kwon, President of the Apicultural Society of Korea, gave congratulatory remarks.",
+      "link": "newsletter/crciv-magazine-059-2026-10.pdf",
+      "link_en": "newsletter-issue.html?issue=59"
+    },
+    {
+      "id": 4,
+      "source": "CRCIV MAGAZINE 58호",
+      "source_en": "CRCIV MAGAZINE No. 58",
+      "date": "2026.09",
+      "title": "「꿀벌과 양봉 과학 국제 백과사전」 다국어 기초판 발간",
+      "title_en": "Multilingual Foundation Edition of the International Encyclopedia of Honey Bee Science and Beekeeping Published",
+      "summary": "꿀벌 과학과 양봉 분야 주요 용어를 한국어·영어·중국어·러시아어로 정리한 백과사전을 권형욱 교수 편집위원장으로 발간했습니다.",
+      "summary_en": "Edited by Prof. Hyung Wook Kwon as Editor-in-Chief, the encyclopedia compiles key terms in honey bee science and beekeeping in Korean, English, Chinese and Russian.",
+      "link": "newsletter/crciv-magazine-058-2026-09.pdf",
+      "link_en": "newsletter-issue.html?issue=58"
+    },
+    {
+      "id": 5,
+      "source": "CRCIV MAGAZINE 57호",
+      "source_en": "CRCIV MAGAZINE No. 57",
+      "date": "2026.08.27",
+      "title": "제42차 한국양봉학회 하계학술대회 공동 주관 및 업무협약",
+      "title_en": "CRCIV Co-organizes the 42nd Summer Conference of the Apicultural Society of Korea",
+      "summary": "8월 27~28일 인천대학교에서 하계학술대회를 공동 주관했으며, 한국양봉학회와 한국꿀벌수의사회가 꿀벌 건강 증진을 위한 업무협약을 맺었습니다.",
+      "summary_en": "CRCIV co-organized the conference at Incheon National University on August 27–28, where the Apicultural Society of Korea and the Korean Bee Veterinary Association signed an MOU on honey bee health.",
+      "link": "newsletter/crciv-magazine-057-2026-08.pdf",
+      "link_en": "newsletter-issue.html?issue=57"
+    },
+    {
+      "id": 6,
+      "source": "CRCIV MAGAZINE 57호",
+      "source_en": "CRCIV MAGAZINE No. 57",
+      "date": "2026.08.13",
+      "title": "카자흐스탄 국제공동연구 – 중국가시응애 대응 기술교류",
+      "title_en": "Joint Research in Kazakhstan on Tropilaelaps Mite Monitoring",
+      "summary": "김현지 박사와 Olga Frunze 박사가 알마티의 카자흐 축산·사료생산 연구소를 방문해 중국가시응애 모니터링·동정 기술을 익히고 화분대체사료를 함께 평가했습니다.",
+      "summary_en": "Dr. Hyunjee Kim and Dr. Olga Frunze visited the Kazakh Research Institute of Livestock and Fodder Production in Almaty to learn Tropilaelaps mite monitoring and to jointly evaluate a pollen substitute diet.",
+      "link": "newsletter/crciv-magazine-057-2026-08.pdf",
+      "link_en": "newsletter-issue.html?issue=57"
+    },
+    {
+      "id": 7,
+      "source": "CRCIV MAGAZINE 57호",
+      "source_en": "CRCIV MAGAZINE No. 57",
+      "date": "2026.08.06",
+      "title": "권형욱 교수, AMV 2026 국제학술대회 기조강연",
+      "title_en": "Prof. Hyung Wook Kwon Delivers Keynote at AMV 2026",
+      "summary": "태국 파타야에서 열린 AMV 2026에서 첫 기조강연자로 나서 AI 기반 모기 감시와 근거 기반 방제 전략을 발표했습니다.",
+      "summary_en": "As the first keynote speaker at AMV 2026 in Pattaya, Thailand, Prof. Kwon presented AI-powered mosquito surveillance and evidence-based vector control.",
+      "link": "newsletter/crciv-magazine-057-2026-08.pdf",
+      "link_en": "newsletter-issue.html?issue=57"
+    },
+    {
+      "id": 8,
+      "source": "CRCIV MAGAZINE 56호",
+      "source_en": "CRCIV MAGAZINE No. 56",
+      "date": "2026.07.27",
+      "title": "연구소 구성원 캄보디아 해외 봉사활동",
+      "title_en": "CRCIV Members Volunteer in Cambodia",
+      "summary": "연구소 구성원들이 캄보디아를 방문해 해외 봉사활동을 하며 나눔을 실천하고 국제적 시각을 넓혔습니다.",
+      "summary_en": "Members of the center visited Cambodia for overseas volunteer work, sharing with the local community and broadening their global perspective.",
+      "link": "newsletter/crciv-magazine-056-2026-07.pdf",
+      "link_en": "newsletter-issue.html?issue=56"
+    },
+    {
+      "id": 9,
+      "source": "CRCIV MAGAZINE 56호",
+      "source_en": "CRCIV MAGAZINE No. 56",
+      "date": "2026.07.05",
+      "title": "강승택 교수, ICEE 2026 국제학술대회 조직위원장",
+      "title_en": "Prof. Sungtek Kahng Chairs the ICEE 2026 Organizing Committee",
+      "summary": "중점연구소 구성원인 정보통신공학과 강승택 교수가 7월 5~9일 서울에서 열린 ICEE 2026을 조직위원장으로 이끌었습니다.",
+      "summary_en": "Prof. Sungtek Kahng of the Department of Information and Telecommunication Engineering led ICEE 2026, held in Seoul on July 5–9, as Organizing Committee Chair.",
+      "link": "newsletter/crciv-magazine-056-2026-07.pdf",
+      "link_en": "newsletter-issue.html?issue=56"
+    },
+    {
+      "id": 10,
+      "source": "CRCIV MAGAZINE 55호",
+      "source_en": "CRCIV MAGAZINE No. 55",
+      "date": "2026.06",
+      "title": "매개체 감시 전문가 양성 프로그램 운영",
+      "title_en": "Vector Surveillance Specialist Training Program",
+      "summary": "매개체 감시 이론 강의와 현미경 관찰·동정 실습으로 구성된 전문가 양성 프로그램을 운영했습니다.",
+      "summary_en": "CRCIV ran a training program combining lectures on vector surveillance with hands-on microscope identification of insect specimens.",
+      "link": "newsletter/crciv-magazine-055-2026-06.pdf",
+      "link_en": "newsletter-issue.html?issue=55"
+    },
+    {
+      "id": 11,
+      "source": "CRCIV MAGAZINE 54호",
+      "source_en": "CRCIV MAGAZINE No. 54",
+      "date": "2026.05.08",
+      "title": "한국–잠비아 말라리아 대응 AI 협력 포럼 개최",
+      "title_en": "Korea–Zambia AI Collaboration Forum on Malaria Control",
+      "summary": "주한 잠비아 대사관과 함께 포럼을 열고 VectorScan 시범사업 등 AI 기반 매개체 감시 기술의 잠비아 적용과 공동연구 협약을 논의했습니다.",
+      "summary_en": "Together with the Embassy of Zambia, CRCIV held a forum on applying AI-based vector surveillance, including the VectorScan pilot project, to malaria control in Zambia and discussed a research agreement.",
+      "link": "newsletter/crciv-magazine-054-2026-05.pdf",
+      "link_en": "newsletter-issue.html?issue=54"
+    },
+    {
+      "id": 12,
+      "source": "CRCIV MAGAZINE 53호",
+      "source_en": "CRCIV MAGAZINE No. 53",
+      "date": "2026.04",
+      "title": "말레이시아 국립생명공학연구소(NIBM) 방문, 아시아 꿀벌 공동연구 논의",
+      "title_en": "Visit to NIBM Malaysia for Joint Research on Asian Honey Bees",
+      "summary": "말레이시아 NIBM과 MGVI를 방문해 동양종꿀벌 개체군 비교 공동연구를 논의하고 현지 양봉장에서 시료를 채집했습니다.",
+      "summary_en": "The team visited NIBM and MGVI in Malaysia to discuss comparative research on Apis cerana populations and collected samples at a local apiary.",
+      "link": "newsletter/crciv-magazine-053-2026-04.pdf",
+      "link_en": "newsletter-issue.html?issue=53"
+    },
+    {
+      "id": 13,
+      "source": "CRCIV MAGAZINE 53호",
+      "source_en": "CRCIV MAGAZINE No. 53",
+      "date": "2026.04",
+      "title": "김보경 연구원, 한국대사체학회 우수 포스터상 수상",
+      "title_en": "Bokyung Kim Wins Excellent Poster Award from the Korean Society for Metabolomics",
+      "summary": "비표적 대사체학으로 유전자변형 옥수수의 안전성과 품질을 함께 평가하는 분석법을 발표해 우수 포스터상을 받았습니다.",
+      "summary_en": "Her poster presented a workflow that uses untargeted metabolomics to evaluate both the safety and quality of genetically modified maize.",
+      "link": "newsletter/crciv-magazine-053-2026-04.pdf",
+      "link_en": "newsletter-issue.html?issue=53"
+    },
+    {
+      "id": 14,
+      "source": "CRCIV MAGAZINE 52호",
+      "source_en": "CRCIV MAGAZINE No. 52",
+      "date": "2026.03.13",
+      "title": "국회 포럼 – 방역소독 기술 혁신을 넘어 제도 마련으로",
+      "title_en": "National Assembly Forum on an Institutional Framework for Disinfection",
+      "summary": "한국방역학회와 연구소가 공동 주최한 국회 포럼에서 권형욱 교수가 기후 위기와 감염병 시대 정부·대학의 역할을 발표했습니다.",
+      "summary_en": "At a National Assembly forum co-hosted by the Korea Society of Quarantine and CRCIV, Prof. Kwon spoke on the role of government and universities amid the climate crisis and infectious disease risks.",
+      "link": "newsletter/crciv-magazine-052-2026-03.pdf",
+      "link_en": "newsletter-issue.html?issue=52"
+    },
+    {
+      "id": 15,
+      "source": "CRCIV MAGAZINE 51호",
+      "source_en": "CRCIV MAGAZINE No. 51",
+      "date": "2026.02",
+      "title": "태국 카세삿대학교와 매개체 감시 협력",
+      "title_en": "Cooperation with Kasetsart University, Thailand, on Vector Surveillance",
+      "summary": "카세삿대학교를 방문해 열대 환경의 매개체 서식 분포와 현지 방역 체계를 공유하며 동남아 감염병 감시망 구축의 첫걸음을 내디뎠습니다.",
+      "summary_en": "CRCIV visited Kasetsart University to share data on vector habitats and local disease control in Thailand, a first step toward a Southeast Asian surveillance network.",
+      "link": "newsletter/crciv-magazine-051-2026-02.pdf",
+      "link_en": "newsletter-issue.html?issue=51"
+    },
+    {
+      "id": 16,
+      "source": "CRCIV MAGAZINE 50호",
+      "source_en": "CRCIV MAGAZINE No. 50",
+      "date": "2026.01.18",
+      "title": "태국에서 AI 기반 매개체 감시 시스템 현장 실증",
+      "title_en": "Field Validation of the AI-Based Vector Surveillance System in Thailand",
+      "summary": "1월 18~31일 태국 현지에 AI 매개체 포집 장비와 분석 시스템을 설치해 운용 안정성과 현장 적용 가능성을 검증했습니다.",
+      "summary_en": "From January 18 to 31, CRCIV deployed its AI-based trapping devices and analysis system in Thailand to verify operational stability and field applicability.",
+      "link": "newsletter/crciv-magazine-050-2026-01.pdf",
+      "link_en": "newsletter-issue.html?issue=50"
+    },
+    {
+      "id": 17,
       "source": "천지일보",
       "source_en": "Cheonji Ilbo",
       "date": "2025.12.05",
@@ -12,7 +204,7 @@
       "link": "https://www.newscj.com/news/articleView.html?idxno=3348333"
     },
     {
-      "id": 2,
+      "id": 18,
       "source": "베리타스알파",
       "source_en": "Veritas Alpha",
       "date": "2025.12.04",
@@ -23,7 +215,7 @@
       "link": "https://www.veritas-a.com/news/articleView.html?idxno=587426"
     },
     {
-      "id": 3,
+      "id": 19,
       "source": "환경포커스",
       "source_en": "Environment Focus",
       "date": "2025.10.29",
@@ -34,7 +226,7 @@
       "link": "https://www.ecofocus.co.kr/news/article.html?no=71760"
     },
     {
-      "id": 4,
+      "id": 20,
       "source": "중앙일보",
       "source_en": "JoongAng Ilbo",
       "date": "2025.07.31",
@@ -45,7 +237,7 @@
       "link": "https://www.joongang.co.kr/article/25355829"
     },
     {
-      "id": 5,
+      "id": 21,
       "source": "한국대학신문",
       "source_en": "Korea University Newspaper (UNN)",
       "date": "2025.07.30",
@@ -56,7 +248,7 @@
       "link": "https://news.unn.net/news/articleView.html?idxno=581956"
     },
     {
-      "id": 6,
+      "id": 22,
       "source": "일간투데이",
       "source_en": "Daily Today",
       "date": "2025.06.09",
@@ -67,7 +259,7 @@
       "link": "https://www.dtoday.co.kr/news/articleView.html?idxno=712603"
     },
     {
-      "id": 7,
+      "id": 23,
       "source": "한국대학신문",
       "source_en": "Korea University Newspaper (UNN)",
       "date": "2025.04.21",
@@ -78,7 +270,7 @@
       "link": "https://news.unn.net/news/articleView.html?idxno=577902"
     },
     {
-      "id": 8,
+      "id": 24,
       "source": "농민신문",
       "source_en": "Nongmin Shinmun",
       "date": "2025.04.20",
@@ -89,7 +281,7 @@
       "link": "https://www.nongmin.com/article/20250420500008"
     },
     {
-      "id": 9,
+      "id": 25,
       "source": "뉴스투데이",
       "source_en": "News2Day",
       "date": "2024.09.11",
@@ -100,7 +292,7 @@
       "link": "https://www.news2day.co.kr/article/20240909500223"
     },
     {
-      "id": 10,
+      "id": 26,
       "source": "인천일보",
       "source_en": "Incheon Ilbo",
       "date": "2024.09.23",
@@ -111,7 +303,7 @@
       "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1264421"
     },
     {
-      "id": 11,
+      "id": 27,
       "source": "대학저널",
       "source_en": "University Journal",
       "date": "2024.06.14",
@@ -122,7 +314,7 @@
       "link": "https://m.dhnews.co.kr/news/view/1065598781161294"
     },
     {
-      "id": 12,
+      "id": 28,
       "source": "대학저널",
       "source_en": "University Journal",
       "date": "2024.02.02",
@@ -133,7 +325,7 @@
       "link": "https://m.dhnews.co.kr/news/view/1065582371120281"
     },
     {
-      "id": 13,
+      "id": 29,
       "source": "메디포뉴스",
       "source_en": "Medifonews",
       "date": "2024.03.12",
@@ -144,7 +336,7 @@
       "link": "https://www.medifonews.com/news/article.html?no=188727"
     },
     {
-      "id": 14,
+      "id": 30,
       "source": "서울일보",
       "source_en": "Seoul Ilbo",
       "date": "2023.12.13",
@@ -155,7 +347,7 @@
       "link": "http://www.seoulilbo.com/news/articleView.html?idxno=650463"
     },
     {
-      "id": 15,
+      "id": 31,
       "source": "대한경제",
       "source_en": "Daehan Kyungje",
       "date": "2023.06.14",
@@ -166,7 +358,7 @@
       "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202306140937074040528"
     },
     {
-      "id": 16,
+      "id": 32,
       "source": "경인신문",
       "source_en": "Kyeongin Shinmun",
       "date": "2023.06.02",
@@ -177,7 +369,7 @@
       "link": "https://www.asn24.com/news/articleView.html?idxno=280733"
     },
     {
-      "id": 17,
+      "id": 33,
       "source": "전국매일신문",
       "source_en": "Jeonguk Maeil Shinmun",
       "date": "2023.05.11",
@@ -188,7 +380,7 @@
       "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=956521"
     },
     {
-      "id": 18,
+      "id": 34,
       "source": "한국대학신문",
       "source_en": "Korea University Newspaper (UNN)",
       "date": "2023.04.06",
@@ -199,7 +391,7 @@
       "link": "https://news.unn.net/news/articleView.html?idxno=544628"
     },
     {
-      "id": 19,
+      "id": 35,
       "source": "서울일보",
       "source_en": "Seoul Ilbo",
       "date": "2023.06.28",
@@ -210,7 +402,7 @@
       "link": "http://www.seoulilbo.com/news/articleView.html?idxno=618674"
     },
     {
-      "id": 20,
+      "id": 36,
       "source": "서울경제",
       "source_en": "Seoul Economic Daily",
       "date": "2022.07.01",
@@ -221,7 +413,7 @@
       "link": "https://www.sedaily.com/NewsView/263BWFRRKJ"
     },
     {
-      "id": 21,
+      "id": 37,
       "source": "한국대학신문",
       "source_en": "Korea University Newspaper (UNN)",
       "date": "2022.07.01",
@@ -232,7 +424,7 @@
       "link": "https://news.unn.net/news/articleView.html?idxno=530448"
     },
     {
-      "id": 22,
+      "id": 38,
       "source": "매일일보",
       "source_en": "Maeil Ilbo",
       "date": "2022.06.20",
@@ -243,7 +435,7 @@
       "link": "https://www.m-i.kr/news/articleView.html?idxno=381362"
     },
     {
-      "id": 23,
+      "id": 39,
       "source": "YTN",
       "source_en": "YTN",
       "date": "2022.05.20",
@@ -254,7 +446,7 @@
       "link": "https://www.ytn.co.kr/_ln/0103_202205201141196861"
     },
     {
-      "id": 24,
+      "id": 40,
       "source": "의학신문",
       "source_en": "Bosa (Medical Newspaper)",
       "date": "2022.04.14",
@@ -265,7 +457,7 @@
       "link": "http://www.bosa.co.kr/news/articleView.html?idxno=2171545"
     },
     {
-      "id": 25,
+      "id": 41,
       "source": "인천투데이",
       "source_en": "Incheon Today",
       "date": "2021.11.08",
@@ -276,7 +468,7 @@
       "link": "https://www.incheontoday.com/news/articleView.html?idxno=212766"
     },
     {
-      "id": 26,
+      "id": 42,
       "source": "뉴스프리존",
       "source_en": "Newsfreezone",
       "date": "2020.09.25",
@@ -287,7 +479,7 @@
       "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=262866"
     },
     {
-      "id": 27,
+      "id": 43,
       "source": "경인일보",
       "source_en": "Kyeongin Ilbo",
       "date": "2020.06.11",
@@ -298,7 +490,7 @@
       "link": "https://www.kyeongin.com/view.php?key=20200611010002842"
     },
     {
-      "id": 28,
+      "id": 44,
       "source": "한국대학신문",
       "source_en": "Korea University Newspaper (UNN)",
       "date": "2019.02.18",
@@ -309,7 +501,7 @@
       "link": "https://news.unn.net/news/articleView.html?idxno=207369"
     },
     {
-      "id": 29,
+      "id": 45,
       "source": "미디어인천신문",
       "source_en": "Media Incheon",
       "date": "2018.11.30",
@@ -320,7 +512,7 @@
       "link": "http://www.mediaic.co.kr/news/articleView.html?idxno=34084"
     },
     {
-      "id": 30,
+      "id": 46,
       "source": "인천투데이",
       "source_en": "Incheon Today",
       "date": "2017.02.15",

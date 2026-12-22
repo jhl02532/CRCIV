@@ -3,8 +3,19 @@
  * Centralized data source for consistent display across all pages.
  * Supports Multi-language (KR/EN)
  */
+// 언어: 주소의 ?lang=en|ko 가 있으면 우선하고, 없으면 마지막으로 고른 언어를 따른다
+function detectLang() {
+    const m = location.search.match(/[?&]lang=(en|ko)(?:&|$)/);
+    try {
+        if (m) localStorage.setItem('lang', m[1]);
+        return (m ? m[1] : localStorage.getItem('lang')) === 'en' ? 'en' : 'ko';
+    } catch (e) {
+        return m && m[1] === 'en' ? 'en' : 'ko';
+    }
+}
+
 const labInfo = {
-    currentLang: (localStorage.getItem('lang') === 'en') ? 'en' : 'ko',
+    currentLang: detectLang(),
     
     ko: {
         name: "Convergence Research Center for Insect Vector",
@@ -224,8 +235,13 @@ function formatItalic(value) {
 // Global language switcher function
 function switchLanguage() {
     const newLang = labInfo.currentLang === 'ko' ? 'en' : 'ko';
-    localStorage.setItem('lang', newLang);
-    location.reload();
+    try { localStorage.setItem('lang', newLang); } catch (e) {}
+    // 영어는 ?lang=en 을 주소에 남겨 그대로 공유할 수 있게 하고, 한국어는 기본 주소로 돌아간다
+    const url = new URL(location.href);
+    if (newLang === 'en') url.searchParams.set('lang', 'en');
+    else url.searchParams.delete('lang');
+    if (url.toString() === location.href) location.reload();
+    else location.href = url.toString();
 }
 
 if (typeof module !== 'undefined') {

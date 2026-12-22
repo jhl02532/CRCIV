@@ -1,43 +1,186 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://jhl02532.github.io/CRCIV/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jhl02532.github.io/CRCIV/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhl02532.github.io/CRCIV/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhl02532.github.io/CRCIV/"/>
     <lastmod>2026-12-22</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://jhl02532.github.io/CRCIV/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jhl02532.github.io/CRCIV/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhl02532.github.io/CRCIV/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhl02532.github.io/CRCIV/"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://jhl02532.github.io/CRCIV/research.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jhl02532.github.io/CRCIV/research.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhl02532.github.io/CRCIV/research.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhl02532.github.io/CRCIV/research.html"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jhl02532.github.io/CRCIV/research.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jhl02532.github.io/CRCIV/research.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhl02532.github.io/CRCIV/research.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhl02532.github.io/CRCIV/research.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jhl02532.github.io/CRCIV/projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jhl02532.github.io/CRCIV/projects.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhl02532.github.io/CRCIV/projects.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhl02532.github.io/CRCIV/projects.html"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jhl02532.github.io/CRCIV/projects.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jhl02532.github.io/CRCIV/projects.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhl02532.github.io/CRCIV/projects.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhl02532.github.io/CRCIV/projects.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jhl02532.github.io/CRCIV/publications.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jhl02532.github.io/CRCIV/publications.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhl02532.github.io/CRCIV/publications.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhl02532.github.io/CRCIV/publications.html"/>
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jhl02532.github.io/CRCIV/publications.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jhl02532.github.io/CRCIV/publications.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhl02532.github.io/CRCIV/publications.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhl02532.github.io/CRCIV/publications.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jhl02532.github.io/CRCIV/blog.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jhl02532.github.io/CRCIV/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhl02532.github.io/CRCIV/blog.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhl02532.github.io/CRCIV/blog.html"/>
     <lastmod>2026-12-22</lastmod>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jhl02532.github.io/CRCIV/blog.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jhl02532.github.io/CRCIV/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhl02532.github.io/CRCIV/blog.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhl02532.github.io/CRCIV/blog.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jhl02532.github.io/CRCIV/newsletter.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jhl02532.github.io/CRCIV/newsletter.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhl02532.github.io/CRCIV/newsletter.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhl02532.github.io/CRCIV/newsletter.html"/>
     <lastmod>2026-12-22</lastmod>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jhl02532.github.io/CRCIV/newsletter.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jhl02532.github.io/CRCIV/newsletter.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhl02532.github.io/CRCIV/newsletter.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhl02532.github.io/CRCIV/newsletter.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jhl02532.github.io/CRCIV/team.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jhl02532.github.io/CRCIV/team.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhl02532.github.io/CRCIV/team.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhl02532.github.io/CRCIV/team.html"/>
     <lastmod>2026-12-22</lastmod>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jhl02532.github.io/CRCIV/team.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jhl02532.github.io/CRCIV/team.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhl02532.github.io/CRCIV/team.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhl02532.github.io/CRCIV/team.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jhl02532.github.io/CRCIV/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jhl02532.github.io/CRCIV/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhl02532.github.io/CRCIV/contact.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhl02532.github.io/CRCIV/contact.html"/>
     <lastmod>2026-12-22</lastmod>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://jhl02532.github.io/CRCIV/contact.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jhl02532.github.io/CRCIV/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhl02532.github.io/CRCIV/contact.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhl02532.github.io/CRCIV/contact.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jhl02532.github.io/CRCIV/newsletter-issue.html?issue=60&amp;lang=en</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jhl02532.github.io/CRCIV/newsletter-issue.html?issue=59&amp;lang=en</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jhl02532.github.io/CRCIV/newsletter-issue.html?issue=58&amp;lang=en</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jhl02532.github.io/CRCIV/newsletter-issue.html?issue=57&amp;lang=en</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jhl02532.github.io/CRCIV/newsletter-issue.html?issue=56&amp;lang=en</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jhl02532.github.io/CRCIV/newsletter-issue.html?issue=55&amp;lang=en</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jhl02532.github.io/CRCIV/newsletter-issue.html?issue=54&amp;lang=en</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jhl02532.github.io/CRCIV/newsletter-issue.html?issue=53&amp;lang=en</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jhl02532.github.io/CRCIV/newsletter-issue.html?issue=52&amp;lang=en</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jhl02532.github.io/CRCIV/newsletter-issue.html?issue=51&amp;lang=en</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jhl02532.github.io/CRCIV/newsletter-issue.html?issue=50&amp;lang=en</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.5</priority>
   </url>
 </urlset>
