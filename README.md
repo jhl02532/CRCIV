@@ -69,6 +69,7 @@ CRCIV의 공식 홈페이지입니다. 곤충 감각생리, 질병 매개체 제
 논문 목록은 `assets/js/publications_data.js`에 있습니다.
 
 - `labs`: `SNBL`(연구실 논문), `CRCIV`(연구소 대학중점연구소 실적). 연구소 참여 연구자의 논문은 `CRCIV`만 붙입니다.
+- `date`: 게재일(`YYYY-MM-DD`, 온라인 게재일 우선). 논문 페이지는 연도 → 게재일 순으로 최신 논문이 위에 오도록 정렬합니다.
 - `category`: `Sensory`, `Vector Control`, `Genomics`, `Biosensors`, `Ecology`, `Collaborative` 중 하나.
 - 연구소 실적 엑셀(`연구논문_*.xlsx`)에 새 논문을 넣고 `update_data.command`를 실행하면 Crossref에서 서지정보를 찾아 `CRCIV` 탭에 추가합니다. 연구실 논문이면 `SNBL`과 분류를 직접 고쳐 주세요.
 

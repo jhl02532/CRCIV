@@ -131,6 +131,14 @@
                     return labMatch && catMatch;
                 });
 
+                // 최신순: 연도 → 게재일(date, YYYY-MM-DD) 내림차순. 날짜가 없으면 그 해의 맨 뒤.
+                const sortKey = pub => {
+                    const y = String(pub.year || '');
+                    const d = String(pub.date || '');
+                    return y + '|' + (d.startsWith(y) && d.length > 4 ? d : y + '-00-00');
+                };
+                filtered.sort((a, b) => sortKey(b).localeCompare(sortKey(a)));
+
                 document.getElementById('stat-total').innerText = filtered.length;
 
                 filtered.forEach(pub => {
