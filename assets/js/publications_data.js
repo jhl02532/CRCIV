@@ -154,6 +154,18 @@ const publicationsData = [
         "category": "Ecology"
     },
     {
+        "title": "A 96-h *Cyprinus carpio*-derived cell-based platform for cytotoxicity and genotoxicity screening of plasticizers",
+        "authors": "Kim, M., So, B., Lee, H., Park, J. H., Yoon, J. H., Lee, Y. J., Song, J., Lim, S., Kwon, H. W., Park, J., …, & Park, J. T.",
+        "year": 2026,
+        "date": "2026-10-01",
+        "venue": "Molecular & Cellular Toxicology",
+        "doi": "10.1007/s13273-026-00661-3",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
         "title": "Persistence, Seasonal Dynamics, and Regional Differentiation of the Parasitic Mite *Tropilaelaps mercedesae* in *Apis mellifera* L. Colonies Under Non-Endemic Climatic Conditions",
         "authors": "Brandorf, A. Z., Frunze, O., Bakulina, A., Bessolitsyna, E., Nuraliyeva, U., Torekhanov, M., Krupskiy, O., Saurov, S., & Kwon, H.-W.",
         "year": 2026,
@@ -165,6 +177,18 @@ const publicationsData = [
             "CRCIV"
         ],
         "category": "Ecology"
+    },
+    {
+        "title": "A rational multi-target RNA interference approach for effective suppression of Japanese encephalitis virus replication",
+        "authors": "Kim, C., & Yeh, J.-Y.",
+        "year": 2026,
+        "date": "2026-09-06",
+        "venue": "Scientific Reports",
+        "doi": "10.1038/s41598-026-70260-8",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "Non‐Invasive Body Mass Estimation in the Ladybird Spider, *Eresus kollari*, Using Multi‐View Morphometrics and Machine Learning",
@@ -277,6 +301,18 @@ const publicationsData = [
             "CRCIV"
         ],
         "category": "Ecology"
+    },
+    {
+        "title": "Eradication of *Mycoplasma* contamination in HeLa cells using neomycin resistance gene introduction and aminoglycoside G418 (Geneticin) treatment",
+        "authors": "Ga, Y. J., & Yeh, J.-Y.",
+        "year": 2026,
+        "date": "2026-06-04",
+        "venue": "Scientific Reports",
+        "doi": "10.1038/s41598-026-55513-w",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "Immune-derived biological age as a machine learning predictor of health in the honey bee model",
