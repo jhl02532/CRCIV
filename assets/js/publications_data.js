@@ -1,5 +1,69 @@
 const publicationsData = [
     {
+        "title": "Geographic information in bioacoustic foundation-model representations of the boreal digging frog (*Kaloula borealis*)",
+        "authors": "Yu, J.-H., Bae, Y.-S., Kwon, H. W., Lim, S.-H., & Do, Y.",
+        "year": 2026,
+        "date": "2026-12-18",
+        "venue": "Journal of Ecology and Environment",
+        "doi": "10.5141/jee.26.066",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Ecology"
+    },
+    {
+        "title": "Field Evaluation of Soybean-Based Pollen Substitute Diets: Honey Bee Colony Performance and Gene Expression",
+        "authors": "Kim, H., Frunze, O., Woo, S. O., Jung, J., & Kwon, H.-W.",
+        "year": 2026,
+        "date": "2026-12-09",
+        "venue": "Agriculture",
+        "doi": "10.3390/agriculture16242729",
+        "labs": [
+            "SNBL",
+            "CRCIV"
+        ],
+        "category": "Ecology"
+    },
+    {
+        "title": "Genomic Position of Managed Korean *Apis cerana* Relative to Chinese and Japanese Lineages",
+        "authors": "Lee, J.-H., Kim, H., Frunze, O., Nah, G., & Kwon, H.-W.",
+        "year": 2026,
+        "date": "2026-11-30",
+        "venue": "Journal of Apiculture",
+        "doi": "10.17519/apiculture.2026.11.41.4.407",
+        "labs": [
+            "SNBL",
+            "CRCIV"
+        ],
+        "category": "Genomics"
+    },
+    {
+        "title": "Diet and Heat Stress Reveal Molecular Responses Beyond a Four-Gene Immune-Age Index in Honey Bees",
+        "authors": "Frunze, O., Kim, H., Lee, J.-H., Woo, S.-O., Choi, H., Im, P., & Kwon, H.-W.",
+        "year": 2026,
+        "date": "2026-11-30",
+        "venue": "Journal of Apiculture",
+        "doi": "10.17519/apiculture.2026.11.41.4.481",
+        "labs": [
+            "SNBL",
+            "CRCIV"
+        ],
+        "category": "Ecology"
+    },
+    {
+        "title": "Host Species Identity and *Wolbachia* Infection are the Dominant Correlates of Bacterial Community Structure in Co-occurring Mosquitoes from Two South Korean Wetlands",
+        "authors": "Lee, J.-H., Lee, H.-I., & Kwon, H. W.",
+        "year": 2026,
+        "date": "2026-11-19",
+        "venue": "Microbial Ecology",
+        "doi": "10.1007/s00248-026-02929-6",
+        "labs": [
+            "SNBL",
+            "CRCIV"
+        ],
+        "category": "Genomics"
+    },
+    {
         "title": "*Wolbachia* dominance and host-form-consistent geographic structuring of the *Culex pipiens* complex microbiome across the Republic of Korea",
         "authors": "Lee, J.-H., Lee, H.-I., & Kwon, H.-W.",
         "year": 2026,
@@ -11,6 +75,19 @@ const publicationsData = [
             "CRCIV"
         ],
         "category": "Genomics"
+    },
+    {
+        "title": "Molecular Responses of Honey Bees to Contrasting Sugar and Beebread Diets: Exploratory Proteomics and Targeted Gene Expression Analysis",
+        "authors": "Frunze, O., Kim, H., Lee, J.-H., Woo, S. O., & Kwon, H.-W.",
+        "year": 2026,
+        "date": "2026-11-17",
+        "venue": "Agriculture",
+        "doi": "10.3390/agriculture16222526",
+        "labs": [
+            "SNBL",
+            "CRCIV"
+        ],
+        "category": "Ecology"
     },
     {
         "title": "Aboveground Occurrence of *Kaloula borealis* in Relation to Antecedent Rainfall, Recent Precipitation, and Nighttime Temperature",
@@ -90,6 +167,30 @@ const publicationsData = [
         "category": "Ecology"
     },
     {
+        "title": "Non‐Invasive Body Mass Estimation in the Ladybird Spider, *Eresus kollari*, Using Multi‐View Morphometrics and Machine Learning",
+        "authors": "Choi, J. H., Kwon, H. W., & Kim, K. W.",
+        "year": 2026,
+        "date": "2026-09",
+        "venue": "Entomological Research",
+        "doi": "10.1111/1748-5967.70147",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
+        "title": "A new species of Miltochrista (Lepidoptera, Erebidae, Arctiinae) from Laos",
+        "authors": "Bayarsaikhan, U., Kim, D. I., Bae, Y.-S., & Kwon, H. W.",
+        "year": 2026,
+        "date": "2026-08-25",
+        "venue": "Zootaxa",
+        "doi": "10.11646/zootaxa.5874.1.7",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
         "title": "Formononetin attenuates cellular senescence through a FOS-mediated mechanism",
         "authors": "Kim, M., Lee, K. S., Yoon, J. H., Park, J. H., Lee, Y. J., Song, J., Kwon, H. W., Byun, Y., Lee, K. Y., & Park, J. T.",
         "year": 2026,
@@ -152,6 +253,19 @@ const publicationsData = [
         "category": "Sensory"
     },
     {
+        "title": "A Conserved Proteomic Module for Diet Evaluation in Honey Bees",
+        "authors": "Frunze, O., Kim, H., Lee, J.-H., Woo, S.-O., Han, S.-M., & Kwon, H.-W.",
+        "year": 2026,
+        "date": "2026-06-30",
+        "venue": "Journal of Apiculture",
+        "doi": "10.17519/apiculture.2026.06.41.2.131",
+        "labs": [
+            "SNBL",
+            "CRCIV"
+        ],
+        "category": "Ecology"
+    },
+    {
         "title": "Spatiotemporal variation in the microbiome of *Aedes vexans* from Korea reveals regional markers linked to environmental risk factors",
         "authors": "Maigoro, A. Y., Lee, J. H., Heo, D.-R., Yun, B.-R., Lee, H. I., & Kwon, H.-W.",
         "year": 2026,
@@ -176,6 +290,19 @@ const publicationsData = [
             "CRCIV"
         ],
         "category": "Biosensors"
+    },
+    {
+        "title": "Differential Metabolic and Immune Responses of Honey Bees to Honey- and Sugar Syrup-Based Diets under Heat Stress",
+        "authors": "Kim, H., Frunze, O., Lee, J.-H., Han, S.-M., Woo, S.-O., & Kwon, H.-W.",
+        "year": 2026,
+        "date": "2026-04-30",
+        "venue": "Journal of Apiculture",
+        "doi": "10.17519/apiculture.2026.04.41.1.23",
+        "labs": [
+            "SNBL",
+            "CRCIV"
+        ],
+        "category": "Ecology"
     },
     {
         "title": "Vitisin B rejuvenates senescence via WBP2NL regulation",
@@ -265,6 +392,18 @@ const publicationsData = [
         "category": "Ecology"
     },
     {
+        "title": "The Initial Growth and Frequency of Occurrence of Gold-Spotted Pond Frogs (*Pelophylax chosenicus*), in Artificially Created Alternative Habitats",
+        "authors": "Yoon, S.-J., Kang, S.-W., Kwon, H. W., & Bae, Y.-S.",
+        "year": 2025,
+        "date": "2025-08-31",
+        "venue": "Journal of Environmental Science International",
+        "doi": "10.5322/jesi.2025.34.8.455",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Ecology"
+    },
+    {
         "title": "ε-Viniferin Rejuvenates Senescence via RGS16 Regulation: In Vitro Evidence",
         "authors": "Park, J. H., Lee, Y. H., Lee, K. S., Lee, Y. J., Yoon, J. H., So, B., Kim, D., Kim, M., Kwon, H. W., Byun, Y., Lee, K. Y., & Park, J. T.",
         "year": 2025,
@@ -300,6 +439,18 @@ const publicationsData = [
             "CRCIV"
         ],
         "category": "Genomics"
+    },
+    {
+        "title": "Genus Halone Walker (Lepidoptera, Erebidae, Arctiinae) from Cambodia, with two new species and a newly recorded species",
+        "authors": "Bayarsaikhan, U., Cha, Y.-B., Kwon, H. W., & Bae, Y.-S.",
+        "year": 2025,
+        "date": "2025-07-08",
+        "venue": "Zootaxa",
+        "doi": "10.11646/zootaxa.5660.1.9",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "Conservation of *Apis mellifera* mellifera L. in the Middle Ural: A Review of Genetic Diversity, Ecological Adaptation, and Breeding Perspectives",
@@ -362,6 +513,18 @@ const publicationsData = [
             "CRCIV"
         ],
         "category": "Ecology"
+    },
+    {
+        "title": "Snouted tiger moth (Noctuoidea, Erebidae, Aganainae) in Korea with two newly records of Asota: A connection with Lepidopterism",
+        "authors": "Bayarsaikhan, U., Ko, J.-H., Lee, Y.-D., Oh, K.-S., Kwon, H. W., & Bae, Y.-S.",
+        "year": 2025,
+        "date": "2025-03",
+        "venue": "Journal of Asia-Pacific Biodiversity",
+        "doi": "10.1016/j.japb.2024.06.001",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "Sauchinone Ameliorates Senescence Through Reducing Mitochondrial ROS Production",
