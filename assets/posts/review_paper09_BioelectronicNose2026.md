@@ -2,7 +2,7 @@
 
 2006년, 권형욱 교수는 말라리아 모기의 주둥이에 후각 수용체가 있다는 것을 발견했다. 곤충의 후각이 어떻게 작동하는지를 이해하는 것—그것이 연구의 출발점이었다. 20년이 지난 2026년, 그 연구는 전혀 다른 형태로 귀결되었다. 꿀벌 후각 수용체를 탄소나노튜브 트랜지스터에 이식해, **탄소 원자 하나 차이를 구별하는 바이오전자 코**를 만들어낸 것이다. 그리고 이 센서는 꿀벌 유충의 냄새를 맡아 초크브루드병을 직접 진단한다.
 
-> **Choi, J., et al. & Kwon, H. W. (2026).** Direct Diagnosis of Chalkbrood Disease by Smelling Infected Honey Bee Larvae via Bioelectronic Noses with a Single-Carbon-Atomic Resolution. *ACS Applied Materials & Interfaces*. https://doi.org/10.1021/acsami.6c00XXX
+> **Choi, Y., et al. & Kwon, H. W. (2026).** Direct Diagnosis of Chalkbrood Disease by Smelling Infected Honey Bee Larvae via Bioelectronic Noses with a Single-Carbon-Atomic Resolution. *ACS Applied Materials & Interfaces*. https://doi.org/10.1021/acsami.5c26088
 
 ---
 
@@ -82,8 +82,8 @@
 
 ## 참고문헌
 
-- Choi, J., et al. & Kwon, H. W. (2026). Direct Diagnosis of Chalkbrood Disease by Smelling Infected Honey Bee Larvae via Bioelectronic Noses with a Single-Carbon-Atomic Resolution. *ACS Applied Materials & Interfaces*.
+- Choi, Y., et al. & Kwon, H. W. (2026). Direct Diagnosis of Chalkbrood Disease by Smelling Infected Honey Bee Larvae via Bioelectronic Noses with a Single-Carbon-Atomic Resolution. *ACS Applied Materials & Interfaces*.
 - Kwon, H. W., et al. (2006). Olfactory responses in a gustatory organ of the malaria vector mosquito *Anopheles gambiae*. *Proceedings of the National Academy of Sciences*, 103(36), 13526–13531. https://doi.org/10.1073/pnas.0601107103
-- Lee, M.-Y., et al. & Kwon, H. W. (2020). Volatile disease markers of American foulbrood-infected larvae in *Apis mellifera*. *Journal of Insect Physiology*, 122, 104034. https://doi.org/10.1016/j.jinsphys.2020.104034
+- Lee, M.-Y., et al. & Kwon, H. W. (2020). Volatile disease markers of American foulbrood-infected larvae in *Apis mellifera*. *Journal of Insect Physiology*, 122, 104040. https://doi.org/10.1016/j.jinsphys.2020.104040
 - Park, D., Jung, J. W., Choi, B.-S., Jayakodi, M., Lee, J., Lim, J., ... & Kwon, H. W. (2015). Uncovering the novel characteristics of Asian honey bee, *Apis cerana*, by whole genome sequencing. *BMC Genomics*, 16, 1. https://doi.org/10.1186/s12864-014-1206-5
 - Lim, J. H., et al. & Kwon, H. W. (2015). Bioelectronic Tongues Mimicking Insect Taste Systems for Real-Time Discrimination between Natural and Artificial Sweeteners. *Biosensors and Bioelectronics*.

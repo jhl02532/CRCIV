@@ -1,0 +1,172 @@
+{
+  "issue": 53,
+  "year": 2026,
+  "month": 4,
+  "topic_en": "Honey Bee Enemies That Awaken When Flowers Bloom: Varroa Mites and Viruses",
+  "sections_en": [
+    {
+      "title": "Vector-Borne Disease News",
+      "items": [
+        "Honey bee enemies that awaken when flowers bloom: Varroa mites and viruses"
+      ]
+    },
+    {
+      "title": "April Academic & Research Activities",
+      "items": [
+        "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+        "Spring flowering-season field survey of honey bees",
+        "Poster presentations at the Korean Society of Applied Entomology Spring Conference (2)",
+        "Poster presentation at the 9th Molecular Insect Science Conference",
+        "Protein Engineering Team (Prof. Joon Tae Park)",
+        "Korean patent registered – Anti-aging composition containing oxazole analogs",
+        "Korean patent application – Methylnissolin 3-O-β-glucoside",
+        "SCI paper published – Senescence-reversing effect of 2-methoxystypandrone",
+        "Metabolomics Team (Prof. Jae Kwang Kim)",
+        "Excellent Poster Award from the Korean Society for Metabolomics (Bokyung Kim)"
+      ]
+    },
+    {
+      "title": "International Exchange",
+      "items": [
+        "Visit to the National Institutes of Biotechnology Malaysia (NIBM)",
+        "Field sampling at a local apiary in Malaysia"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "section": "Vector-Borne Disease News",
+      "title": "Viruses Carried by Varroa Mites During the Flowering Season",
+      "paragraphs": [
+        "April is the flowering season, when nectar plants such as cherry trees, rapeseed, and peach trees bloom all at once. It is the time when honey bee colonies that have survived the winter fully resume foraging and egg-laying and brood rearing increase sharply. However, this period of colony growth is also when the reproduction of the Varroa mite (Varroa destructor) increases. Varroa mites invade capped pupal cells to reproduce and feed on the fat body and body fluids of honey bee larvae and adults; in this process, they act as a 'vector' that directly injects several viruses, including deformed wing virus (DWV), into the bees' bodies. Viruses transmitted by mites cause wing deformities, shortened lifespan, and reduced foraging ability, and are regarded as major causes of overwintering failure and colony collapse. Studies have also reported that, because bees from many colonies visit the same flowers during the flowering season, flowers can become shared points where pathogens pass between colonies and species. Understanding the health status of colonies and the distribution of pathogens during the flowering season is therefore the starting point for honey bee disease management.",
+        "The infographic summarizes the process in four steps: (1) mite parasitism – mites invade pupal cells, reproduce, and feed; (2) viruses – DWV and other viruses are injected into the bee's body; (3) damage to individuals – wing deformities and shortened lifespan; and (4) colony weakening – overwintering failure and colony collapse. During the flowering season, multiple colonies visit the same flowers, making pathogen sharing possible."
+      ],
+      "figures": [
+        "Figure 1. Transmission of honey bee viruses via Varroa mites"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: Spring Flowering-Season Field Survey of Honey Bees",
+      "title": "Field Survey of Honey Bee Colonies During the Flowering Season",
+      "paragraphs": [
+        "In April 2026, at the start of the spring flowering season, the Sensory Neurobiology Team visited apiaries and native honey bee rearing sites to conduct field surveys of honey bee colonies. The flowering season is when honey bee foraging is at its most active, and understanding bee activity and colony health during this period provides important baseline data for understanding shifts in flowering time due to climate change and the problem of honey bee decline.",
+        "Sampling foragers and recording colony status during the flowering season",
+        "Targeting colonies of the Western honey bee (Apis mellifera) and of the native Korean honey bee (Apis cerana koreana) kept in traditional hives, the team collected foragers one by one with forceps from hive entrances and combs and recorded the status of each colony. The collected samples will be used for physiological and molecular analyses in the laboratory and will be accumulated as monitoring data to track changes in honey bee health by flowering time and region. In particular, by surveying colonies of two different species at the same time, the team laid the groundwork for comparing species differences in responses during the flowering season.",
+        "In the field, the team opened colonies to check the condition of the combs before collecting foragers, and also obtained samples from bees entering and leaving the entrances of traditional native-bee hives surrounded by rocks and cloth. The samples and field records obtained will be used in future research on honey bee health during the flowering season."
+      ],
+      "figures": [
+        "Photo 1. Flowering-season field survey of honey bees (left: sampling a managed Western honey bee colony; right: sampling a native honey bee colony)"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: KCI Paper Published",
+      "title": "Honey vs. Sugar Syrup Under Heat Stress: Differences in Honey Bee Responses",
+      "paragraphs": [
+        "As climate change makes extreme heat more frequent, heat stress is becoming a major environmental factor that disrupts the physiological homeostasis of honey bees. A honey bee's ability to cope with stress depends greatly on its nutritional status, but how sugar syrup and honey, both commonly used in beekeeping, make a difference to honey bees under high-temperature conditions has not been sufficiently clarified.",
+        "Sugar syrup leads to immune overactivation, while honey yields a stable response",
+        "Dr. Hyunjee Kim's research team, together with the National Institute of Agricultural Sciences, fed newly emerged worker bees sugar syrup (S-syrup), two types of honey (S-honey and A-honey), or a control diet for 5 days, then subjected them to acute heat stress at 45℃ for 4 hours and analyzed the expression of metabolism- and immunity-related genes. Bees fed sugar syrup showed high expression of nutrient-sensing genes (ilp1, tor), and after heat stress the expression of immune genes (defensin2, relish) increased while the expression of stress response genes was relatively low. In contrast, bees fed honey showed more stable gene expression patterns. This suggests that sugar syrup may induce energetically costly immune activation at high temperatures and highlights the importance of food quality in environments where heat stress is intensifying. The study was published in the Journal of Apiculture."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Sensory Neurobiology Team: Poster Presentation at the Korean Society of Applied Entomology",
+      "title": "Chromosome-Level Genome Assembly of the Asian Tiger Mosquito",
+      "paragraphs": [
+        "The Asian tiger mosquito (Aedes albopictus) is a major vector of dengue and Zika viruses, and it has established habitats in Korea, raising concerns about its becoming endemic. However, the current reference genome (AalbF5) is fragmented into about 1,500 pieces (contigs) and has a high proportion of duplicated sequences, limiting the precise genome analyses needed for control and public health research. At the Korean Society of Applied Entomology Spring Conference held in April 2026, researcher Jeong-Hyeon Lee presented a poster entitled \"Chromosome-level de novo genome assembly and AI-assisted annotation of the Asian tiger mosquito, Aedes albopictus,\" introducing a high-quality chromosome-level genome and AI-based gene annotation results.",
+        "The Aedes albopictus genome completed with Pore-C and AI",
+        "The team assembled and scaffolded the genome using Nanopore Pore-C sequencing (51.88 Gb), and annotated gene structure and function using the deep learning-based Helixer and EggNOG-mapper.",
+        "A 1.23 Gb genome organized into three chromosomes",
+        "The entire 1.23 Gb genome was organized into the three chromosomes of Aedes albopictus (Chr1 505 Mb, Chr2 415 Mb, Chr3 307 Mb). The AI model predicted 29,038 genes, of which 75.1% (21,821) were functionally annotated. In particular, 435 insecticide resistance-related genes, 222 chemosensory genes, and 153 immune genes were identified. In the BUSCO assessment, the artificial duplication rate of the existing reference genome was greatly reduced from 36.5% to 2.3%, indicating that the new assembly more accurately reflects the actual gene content. The team plans to add RNA-seq data in the future to improve the completeness of the gene models."
+      ],
+      "figures": [
+        "Photo 2. Poster presentation at the Korean Society of Applied Entomology (Jeong-Hyeon Lee)",
+        "Figure 2. Genome assembly and AI annotation workflow for Aedes albopictus (excerpt from the poster)"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: Poster Presentation at the Korean Society of Applied Entomology",
+      "title": "Comparing Sensilla Morphology in Three East Asian Biting Midge Species",
+      "paragraphs": [
+        "Biting midges (Culicoides) are blood-feeding insects 1–3 mm in size that transmit arboviruses causing economic damage to livestock, such as bluetongue virus (BTV), Akabane virus (AKAV), and epizootic hemorrhagic disease virus (EHDV). Biting midges locate hosts by detecting the odors, heat, and carbon dioxide emitted by hosts through sensilla on their antennae and maxillary palps, but studies of sensilla morphology have so far focused mainly on European and African species, leaving information on the dominant East Asian species lacking. Researcher Dareum Heo presented a poster entitled \"Morphological characteristics of antennal and maxillary palpal sensilla in three East Asian biting midges, Culicoides (Diptera: Ceratopogonidae).\"",
+        "Sensilla that differ by species",
+        "The team used scanning electron microscopy (SEM) to examine the antennae and maxillary palps of three biting midge species collected with UV light traps on farms in Pyeongtaek, Hwaseong, and Yeoncheon from July to November 2025.",
+        "Differences in sensilla types and distribution among the three species",
+        "Five types of sensilla were observed on the antennae: trichodea (hair-shaped), basiconica (cone-shaped), chaetica (bristle-shaped), ampullacea (flask-shaped), and coeloconica (pit-shaped). C. arakawae had the largest number of antennal sensilla, with an average of 161, and atypical peg-like sensilla not previously classified were found only in C. arakawae and C. punctatus. The bulbous sensilla on the third segment of the maxillary palp were clustered within a sensory pit in C. arakawae and C. tainanus, but were scattered over the surface in C. punctatus. These results will serve as baseline morphological data for electrophysiological and behavioral studies of olfaction in biting midges."
+      ],
+      "figures": [
+        "Photo 3. Poster presentation at the Korean Society of Applied Entomology (Dareum Heo)",
+        "Figure 3. Scanning electron micrograph of antennal sensilla of C. arakawae (excerpt from the poster)"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: Poster Presentation at an International Conference",
+      "title": "Revealing the Genetic Independence and Regional Adaptation of the Native Korean Honey Bee",
+      "paragraphs": [
+        "Dr. Olga Frunze and Dr. Hyunjee Kim attended the 9th Molecular Insect Science Conference, held in Kuala Lumpur, Malaysia, from April 27 to 29, 2026, and presented a poster entitled \"Integrative Genomic and Morphometric Evidence for Genetic Independence and Regional Adaptation in Apis cerana koreana.\" Combining Nanopore long reads and Illumina short reads, the team built a near telomere-to-telomere (near T2T) genome of the native Korean honey bee and performed mitochondrial genome phylogenetic analysis together with comparisons of morphological traits such as the head, forewings, and legs. The results confirmed that the native Korean honey bee is an independent evolutionary unit distinct from other subspecies, and the clear morphological differences between Korean regional populations and Malaysian populations suggested the possibility of adaptation to regional environments."
+      ],
+      "figures": [
+        "Photo 4. Poster presentation at the 9th Molecular Insect Science Conference"
+      ]
+    },
+    {
+      "section": "Protein Engineering Team: Korean Patent Registered",
+      "title": "Patent Registered for an Anti-Aging Composition Using Oxazole Analogs",
+      "paragraphs": [
+        "On April 16, 2026, the Protein Engineering Team (Prof. Joon Tae Park) registered a Korean patent for \"An anti-aging composition comprising an oxazole analog as an active ingredient\" (Patent No. 10-2955312; inventors: Yun Haeng Lee, Hyung Wook Kwon, Youngjoo Byun, and Joon Tae Park). The composition attenuates various phenotypes that appear with aging: it reduced reactive oxygen species (ROS), lowered dependence on glycolysis, and increased telomere length and mitochondrial membrane potential. The team expects that it could also be used to develop therapeutics for infectious diseases caused by mitochondrial dysfunction."
+      ],
+      "figures": [
+        "Photo 5. Patent certificate for the anti-aging composition containing oxazole analogs (No. 10-2955312)"
+      ]
+    },
+    {
+      "section": "Protein Engineering Team: Korean Patent Application",
+      "title": "An Anti-Aging Composition That Restores Mitochondrial Function",
+      "paragraphs": [
+        "Mitochondrial dysfunction is associated not only with aging but also with various diseases such as Alzheimer's disease, Parkinson's disease, diabetes, and obesity, so substances that restore mitochondrial function could form the basis of broad therapeutic strategies.",
+        "Patent application for methylnissolin 3-O-β-glucoside",
+        "On April 8, 2026, the Protein Engineering Team filed a Korean patent application for \"An anti-aging composition comprising methylnissolin 3-O-β-glucoside as an active ingredient\" (Application No. 10-2026-0063626; inventors: Min Seon Kim, Du Yeol Kim, Hyung Wook Kwon, Youngjoo Byun, Ki Yong Lee, and Joon Tae Park). The invention presents a new combination therapy strategy for treating diseases and infectious diseases associated with mitochondrial dysfunction. The team expects that it could be used to develop therapeutics and preventive methods for diseases caused by mitochondrial dysfunction, as well as therapeutics for infectious diseases."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Protein Engineering Team: SCI Paper Published",
+      "title": "The Senescence-Reversing Effect of 2-Methoxystypandrone",
+      "paragraphs": [
+        "Oxidative stress caused by reactive oxygen species (ROS) is a major cause of cellular senescence. Extracts of Polygonum cuspidatum were known to prevent aging by suppressing mitochondrial ROS production, but the key component responsible for this effect had not been identified.",
+        "Identification of the key active component, 2-MS",
+        "Screening the bioactive components of Polygonum cuspidatum extract for their ability to reduce mitochondrial ROS, the team found that 2-methoxystypandrone (2-MS) was the most effective component. 2-MS increased the efficiency of oxidative phosphorylation (OXPHOS), minimizing the ROS generated during inefficient respiration, and in skin cell models it suppressed ROS-induced melanin production and inflammatory responses, restoring aging-related phenotypes. This study proposed 2-MS as a candidate therapeutic and cosmetic ingredient for reversing senescence, and it can also serve as a basis for developing infectious disease therapeutics through the regulation of mitochondrial ROS. The study was published in Antioxidants (IF 8.2)."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Metabolomics Team: Excellent Poster Award",
+      "title": "Excellent Poster Award for Metabolomics Research on GM Maize",
+      "paragraphs": [
+        "Bokyung Kim, a graduate student in the Plant Metabolism Laboratory, Department of Life Sciences, Incheon National University, received the Excellent Poster Award at the 2026 Annual Conference hosted by the Korean Society for Metabolomics.",
+        "An analytical method that evaluates both safety and quality",
+        "Bokyung Kim presented research results under the title \"Application of untargeted metabolomics for evaluating genetically modified maize: safety and quality.\" The study evaluated the safety of GM maize using untargeted metabolomics and, by combining it with feature-based molecular networking, presented for the first time a workflow that can also integrate the analysis of quality. The team plans to apply this analytical method to the quality evaluation of vector insect-derived materials in the future."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Visit to the National Institutes of Biotechnology Malaysia (NIBM)",
+      "title": "Visiting Local Research Institutes for Joint Research on Asian Honey Bees",
+      "paragraphs": [
+        "Alongside the conference schedule, the research team visited the National Institutes of Biotechnology Malaysia (NIBM) and the Malaysia Genome and Vaccine Institute (MGVI) to interact with local researchers. During the visit, they exchanged views on regional genetic differences and environmental adaptation in the Asian honey bee (Apis cerana), which is widely distributed from East Asia to Southeast Asia, and discussed directions for joint research comparing Korean and Malaysian honey bee populations."
+      ],
+      "figures": [
+        "Photo 6. Group photo from the visit to NIBM, Malaysia"
+      ]
+    },
+    {
+      "section": "Field Sampling at a Local Apiary in Malaysia",
+      "title": "Field Survey of Honey Bee Colonies in the Tropics",
+      "paragraphs": [
+        "Together with local researchers, the team visited an apiary to directly observe honey bee colonies kept in a tropical environment and to collect samples. In the field, they opened hives to check the condition of the combs and the size of the colonies, and obtained honey bee samples for comparative analysis with Korean populations. The survey provided an opportunity to directly compare honey bees from two regions in different climate zones and is expected to serve as a foundation for international joint research to understand the adaptation mechanisms of honey bees in the era of climate change."
+      ],
+      "figures": [
+        "Photo 7. Field sampling at a local apiary in Malaysia"
+      ]
+    }
+  ]
+}

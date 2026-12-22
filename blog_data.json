@@ -4,8 +4,10 @@
       "id": 9,
       "slug": "review_paper09_BioelectronicNose2026",
       "title": "꿀벌의 코를 칩에 담다: 탄소 원자 하나 차이를 구별하는 바이오전자 코",
+      "title_en": "Putting a Honey Bee's Nose on a Chip: A Bioelectronic Nose That Distinguishes a Single Carbon Atom",
       "date": "2026-05-01",
       "category": "Bioelectronics / AI",
+      "category_ko": "바이오전자 / AI",
       "tags": [
         "AmOr13a",
         "Bioelectronic_Nose",
@@ -13,6 +15,7 @@
         "CNT-FET"
       ],
       "summary": "꿀벌의 후각 수용체 AmOr13a를 탄소나노튜브 트랜지스터(CNT-FET)에 성공적으로 이식하여 단일 탄소 원자 해상도로 초크브루드 감염을 현장에서 직접 진단하는 바이오전자 코 기술 개발 연구 리뷰입니다.",
+      "summary_en": "A review of research in which the honey bee odorant receptor AmOr13a was integrated into carbon nanotube field-effect transistors (CNT-FETs), creating a bioelectronic nose that diagnoses chalkbrood infection on site with single-carbon-atom resolution.",
       "image": "assets/img/bioelectronic_nose_2026.png",
       "readTime": "10 min read",
       "link": "post.html?id=review_paper09_BioelectronicNose2026"
@@ -21,8 +24,10 @@
       "id": 8,
       "slug": "review_paper08_AmericanFoulbrood",
       "title": "벌집이 썩는 냄새를 맡는다: 미국부저병 유충의 휘발성 질병 마커 발견",
+      "title_en": "Smelling a Rotting Hive: Volatile Disease Markers of American Foulbrood-Infected Larvae",
       "date": "2020-04-15",
       "category": "Chemical Ecology",
+      "category_ko": "화학생태학",
       "tags": [
         "Apis_mellifera",
         "American_Foulbrood",
@@ -30,6 +35,7 @@
         "EAG"
       ],
       "summary": "미국부저병(AFB)에 감염된 꿀벌 유충이 방출하는 특이 휘발성 질병 마커(VDM)를 GC-MS 및 EAG로 규명하여 꿀벌 위생 행동의 화학생리학적 기반을 밝힌 연구 리뷰입니다.",
+      "summary_en": "A review of a study that used GC-MS and electroantennography (EAG) to identify the specific volatile disease markers (VDMs) released by honey bee larvae infected with American foulbrood (AFB), revealing the chemo-physiological basis of honey bee hygienic behavior.",
       "image": "assets/img/foulbrood_2020.png",
       "readTime": "9 min read",
       "link": "post.html?id=review_paper08_AmericanFoulbrood"
@@ -38,8 +44,10 @@
       "id": 7,
       "slug": "review_paper07_Peptides2014",
       "title": "아미노산 하나의 차이가 독의 세기를 바꾼다: 꿀벌 멜리틴 이소폼 기능 비교",
+      "title_en": "One Amino Acid Changes Venom Potency: A Functional Comparison of Honey Bee Melittin Isoforms",
       "date": "2026-05-05",
       "category": "Biochemistry",
+      "category_ko": "생화학",
       "tags": [
         "Melittin",
         "Peptide",
@@ -47,6 +55,7 @@
         "Bee_Venom"
       ],
       "summary": "서양꿀벌과 동양꿀벌의 멜리틴 이소폼 구조 차이가 세포막 파괴 활성과 항균 능력에 미치는 영향을 정밀 분석한 Peptides(2014) 논문 리뷰입니다.",
+      "summary_en": "A review of a Peptides (2014) paper that analyzed how structural differences between the melittin isoforms of the Western and Eastern honey bees affect membrane-disrupting and antimicrobial activity.",
       "image": "assets/img/peptides_2014_melittin_structure_1777994992877.png",
       "readTime": "9 min read",
       "link": "post.html?id=review_paper07_Peptides2014"
@@ -55,8 +64,10 @@
       "id": 6,
       "slug": "review_paper06_AntennaOlfactory",
       "title": "같은 꿀벌, 다른 코: Apis mellifera와 Apis cerana 더듬이 후각계 비교",
+      "title_en": "Same Honey Bee, Different Nose: Comparing the Antennal Olfactory Systems of Apis mellifera and Apis cerana",
       "date": "2026-05-05",
       "category": "Neuroscience",
+      "category_ko": "신경과학",
       "tags": [
         "Honeybee",
         "Antenna",
@@ -64,6 +75,7 @@
         "Comparative_Study"
       ],
       "summary": "서양꿀벌과 동양꿀벌의 더듬이 후각 시스템을 구조·기능·분자 수준에서 입체적으로 비교하여 두 종의 생태적 차이의 근원을 밝힌 연구 리뷰입니다.",
+      "summary_en": "A review of research comparing the antennal olfactory systems of the Western and Eastern honey bees at the structural, functional, and molecular levels to uncover the origins of their ecological differences.",
       "image": "assets/img/antenna_comparison_neuroscience_1777994974019.png",
       "readTime": "11 min read",
       "link": "post.html?id=review_paper06_AntennaOlfactory"
@@ -72,8 +84,10 @@
       "id": 5,
       "slug": "review_paper05_BMCGenomics2015",
       "title": "아시아 꿀벌의 설계도를 처음으로 읽다: Apis cerana 전장 유전체 해독",
+      "title_en": "Reading the Asian Honey Bee's Blueprint for the First Time: Whole-Genome Sequencing of Apis cerana",
       "date": "2026-05-05",
       "category": "Genomics",
+      "category_ko": "유전체학",
       "tags": [
         "Apis_cerana",
         "Genome",
@@ -81,6 +95,7 @@
         "Social_Insects"
       ],
       "summary": "동양꿀벌(Apis cerana)의 전장 유전체를 세계 최초로 해독하여 서양꿀벌과의 유전적 차이와 고유한 생태적 특성을 규명한 BMC Genomics(2015) 논문 리뷰입니다.",
+      "summary_en": "A review of a BMC Genomics (2015) paper reporting the first whole-genome sequence of the Eastern honey bee (Apis cerana), revealing its genetic differences from the Western honey bee and its distinctive ecological traits.",
       "image": "assets/img/bmc_genomics_2015_bee_genome_1777994959812.png",
       "readTime": "15 min read",
       "link": "post.html?id=review_paper05_BMCGenomics2015"
@@ -89,8 +104,10 @@
       "id": 4,
       "slug": "review_paper04_ScientificReports2023",
       "title": "모기 몸속 세균이 말라리아 위험도를 알고 있다: 국내 Anopheles sinensis 마이크로바이옴 연구",
+      "title_en": "Mosquito Gut Bacteria Know the Malaria Risk: A Microbiome Study of Anopheles sinensis in Korea",
       "date": "2026-05-05",
       "category": "Microbiome",
+      "category_ko": "마이크로바이옴",
       "tags": [
         "Anopheles_sinensis",
         "Malaria",
@@ -98,6 +115,7 @@
         "Vector_Competence"
       ],
       "summary": "한국의 주요 말라리아 매개 모기인 얼룩날개모기의 장내 마이크로바이옴이 지역별 말라리아 발생률과 어떤 상관관계가 있는지 분석한 최신 연구 리뷰입니다.",
+      "summary_en": "A review of a recent study analyzing how the gut microbiome of Anopheles sinensis, Korea's main malaria vector, correlates with regional malaria incidence.",
       "image": "assets/img/sci_rep_2023_microbiome_korea_1777994934735.png",
       "readTime": "10 min read",
       "link": "post.html?id=review_paper04_ScientificReports2023"
@@ -106,8 +124,10 @@
       "id": 3,
       "slug": "review_paper03_ScientificReports2020",
       "title": "딥러닝으로 모기를 구별하다: 종·성별·흡혈 여부를 한 번에 분류하는 CNN",
+      "title_en": "Telling Mosquitoes Apart with Deep Learning: A CNN That Classifies Species, Sex, and Blood-Feeding Status at Once",
       "date": "2026-05-05",
       "category": "AI / Deep Learning",
+      "category_ko": "AI / 딥러닝",
       "tags": [
         "Deep_Learning",
         "CNN",
@@ -115,6 +135,7 @@
         "AI"
       ],
       "summary": "합성곱 신경망(CNN)을 활용하여 모기의 이미지로부터 종, 성별, 흡혈 상태를 전문가 수준의 정확도로 자동 분류하는 시스템을 제안한 연구 리뷰입니다.",
+      "summary_en": "A review of a study proposing a convolutional neural network (CNN) system that automatically classifies mosquito species, sex, and blood-feeding status from images with expert-level accuracy.",
       "image": "assets/img/sci_rep_2020_cnn_mosquito_1777994918742.png",
       "readTime": "12 min read",
       "link": "post.html?id=review_paper03_ScientificReports2020"
@@ -123,8 +144,10 @@
       "id": 2,
       "slug": "review_paper02_CurrentBiology2007",
       "title": "말라리아 모기의 후각 지도: 상악수염 세 뉴런이 숙주를 찾는 방법",
+      "title_en": "An Olfactory Map of the Malaria Mosquito: How Three Maxillary Palp Neurons Find the Host",
       "date": "2026-05-05",
       "category": "Paper Review",
+      "category_ko": "논문 리뷰",
       "tags": [
         "Anopheles",
         "Maxillary Palp",
@@ -132,6 +155,7 @@
         "Current Biology"
       ],
       "summary": "말라리아 모기의 상악수염에 존재하는 세 개의 뉴런이 각각 어떻게 냄새를 맡고 뇌로 신호를 보내는지, 그 분자적·생리학적 지도를 완성한 Current Biology 논문(2007) 리뷰입니다.",
+      "summary_en": "A review of a Current Biology (2007) paper that completed the molecular and physiological map of how each of the three neurons in the malaria mosquito's maxillary palp detects odors and signals to the brain.",
       "image": "assets/img/curr_bio_2007_mosquito_palp_1777994904290.png",
       "readTime": "12 min read",
       "link": "post.html?id=review_paper02_CurrentBiology2007"
@@ -140,8 +164,10 @@
       "id": 1,
       "slug": "review_paper01_PNAS2006",
       "title": "모기 구기(口器)는 냄새도 맡는다: 말라리아 모기 후각 연구의 시작",
+      "title_en": "The Mosquito Proboscis Can Smell, Too: The Beginning of Malaria Mosquito Olfaction Research",
       "date": "2026-05-05",
       "category": "Paper Review",
+      "category_ko": "논문 리뷰",
       "tags": [
         "Anopheles",
         "Olfaction",
@@ -149,6 +175,7 @@
         "Proboscis"
       ],
       "summary": "모기 구기가 단순한 미각기관이 아닌 후각 기능을 겸비하고 있음을 세계 최초로 규명하여 학계의 통념을 뒤집은 PNAS 논문(2006) 리뷰입니다.",
+      "summary_en": "A review of a PNAS (2006) paper that overturned conventional wisdom by showing, for the first time, that the mosquito proboscis is not merely a gustatory organ but also has olfactory function.",
       "image": "assets/img/pnas_2006_mosquito_proboscis_1777994884167.png",
       "readTime": "10 min read",
       "link": "post.html?id=review_paper01_PNAS2006"

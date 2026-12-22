@@ -1,0 +1,120 @@
+{
+  "issue": 56,
+  "year": 2026,
+  "month": 7,
+  "topic_en": "Heat Waves and Mosquitoes: Faster Virus Transmission",
+  "sections_en": [
+    {
+      "title": "Vector-Borne Disease News",
+      "items": [
+        "Heat waves and mosquitoes: faster virus transmission"
+      ]
+    },
+    {
+      "title": "July Academic & Research Activities",
+      "items": [
+        "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+        "SCI paper published – HIVE: a large-scale dataset for AI pest recognition",
+        "SCI paper published – Diet quality and the heat-wave response of honey bees (Hyunjee Kim)",
+        "SCI paper published – Sensilla morphology of East Asian biting midges (Dareum Heo)",
+        "SCI paper published – Description of a new species of Korean Zygaenidae (Ulziijargal)",
+        "RDA interim report · VectorScan comparison · ultrasound experiments",
+        "Protein Engineering Team (Prof. Joon Tae Park)",
+        "Domestic patent registered – ROSA26 BAC endogenous promoter",
+        "Information & Communication Engineering Team (Prof. Sungtek Kahng)",
+        "Organizing Committee Chair of the ICEE 2026 international conference"
+      ]
+    },
+    {
+      "title": "External Events",
+      "items": [
+        "Overseas volunteer work in Cambodia (July 27)"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "section": "Vector-Borne Disease News",
+      "title": "Heat Waves and Mosquitoes: Faster Virus Transmission",
+      "paragraphs": [
+        "When the full summer heat sets in in July, the transmission patterns of mosquito-borne diseases also change. Because mosquitoes are ectotherms that cannot regulate their own body temperature, rising temperatures shorten their development from egg to adult and increase their blood-feeding frequency. In addition, the period from when a mosquito becomes infected with a pathogen until the virus reaches its salivary glands and it can transmit the virus to another person is called the 'extrinsic incubation period'; the higher the temperature, the shorter this period becomes, so more transmission can occur within the same span of time. However, when temperatures become excessively high, mosquito survival and activity actually decline, so a heat wave does not directly translate into more mosquitoes. Because changes in temperature and precipitation thus jointly alter the timing and density of mosquito occurrence and the risk of disease, precise forecasting that analyzes climate data together with vector surveillance data is becoming increasingly important.",
+        "① Rising temperature – shorter mosquito development; ② More blood-feeding – higher feeding frequency and population; ③ Shorter incubation – faster viral replication; ④ Transmission risk – greater likelihood of disease outbreaks. However, excessive heat lowers mosquito survival, so integrated forecasting using climate and surveillance data is needed."
+      ],
+      "figures": [
+        "Figure 1. Effects of rising temperature on the transmission of mosquito-borne diseases"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: SCI Paper Published",
+      "title": "HIVE: An AI Dataset Built from 2.1 Million Pest Images",
+      "paragraphs": [
+        "Identifying pests accurately and quickly is the starting point of precision agriculture and sustainable pest management. Pest recognition technologies using deep learning have recently been advancing, but existing datasets have had limitations for AI training owing to insufficient species diversity and image numbers and a lack of information on finer taxonomic ranks.",
+        "A large-scale benchmark with 19 levels of taxonomic information",
+        "The research team built HIVE, a large-scale dataset of 2,106,735 pest images covering 13,434 taxa, each annotated with 19 levels of taxonomic rank information. Models trained on HIVE learned fine-grained, species-level morphological features and accurately identified pests across multiple taxonomic ranks, and when applied to existing pest datasets they consistently outperformed models pretrained on widely used benchmarks. In addition, for previously unseen pest images, the models retrieve morphologically similar species, helping even users without taxonomic expertise to identify pests. This study was published in Ecological Informatics (IF 8.0)."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Sensory Neurobiology Team: SCI Paper Published",
+      "title": "Diet Quality Changes the Heat-Stress Response of Honey Bees",
+      "paragraphs": [
+        "As climate warming makes heat waves more frequent, honey bee health is under threat, yet little has been known about how the molecular responses of honey bees to high-temperature stress differ depending on the type of diet. Following the study published in the Journal of Apiculture in April, Dr. Hyunjee Kim's research team compared the heat-stress responses of honey bees fed natural versus artificial diets.",
+        "Stable gene expression shaped by natural diets",
+        "The research team fed newly emerged honey bees eight diets for five days—including natural diets such as honey and bee bread and artificial diets such as sugar syrup and pollen substitutes—and then subjected them to acute heat stress at 45℃ for four hours. Analysis of the expression of genes related to nutrient sensing, metabolism, immunity, and stress responses showed that bees fed sugar syrup exhibited elevated expression of several immune genes after heat stress, indicating greater physiological disruption, whereas in bees fed honey and bee bread, nutrient-sensing and metabolic pathways were regulated in a more balanced manner. These results are expected to provide a basis for nutrition-based management strategies to protect honey bee health in an era of climate warming. This study was published in Insects (IF 3.0)."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Sensory Neurobiology Team: SCI Paper Published",
+      "title": "Sensilla Morphology of Three East Asian Culicoides Species",
+      "paragraphs": [
+        "Biting midges (Culicoides) are blood-feeding insects 1–3 mm in size that transmit arboviruses causing livestock diseases, such as bluetongue virus. Biting midges locate hosts and oviposition sites using olfactory sensilla on their antennae and maxillary palps, but studies of sensilla morphology have been limited to a few species in Europe and Africa.",
+        "Seven types of sensilla identified by scanning electron microscopy",
+        "The research team led by researcher Dareum Heo examined the antennae and maxillary palps of three species common in East Asia—Culicoides arakawae, C. punctatus, and C. tainanus—by scanning electron microscopy and analyzed the types and distribution of their sensilla. Seven types of sensilla were identified; their composition and distribution differed among species, and morphological features not previously reported in the literature were observed in some sensilla. This study extends sensilla morphology data, previously restricted to particular regions, to East Asian species and will serve as baseline data for interpreting future electrophysiological studies. This study was published in the Journal of Medical Entomology (IF 2.1)."
+      ],
+      "figures": [
+        "Figure 2. Scanning electron micrograph of antennal sensilla of Culicoides arakawae"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: SCI Paper Published",
+      "title": "Review of the Tribe Artonini (Zygaenidae) in Korea and Description of a New Species",
+      "paragraphs": [
+        "Zygaenidae is a group of moths with about 1,143 species known worldwide; among them, the subfamily Procridinae is mainly day-active and distributed globally. However, the species composition and taxonomic information of this group in Korea have not been sufficiently compiled.",
+        "Description of the new species Amuria baei",
+        "Together with international collaborators, Dr. Ulziijargal Bayarsaikhan's research team reviewed the tribe Artonini (subfamily Procridinae) occurring in Korea, recording five species in two genera, and described a new species of the genus Amuria, Amuria baei Bayarsaikhan & Efetov, sp. nov. The team also presented photographs of the adults and genitalia of the Korean Artonini species and compiled a complete checklist of Korean Zygaenidae according to the latest classification. This study, which supplements data on insect diversity in Korea, was published in ZooKeys (IF 1.3)."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Protein Engineering Team: Domestic Patent Registered",
+      "title": "Patent Registered for a ROSA26 BAC Endogenous Promoter",
+      "paragraphs": [
+        "On July 6, 2026, the Protein Engineering Team (Prof. Joon Tae Park) registered a domestic patent for a \"ROSA26 bacterial artificial chromosome endogenous promoter\" (Patent No. 10-2988970; inventors: Myeong Uk Kuk, Hyung Wook Kwon, and Joon Tae Park). The invention shows that the region between exon 1 and exon 2 of the ROSA26 bacterial artificial chromosome (BAC) functions as a promoter; compared with conventional exogenous promoters, it substantially increases recombinant protein expression and also improves expression stability. This technology enables more efficient BAC systems for protein expression and can also be used to construct vectors for producing therapeutics against infectious diseases."
+      ],
+      "figures": [
+        "Photo 2. Patent certificate for the ROSA26 BAC endogenous promoter (No. 10-2988970)"
+      ]
+    },
+    {
+      "section": "Information & Communication Engineering Team: ICEE 2026 Organizing Committee Chair",
+      "title": "Leading an International Conference on Electrical Engineering and Power Technology",
+      "paragraphs": [
+        "Prof. Sungtek Kahng of the Department of Information and Telecommunication Engineering, a member of the Key Research Institute, led the International Conference on Electrical Engineering 2026 (ICEE 2026) as Chair of its Organizing Committee. Held from July 5 to 9, 2026, at the Korea Chamber of Commerce and Industry in Seoul, ICEE 2026 was a great success, with active participation from overseas research institutions and exchanges among domestic industry, academia, and research institutes, despite difficult conditions such as tariff pressures, international instability, and soaring exchange rates and airfares. Prof. Kahng brought the Radio Wave and Satellite ITRC—a University Information Technology Research Center designated by the Ministry of Science and ICT—into the technical exchange, demonstrating that electronic, information, and communication technologies can make electrical engineering and power technology more accurate and faster. Domestic and international institutions and companies participated in the conference, including KEPCO, the KEPCO Research Institute, the Korea Electrotechnology Research Institute, the Electronics and Telecommunications Research Institute, HD Hyundai Electric, LS Electric, Hyosung Heavy Industries, Siemens, and Mitsubishi."
+      ],
+      "figures": [
+        "Photo 3. Welcome address by Organizing Committee Chair Sungtek Kahng (top) and group photo of ICEE 2026 participants (bottom)"
+      ]
+    },
+    {
+      "section": "Overseas Volunteer Work in Cambodia",
+      "title": "Overseas Volunteer Work in Cambodia",
+      "paragraphs": [
+        "On July 27, 2026, members of the Convergence Research Center for Insect Vectors visited Cambodia to carry out overseas volunteer work. The activity was organized so that members could step outside the laboratory to put the values of sharing and service into practice in the international community and to experience diverse cultures and environments firsthand. Through their volunteer work on site, the members reflected on the importance of community spirit and social responsibility and spent a meaningful time working together. The experience was also a valuable opportunity to cultivate not only professional expertise as researchers but also a global perspective and a sense of social responsibility."
+      ],
+      "figures": [
+        "Photo 5. Overseas volunteer work in Cambodia (July 27, 2026)"
+      ]
+    }
+  ]
+}

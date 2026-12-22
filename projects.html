@@ -1,11 +1,16 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-title-key="pageTitleProjects" data-desc-key="metaDescProjects">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects | CRCIV</title>
+    <!-- 화면을 그리기 전에 테마·언어를 적용해 깜박임을 막습니다 -->
+    <script>(function(){try{var d=document.documentElement,t=localStorage.getItem('theme'),l=localStorage.getItem('lang');if(t)d.setAttribute('data-theme',t);if(l==='en'){d.lang='en';d.classList.add('i18n-pending');setTimeout(function(){d.classList.remove('i18n-pending')},2000);}}catch(e){}})();</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap">
+    <title>연구 과제 | CRCIV</title>
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Projects of CRCIV - 인천대학교 매개체감염병연구소의 연구 과제 수행 이력 및 현황">
+    <meta name="description" content="인천대학교 매개체감염병연구소의 연구 과제 수행 이력 및 현황">
     <meta name="keywords" content="Projects, 연구과제, CRCIV, 권형욱, 인천대학교">
     <meta property="og:title" content="Projects | CRCIV">
     <meta property="og:description" content="인천대학교 매개체감염병연구소의 연구 과제 수행 이력 및 현황">
@@ -15,52 +20,56 @@
     <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/search.css">
 </head>
 <body>
     <header></header>
 
 
+    <!-- 공용 main 여백(style.css)은 이 페이지의 전폭 히어로와 맞지 않아 0으로 둡니다 -->
+    <main id="main-content" style="margin-top: 0; padding: 0; min-height: 0;">
     <div class="projects-hero">
-        <h1 data-translate="projectsTitle">Research Projects</h1>
+        <h1 data-translate="projectsTitle">연구 과제</h1>
         <p class="subtitle" data-translate="projectsSub">매개체감염병연구소(CRCIV)에서 수행 중이거나 완료된 핵심 연구 과제들입니다.</p>
     </div>
 
     <div class="projects-stats-grid">
         <div class="stat-card">
             <h3 id="stat-total">0</h3>
-            <p data-translate="totalProjects">Total Projects</p>
+            <p data-translate="totalProjects">전체 과제</p>
         </div>
         <div class="stat-card">
             <h3 id="stat-ongoing">0</h3>
-            <p data-translate="projectsActive">Active</p>
+            <p data-translate="projectsActive">수행 중</p>
         </div>
         <div class="stat-card">
             <h3 id="stat-agencies">0</h3>
-            <p data-translate="projectsAgencies">Agencies</p>
+            <p data-translate="projectsAgencies">지원 기관</p>
         </div>
         <div class="stat-card">
             <h3 id="stat-years">0</h3>
-            <p data-translate="projectsTotalYears">Total Years</p>
+            <p data-translate="projectsTotalYears">총 연구 기간(년)</p>
         </div>
     </div>
 
     <div class="projects-container">
         <div class="filter-tabs">
-            <button class="filter-tab active" data-filter="all">
-                <span data-translate="projectsAllTab">All Projects</span> <span class="count" id="count-all">0</span>
+            <button type="button" class="filter-tab active" data-filter="all" aria-pressed="true">
+                <span data-translate="projectsAllTab">전체 과제</span> <span class="count" id="count-all">0</span>
             </button>
-            <button class="filter-tab" data-filter="ongoing">
-                <span data-translate="projectsActiveTab">Active</span> <span class="count" id="count-ongoing">0</span>
+            <button type="button" class="filter-tab" data-filter="ongoing" aria-pressed="false">
+                <span data-translate="projectsActiveTab">수행 중</span> <span class="count" id="count-ongoing">0</span>
             </button>
-            <button class="filter-tab" data-filter="completed">
-                <span data-translate="projectsCompletedTab">Completed</span> <span class="count" id="count-completed">0</span>
+            <button type="button" class="filter-tab" data-filter="completed" aria-pressed="false">
+                <span data-translate="projectsCompletedTab">완료</span> <span class="count" id="count-completed">0</span>
             </button>
         </div>
 
-        <div class="project-grid" id="project-grid">
+        <div class="project-grid" id="project-grid" aria-live="polite">
             <!-- Cards will be populated via JS -->
         </div>
     </div>
+    </main>
 
     <footer></footer>
 
@@ -69,75 +78,141 @@
     <script src="assets/js/layout.js"></script>
 
     <script>
+        // 이 페이지 전용 번역(한국어가 기본, 영어 모드에서 영어로 바뀝니다)
+        labInfo.addTranslations({
+            ko: {
+                pageTitleProjects: '연구 과제 | CRCIV',
+                metaDescProjects: '인천대학교 매개체감염병연구소의 연구 과제 수행 이력 및 현황',
+                projectsTitle: '연구 과제',
+                projectsSub: '매개체감염병연구소(CRCIV)에서 수행 중이거나 완료된 핵심 연구 과제들입니다.',
+                totalProjects: '전체 과제',
+                projectsActive: '수행 중',
+                projectsAgencies: '지원 기관',
+                projectsTotalYears: '총 연구 기간(년)',
+                projectsAllTab: '전체 과제',
+                projectsActiveTab: '수행 중',
+                projectsCompletedTab: '완료',
+                statusActive: '수행중',
+                statusCompleted: '완료',
+                projPI: '연구책임자',
+                projAgency: '지원 기관',
+                projProgram: '사업명',
+                projPeriod: '연구 기간',
+                projOngoingEnd: '진행 중',
+                projectsEmpty: '해당하는 과제가 없습니다.'
+            },
+            en: {
+                pageTitleProjects: 'Projects | CRCIV',
+                metaDescProjects: 'Research projects of CRCIV at Incheon National University: ongoing and completed grants.',
+                projectsTitle: 'Research Projects',
+                projectsSub: 'Key ongoing and completed research projects of the Convergence Research Center for Insect Vector (CRCIV).',
+                totalProjects: 'Total Projects',
+                projectsActive: 'Active',
+                projectsAgencies: 'Funding Agencies',
+                projectsTotalYears: 'Total Years',
+                projectsAllTab: 'All Projects',
+                projectsActiveTab: 'Active',
+                projectsCompletedTab: 'Completed',
+                statusActive: 'ACTIVE',
+                statusCompleted: 'COMPLETED',
+                projPI: 'PI',
+                projAgency: 'Agency',
+                projProgram: 'Program',
+                projPeriod: 'Period',
+                projOngoingEnd: 'Ongoing',
+                projectsEmpty: 'No projects found.'
+            }
+        });
+
         document.addEventListener('DOMContentLoaded', () => {
             let projectsData = [];
             const grid = document.getElementById('project-grid');
             const tabs = document.querySelectorAll('.filter-tab');
             let currentFilter = 'all';
 
+            // 종료 연도가 2090년 이후인 과제(예: 2017-01-01~2099-12-31 연구소 운영 과제)는 종료일이 없는 '진행 중' 과제로 봅니다.
+            const OPEN_END_YEAR = 2090;
+
+            function pad2(n) { return String(n).padStart(2, '0'); }
+            function todayStr() {
+                const d = new Date();
+                return `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+            }
+            const TODAY = todayStr();
+
+            // 'YYYY-MM-DD~YYYY-MM-DD' → { start, end, openEnded }
+            function parsePeriod(period) {
+                const parts = String(period || '').split('~').map(x => x.trim());
+                const valid = x => /^\d{4}-\d{2}-\d{2}$/.test(x || '');
+                const start = valid(parts[0]) ? parts[0] : '';
+                const end = valid(parts[1]) ? parts[1] : '';
+                const openEnded = !!end && parseInt(end.slice(0, 4), 10) >= OPEN_END_YEAR;
+                return { start, end, openEnded };
+            }
+
+            function isOngoing(period) {
+                const { start, end, openEnded } = parsePeriod(period);
+                if (openEnded) return !start || start <= TODAY;
+                return !!end && end >= TODAY;
+            }
+
+            // 정렬 기준 종료일: 종료일이 없는 과제는 오늘 날짜로 봅니다.
+            function sortEnd(p) {
+                const { end, openEnded } = parsePeriod(p.period);
+                return openEnded ? TODAY : end;
+            }
+
             fetch('projects_data.json')
-                .then(response => response.json())
+                .then(response => {
+                    if (!response.ok) throw new Error('HTTP ' + response.status);
+                    return response.json();
+                })
                 .then(data => {
-                    const projectsDataRaw = data.items || [];
-                    projectsData = projectsDataRaw.sort((a, b) => {
-                        const periodA = a.period || '';
-                        const periodB = b.period || '';
-                        const dateA = periodA.includes('~') ? periodA.split('~')[1] : periodA;
-                        const dateB = periodB.includes('~') ? periodB.split('~')[1] : periodB;
-                        return dateB.localeCompare(dateA);
+                    const projectsDataRaw = Array.isArray(data) ? data : (data.items || []);
+                    projectsData = projectsDataRaw.slice().sort((a, b) => {
+                        const ongoingDiff = (isOngoing(b.period) ? 1 : 0) - (isOngoing(a.period) ? 1 : 0);
+                        if (ongoingDiff) return ongoingDiff;
+                        return sortEnd(b).localeCompare(sortEnd(a));
                     });
                     updateUI();
                 })
-                .catch(error => console.error('Error fetching projects data:', error));
+                .catch(error => {
+                    console.error('Error fetching projects data:', error);
+                    grid.innerHTML = `<p class="projects-empty" style="grid-column: 1 / -1; text-align: center; color: var(--text-muted); padding: 3rem 1rem;">${escapeHtml(t('loadError'))}</p>`;
+                });
 
-            function isOngoing(period) {
-                if (!period) return false;
-                const parts = period.split('~');
-                if (parts.length < 2) return false;
-                const endDate = new Date(parts[1]);
-                if (isNaN(endDate.getTime())) return false;
-                return endDate >= new Date();
+            function computeStats(items) {
+                const ongoing = items.filter(p => isOngoing(p.period));
+                // 같은 기관의 다른 표기((주)LG전자/LG전자(주) 등)는 영문명으로 묶어 셉니다(두 언어에서 같은 값)
+                const agencies = new Set(items.map(p => (p.agency_en || p.agency || '').trim()).filter(Boolean));
+                // 총 연구 기간: 가장 이른 시작 연도 ~ min(실제 마지막 종료 연도, 올해), 연도 단위로 셈
+                let minStart = '', maxEnd = '';
+                items.forEach(p => {
+                    const { start, end, openEnded } = parsePeriod(p.period);
+                    if (start && (!minStart || start < minStart)) minStart = start;
+                    if (end && !openEnded && end > maxEnd) maxEnd = end;
+                });
+                let totalYears = 0;
+                if (minStart) {
+                    const lastDay = (!maxEnd || maxEnd > TODAY) ? TODAY : maxEnd;
+                    totalYears = Math.max(0, parseInt(lastDay.slice(0, 4), 10) - parseInt(minStart.slice(0, 4), 10) + 1);
+                }
+                return { total: items.length, ongoing: ongoing.length, completed: items.length - ongoing.length, agencies: agencies.size, totalYears };
             }
 
             function updateUI() {
-                const ongoing = projectsData.filter(p => isOngoing(p.period));
-                const completed = projectsData.filter(p => !isOngoing(p.period));
-                const agencies = new Set(projectsData.map(p => p.agency));
+                const st = computeStats(projectsData);
 
                 // Update Stats
-                document.getElementById('stat-total').innerText = projectsData.length;
-                document.getElementById('stat-ongoing').innerText = ongoing.length;
-                document.getElementById('stat-agencies').innerText = agencies.size;
-
-                // Calculate Total Years
-                let minDate = new Date();
-                let maxDate = new Date(0);
-                let validDateFound = false;
-
-                projectsData.forEach(p => {
-                    if (p.period && p.period.includes('~')) {
-                        const [startStr, endStr] = p.period.split('~');
-                        const start = new Date(startStr);
-                        const end = new Date(endStr);
-                        if (!isNaN(start) && !isNaN(end)) {
-                            if (start < minDate) minDate = start;
-                            if (end > maxDate) maxDate = end;
-                            validDateFound = true;
-                        }
-                    }
-                });
-
-                let totalYears = 0;
-                if (validDateFound) {
-                    const diffTime = Math.abs(maxDate - minDate);
-                    totalYears = Math.ceil(diffTime / (1000 * 60 * 60 * 24 * 365));
-                }
-                document.getElementById('stat-years').innerText = totalYears;
+                document.getElementById('stat-total').textContent = st.total;
+                document.getElementById('stat-ongoing').textContent = st.ongoing;
+                document.getElementById('stat-agencies').textContent = st.agencies;
+                document.getElementById('stat-years').textContent = st.totalYears;
 
                 // Update Counts
-                document.getElementById('count-all').innerText = projectsData.length;
-                document.getElementById('count-ongoing').innerText = ongoing.length;
-                document.getElementById('count-completed').innerText = completed.length;
+                document.getElementById('count-all').textContent = st.total;
+                document.getElementById('count-ongoing').textContent = st.ongoing;
+                document.getElementById('count-completed').textContent = st.completed;
 
                 renderGrid();
             }
@@ -165,7 +240,7 @@
                 } else {
                     if (title.includes('감시 거점센터')) return '질병관리청 주관으로 기후 변화에 따른 감염병 매개체 발생을 실시간으로 모니터링하고 국가 방역망을 강화하는 핵심 거점 연구입니다.';
                     if (title.includes('말라리아') || title.includes('Anopheles')) return '국내외 말라리아 매개 모기의 분류, 분포 및 감염병 전파 능력을 형태학적·분자생물학적 기법으로 정밀 분석합니다.';
-                    if (title.includes('마이크로바이옴')) return '모기 및 곤충 장내 미생물 군집(Microbiome) 분석을 통해 병원체 전파 효율하고 매개 곤충의 생리적 특성 간의 상관관계를 규명합니다.';
+                    if (title.includes('마이크로바이옴')) return '모기 및 곤충 장내 미생물 군집(Microbiome) 분석을 통해 병원체 전파 효율과 매개 곤충의 생리적 특성 간의 상관관계를 규명합니다.';
                     if (title.includes('웨스트나일열')) return '웨스트나일 바이러스를 매개하는 특정 모기 종의 마이크로바이옴 DB 구축을 통해 질병 유입 차단 및 역학 분석 모델을 수립합니다.';
                     if (title.includes('토종벌') || title.includes('재래꿀벌') || title.includes('Apis cerana')) return '한국 토종꿀벌의 고유 혈통 보호와 유전적 우수성 발굴을 위해 전장 유전체 해독 및 비교 게놈 연구를 수행합니다.';
                     if (title.includes('꿀벌') && (title.includes('영양') || title.includes('사료'))) return '기후 변화로 인한 밀원 부족에 대응하여 꿀벌의 생리적 요구도에 최적화된 유전체 기반 대체 사료 및 영양 보급 기술을 개발합니다.';
@@ -184,126 +259,62 @@
                 }
             }
 
-            function getTranslatedAgency(agency, lang) {
-                if (lang !== 'en') return agency;
-                const mapping = {
-                    '질병관리본부': 'KCDC (Korea Centers for Disease Control and Prevention)',
-                    '질병관리청': 'KDCA (Korea Disease Control and Prevention Agency)',
-                    '국립농업과학원': 'NAS (National Academy of Agricultural Science)',
-                    '농촌진흥청': 'RDA (Rural Development Administration)',
-                    '한국연구재단': 'NRF (National Research Foundation of Korea)',
-                    '(주)LG전자': 'LG Electronics Inc.',
-                    'LG전자(주)': 'LG Electronics Inc.',
-                    '강원지방기상청': 'Gangwon Regional Meteorological Administration',
-                    '주식회사 우정비에스씨': 'Woojung BSC Inc.',
-                    '성균관대학교산학협력단': 'SKKU Industry-Academic Cooperation Foundation',
-                    '에스텍시스템(주)': 'S-Tec System Co., Ltd.',
-                    '(재)한국여성과학기술인지원센터': 'WISET',
-                    '한국여성과학기술인육성재단': 'WISET',
-                    '인천과학예술영재학교': 'Incheon Academy of Science and Arts',
-                    '인천대학교': 'Incheon National University',
-                    '주식회사 팜클': 'Pharmcle Co., Ltd.',
-                    '국제개발협력학회': 'KAIDEC',
-                    '서울특별시 미래한강본부': 'Hangang River Headquarters, Seoul'
-                };
-                return mapping[agency] || agency;
-            }
-
-            function getTranslatedPI(pi, lang) {
-                if (lang !== 'en') return pi;
-                const mapping = {
-                    '권형욱': 'Prof. Hyung Wook Kwon',
-                    '이명렬': 'Dr. Myung-Lyeol Lee',
-                    '배양섭': 'Prof. Yang-Seop Bae',
-                    '최병조': 'Dr. Byung-Cho Choi',
-                    '김현지': 'Dr. Hyun-Jee Kim'
-                };
-                return mapping[pi] || pi;
-            }
-
-            function getTranslatedTitle(title, lang) {
-                if (lang !== 'en') return title;
-                const mapping = {
-                    '권역별 기후변화 매개체 감시 거점센터': 'Regional Climate Change Vector Surveillance Center',
-                    '기후변화에 따른 식생과 주요 화분매개곤충의 디커플링 실태조사': 'Investigation on Decoupling of Vegetation and Key Pollinator Insects under Climate Change',
-                    '질병저항성 꿀벌 계통의 저항성 유전체 발굴 및 발현 메커니즘 분석': 'Discovery of Resistance Genomes and Expression Mechanisms in Disease-Resistant Honeybee Lines',
-                    '꿀벌의 새로운 nutrient sensor 기능분석 및 화학감각기능과 계급분화 조절 상관 메커니즘 연구': 'Functional Analysis of Novel Nutrient Sensors in Honeybees and Correlation with Chemosensory and Caste Differentiation',
-                    '한국 서식 모기 퇴치 기술 개발': 'Development of Vector Mosquito Abatement Technologies in Korea',
-                    '양봉산업 지원을 위한 생물기상정보 개발II 연구용역': 'Biometeorological Information Development for Apiculture Support II',
-                    '식물유래복합성분을 이용한 절지동물 매개 감염병 예방용 기피제 개발': 'Development of Essential Oil-Based Repellents for Arthropod-Borne Disease Prevention',
-                    '생태별 모기 발생패턴 분석 및 온도와 모기 생리 파라메터 연구를 통한 감염병 예측모델 적용': 'Infectious Disease Prediction Modeling via Ecological Mosquito Occurrence and Temperature-Dependent Physiological Parameters',
-                    '꿀벌의 기후변화 비적응과 관련한 분자신경 마커 분석 및 반응 예측 모델 개발': 'Molecular Neural Markers and Prediction Models of Honeybee Non-Adaptation under Climate Change',
-                    '이상기상 대응 꿀벌의 비적응 경보시스템 구축': 'Establishment of Non-Adaptation Warning Systems for Honeybees under Weather Anomalies',
-                    '융복합기반기술을 이용한 감염병 매개곤충 제어 플랫폼 구축': 'Establishment of Vector Insect Control Platform using Convergence Technologies',
-                    '꿀벌 분자유전육종 기반조성 및 유전체 기반 대체사료 개발': 'Molecular Genetic Breeding Foundations and Genome-Based Pollen Substitute Development in Honeybees',
-                    '국내주요얼룩날개모기종의 마이크로바이옴DB구축을 통한 말라리아 매개모기의 역학 분석': 'Epidemiologic Analysis of Malaria Vectors via Microbiome Database construction of Korean Anopheles species',
-                    '독일바퀴 먹이습성을 이용한 유인제 및 기피제 개발': 'Development of Attractants and Repellents based on German Cockroach Feeding Habits',
-                    '긴털가루진드기 생태 및 살비 메커니즘 규명': 'Ecology and Acaricidal Mechanisms of Tyrophagus putrescentiae',
-                    '꿀벌 화분 대체사료 개발 및 안전성 평가 기술 개발': 'Development and Safety Evaluation of Pollen Substitutes for Honeybees',
-                    '융복합 기반기술 기반 감염병-매개체 상호연구를 통한 지속가능한 감염병 안전망 구축 공동기획연구': 'Joint Planning Research for Sustainable Infectious Disease Safety Nets through Pathogen-Vector Interactions',
-                    '작은빨간집모기와 동양집모기의 마이크로바이옴 데이터베이스 구축': 'Establishment of Microbiome Database for Culex tritaeniorhynchus and Culex pipiens pallens',
-                    '국내 서식 말라리라 매개 모기(Anopheles) 형태 및 분자생물학적 분류 연구': 'Morphological and Molecular Classification of Malaria Vectors (Anopheles) in Korea',
-                    '화분매개벌을 이용한 과수 화상병 방제기술 개발': 'Development of Fire Blight Abatement Technology using Pollinating Bees',
-                    '꿀벌 화분 대체사료 개발 및 유전자의 발현과 건강 상호 연관성 평가': 'Pollen Substitute Development and Health-Gene Expression Interrelations in Honeybees',
-                    '틔운미니에서 발생하는 곤충 Behavior 평가를 통한 벌레 저감 검증': 'Insect Behavior Evaluation for Bug Reduction Efficacy in Indoor Gardening Appliance',
-                    '웨스트나일열 매개모기 마이크로바이옴 분석': 'Microbiome Analysis of West Nile Fever Vector Mosquitoes',
-                    '잡스뉴올킬스마트유제(델타메트린)제품의 살충효과 평가': 'Insecticidal Efficacy Evaluation of Jabs New All-Kill Smart Emulsion',
-                    '내츄라지과립(스피노사드)제품의 살충효과 평가': 'Insecticidal Efficacy Evaluation of Natura G Granules',
-                    '[일반연구]웨스트나일열 매개모기인 금빛숲모기의 마이크로바이옴 분석': 'Microbiome Profiling of West Nile Vector Ochlerotatus ochlerotatus',
-                    '건강한 봉군 유지를 위한 꿀벌의 최적 영양 분석 및 생리적 대응 기작 구명': 'Optimal Nutrition Analysis and Physiological Response Mechanisms for Healthy Honeybee Colonies',
-                    '밀원/재래꿀벌 양봉산물 특성 및 효용 가치 증진기술 개발': 'Enhancing the Value and Profiling of Native and Western Honeybee Beehive Products',
-                    '2022 KOICA 민관협력 인큐베이팅 프로그램 현지 지역조사(방글라데시 라즈샤히시)': 'KOICA Civil-Private Partnership Incubating Program Local Survey (Rajshahi, Bangladesh)',
-                    '기후변화 요인별 꿀벌 비적응시 발생하는 이상 요인 탐색': 'Investigation of Anomalous Stress Factors under Climate-induced Honeybee Non-Adaptation',
-                    '기후변화에 따른 꿀벌 이상현상 조사 및 꿀벌 비적응 요인 연구(2단계)': 'Survey on Honeybee Abnormalities and Non-Adaptation Factors under Climate Change (Phase 2)',
-                    '이상기온 대응 꿀벌 스마트 관리 기술 개발': 'Development of Smart Management Technologies for Honeybees under Weather Anomalies',
-                    '한강 야생벌 살리기 기본구상 용역': 'Basic Master Plan for Wild Bee Conservation along the Hangang River',
-                    '이상기온 대응 꿀벌 육종 유전자원 플랫폼 개발': 'Development of Honeybee Breeding Genetic Resource Platforms under Weather Anomalies'
-                };
-                return mapping[title] || title;
+            function formatPeriod(period) {
+                const { start, end, openEnded } = parsePeriod(period);
+                if (!start && !end) return escapeHtml(period || '');
+                const endText = openEnded ? t('projOngoingEnd') : end;
+                return `${escapeHtml(start)} ~ ${escapeHtml(endText)}`;
             }
 
             function renderGrid() {
                 grid.innerHTML = '';
                 const lang = (typeof labInfo !== 'undefined') ? labInfo.currentLang : 'ko';
-                
+
                 const filtered = projectsData.filter(p => {
                     if (currentFilter === 'all') return true;
                     return currentFilter === 'ongoing' ? isOngoing(p.period) : !isOngoing(p.period);
                 });
 
+                if (!filtered.length) {
+                    grid.innerHTML = `<p class="projects-empty" style="grid-column: 1 / -1; text-align: center; color: var(--text-muted); padding: 3rem 1rem;">${escapeHtml(t('projectsEmpty'))}</p>`;
+                    return;
+                }
+
                 filtered.forEach(p => {
                     const ongoing = isOngoing(p.period);
                     const card = document.createElement('div');
                     card.className = 'project-card';
-                    
-                    const title = getTranslatedTitle(p.title, lang);
-                    const agency = getTranslatedAgency(p.agency, lang);
-                    const pi = getTranslatedPI(p.pi, lang);
-                    
+                    const category = L(p, 'category');
+
                     card.innerHTML = `
                         <div class="status-badge ${ongoing ? 'status-active' : 'status-completed'}">
-                            <i class="fas ${ongoing ? 'fa-sync-alt fa-spin' : 'fa-check-circle'}"></i>
-                            ${ongoing ? (lang === 'en' ? 'ACTIVE' : '수행중') : (lang === 'en' ? 'COMPLETED' : '완료')}
+                            <i class="fas ${ongoing ? 'fa-sync-alt fa-spin' : 'fa-check-circle'}" aria-hidden="true"></i>
+                            ${escapeHtml(t(ongoing ? 'statusActive' : 'statusCompleted'))}
                         </div>
-                        <h3>${title}</h3>
+                        <h3>${escapeHtml(L(p, 'title'))}</h3>
                         <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.5; border-left: 3px solid var(--accent-color); padding-left: 10px;">
-                            ${getProjectSummary(p.title, lang)}
+                            ${escapeHtml(getProjectSummary(p.title || '', lang))}
                         </p>
                         <div class="project-info">
                             <div class="info-item">
-                                <i class="fas fa-user-tie"></i>
-                                <span class="label">PI</span>
-                                <span>${p.pi}</span>
+                                <i class="fas fa-user-tie" aria-hidden="true"></i>
+                                <span class="label">${escapeHtml(t('projPI'))}</span>
+                                <span>${escapeHtml(L(p, 'pi'))}</span>
                             </div>
                             <div class="info-item">
-                                <i class="fas fa-university"></i>
-                                <span class="label">Agency</span>
-                                <span>${p.agency}</span>
+                                <i class="fas fa-university" aria-hidden="true"></i>
+                                <span class="label">${escapeHtml(t('projAgency'))}</span>
+                                <span>${escapeHtml(L(p, 'agency'))}</span>
                             </div>
+                            ${category ? `<div class="info-item">
+                                <i class="fas fa-folder-open" aria-hidden="true"></i>
+                                <span class="label">${escapeHtml(t('projProgram'))}</span>
+                                <span>${escapeHtml(category)}</span>
+                            </div>` : ''}
                             <div class="info-item">
-                                <i class="fas fa-calendar-alt"></i>
-                                <span class="label">Period</span>
-                                <span>${p.period} <small style="opacity: 0.7;">(1 Agency)</small></span>
+                                <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+                                <span class="label">${escapeHtml(t('projPeriod'))}</span>
+                                <span>${formatPeriod(p.period)}</span>
                             </div>
                         </div>
                     `;
@@ -313,7 +324,8 @@
 
             tabs.forEach(tab => {
                 tab.addEventListener('click', () => {
-                    tabs.forEach(t => t.classList.remove('active'));
+                    tabs.forEach(el => { el.classList.remove('active'); el.setAttribute('aria-pressed', 'false'); });
+                    tab.setAttribute('aria-pressed', 'true');
                     tab.classList.add('active');
                     currentFilter = tab.dataset.filter;
                     renderGrid();

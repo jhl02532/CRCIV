@@ -1,0 +1,75 @@
+{
+  "issue": 50,
+  "year": 2026,
+  "month": 1,
+  "topic_en": "In Search of the Worker Bees",
+  "sections_en": [
+    {
+      "title": "Vector-Borne Disease News",
+      "items": [
+        "In Search of the Worker Bees"
+      ]
+    },
+    {
+      "title": "January Academic & Research Activities",
+      "items": [
+        "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+        "SCI paper published"
+      ]
+    },
+    {
+      "title": "External Events",
+      "items": [
+        "Participation in the PAG Conference",
+        "Field validation of an AI-based vector surveillance system in Thailand"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "section": "Vector-Borne Disease News",
+      "title": "In Search of the Worker Bees (CCD; Colony Collapse Disorder)",
+      "paragraphs": [
+        "CCD refers to the phenomenon in which worker bees disappear from a hive. It is characterized by the rapid collapse of the colony as the worker bees, which are essential for colony maintenance, fail to return, even though the queen, the larvae, and some food stores remain.",
+        "Rather than arising from a single cause, CCD is known to result from the interaction of multiple factors, including pathogens (viruses and parasites), exposure to pesticides and insecticides, monotonous foraging environments, and climate change and environmental stress. Recent studies show that CCD is not simply a matter of losing individual bees, but the cumulative result of weakened immune function, behavioral abnormalities, and reduced foraging ability in honey bees. Accordingly, CCD is recognized as an important vector-organism health issue directly linked to ecosystem stability and agricultural productivity."
+      ],
+      "figures": [
+        "Figure 1. Various causes of CCD"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: SCI Paper Published",
+      "title": "Chronic Heat Stress and Honey Bees",
+      "paragraphs": [
+        "As climate change makes summer heat waves more frequent, insects are exposed to chronic heat stress affecting their thermoregulation, metabolism, and behavior as a whole. The honey bee (Apis mellifera) is a social insect that must keep the temperature inside the colony constant, so under high-temperature conditions its foraging, learning, and cognitive functions are likely to be affected at the same time. Because foraging behavior in particular is directly linked to colony survival, it is important to determine how heat stress affects the motivation to search for food.",
+        "An integrated model linking the behavioral, physiological, and molecular levels",
+        "In this study, honey bees were reared for an extended period at 25℃ (average summer temperature) and 35℃ (chronic heat stress), and the effects of heat stress on honey bee foraging function were analyzed at the behavioral, physiological, and molecular levels.",
+        "In sucrose responsiveness (PER) tests on 18-day-old worker bees, individuals kept at 35℃ showed significantly reduced responsiveness. In contrast, their response to high sucrose concentrations was maintained, confirming that heat stress selectively affects the motivational system. At the molecular level, heat stress response genes and olfaction-related genes were upregulated, whereas genes associated with maturation, aging, learning, and memory were markedly downregulated. This study is the first to show, in an integrated manner at both the behavioral and molecular levels, that chronic heat stress disrupts the honey bee's 'foraging motivation – cognitive function – colony development' in a stepwise manner."
+      ],
+      "figures": [
+        "Figure 2. Overview of the experimental design for chronic heat stress in honey bees",
+        "Figure 3. Results of the analysis of 11 genes, showing that under high-temperature conditions honey bees upregulate heat-tolerance genes to cope with heat stress, olfactory dependence changes, and cognitive and behavioral functions such as learning and memory are suppressed."
+      ]
+    },
+    {
+      "section": "Participation in the Plant & Animal Genome Conference 2026",
+      "title": "International Academic Exchange on Genome-Based Studies of Honey Bee Population Evolution and Conservation",
+      "paragraphs": [
+        "This conference is the world's largest international meeting in the field of plant and animal genome research, serving as a forum where the latest genome analysis techniques and population genetics findings are shared. At the conference, the Sensory Neurobiology Team gave a poster presentation entitled \"Genome Assembly and Population Dynamics Reveal Introgression Patterns in Korean Apis cerana.\" The study performed whole-genome assembly and population genetic analyses of Korean Apis cerana and presented results identifying patterns of gene flow (introgression) from exotic lineages from temporal and spatial perspectives. Participation in this PAG conference provided an opportunity to share the outcomes of honey bee genome research with international researchers and to broaden the discussion on honey bee conservation and genome-based management strategies in the Asian region."
+      ],
+      "figures": [
+        "Figure 4. Conceptual diagram of the genome along a time axis, explaining hybridization and maladaptation following the collapse of honey bee populations."
+      ]
+    },
+    {
+      "section": "Field Validation of an AI-Based Vector Surveillance System in Thailand",
+      "title": "Overseas Field Application and Validation of AI-Based Vector Surveillance Technology",
+      "paragraphs": [
+        "From January 18 to January 31, the Convergence Research Center for Insect Vectors conducted a field validation trial of its AI-based vector surveillance system in Thailand. The trial aimed to verify the operational stability and field applicability of the equipment by deploying vector-trapping devices and the AI analysis system in a real outdoor environment. On site, the team checked each step in turn: installing the AI-based vector collection devices, setting the collection conditions, checking the power and communication environment, and classifying the captured vectors and collecting data in the field. Through this field validation in Thailand, the team secured baseline data for building field surveillance systems in areas at risk of infectious diseases."
+      ],
+      "figures": [
+        "Figure 5. Photos from the field site in Thailand"
+      ]
+    }
+  ]
+}

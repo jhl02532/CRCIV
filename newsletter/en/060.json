@@ -1,0 +1,122 @@
+{
+  "issue": 60,
+  "year": 2026,
+  "month": 11,
+  "topic_en": "Mosquitoes That Don’t Disappear in Winter: How Culex pipiens pallens Overwinters",
+  "sections_en": [
+    {
+      "title": "Vector-Borne Disease News",
+      "items": [
+        "Mosquitoes that don’t disappear in winter: overwintering of Culex pipiens pallens"
+      ]
+    },
+    {
+      "title": "November Academic & Research Activities",
+      "items": [
+        "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+        "SCI paper published – Microbiome of the Culex pipiens complex in Korea",
+        "SCI paper published – Bacterial communities and Wolbachia in 11 wetland mosquito species",
+        "SCI paper published – Effects of diet on honey bee learning and memory",
+        "Poster presentations at the Bio Festival (Jeong-Hyeon Lee, Encouragement Award; Dareum Heo)",
+        "Protein Engineering Team (Prof. Joon Tae Park)",
+        "SCI paper published – Rapid toxicity assessment using barbel steed (Hemibarbus labeo) cells",
+        "Virology Team (Prof. Jung-Yong Yeh)",
+        "SCI paper published – Suppression of Japanese encephalitis virus with multi-target siRNAs",
+        "SCI paper published – Elimination of Mycoplasma contamination from HeLa cells"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "section": "Vector-Borne Disease News",
+      "title": "Mosquitoes That Don’t Disappear in Winter: Overwintering of Culex pipiens pallens",
+      "paragraphs": [
+        "In November, as temperatures fall, most mosquitoes vanish from sight, but not all of them disappear. The northern house mosquito (Culex pipiens pallens), the most common mosquito in cities, switches from blood to sugar in autumn to build up body fat and spends the winter as diapausing adult females in warm, sheltered places such as basements, sewers, and caves. When temperatures rise the following spring, they become active again and resume blood-feeding and egg-laying. The underground form (Culex pipiens form molestus), which belongs to the same Culex pipiens complex, keeps breeding through the winter in underground spaces that stay warm all year, such as septic tanks and sumps beneath apartment buildings, and can lay its first batch of eggs without a blood meal. This is why people are sometimes bitten by mosquitoes indoors even in the middle of winter. The Culex pipiens complex can transmit pathogens such as West Nile virus, so managing standing water in underground spaces and reducing overwintering mosquitoes, even in winter, is the starting point for reducing mosquito numbers the following year.",
+        "Overwintering cycle: ① diapause preparation (sugar feeding and fat accumulation in autumn) → ② overwintering (adults overwinter in basements and sewers) → ③ winter breeding (form molestus in septic tanks and sumps) → ④ spring activity (blood-feeding and egg-laying resume as temperatures rise). Winter management: inspect septic tanks and sumps · remove standing water underground · repair window screens."
+      ],
+      "figures": [
+        "Figure 1. Overwintering and winter activity of the Culex pipiens complex"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: SCI Paper Published",
+      "title": "Mapping the Microbiome of the Culex pipiens Complex in Korea",
+      "paragraphs": [
+        "The mosquito microbiome is shaped by both the host’s genetic background and its habitat, but it is difficult to separate these two factors in field populations. In particular, when a single bacterium such as the endosymbiont Wolbachia dominates the community, it can mask the distribution of other bacteria.",
+        "Nationwide Survey of the Culex pipiens Complex at 23 Sites",
+        "Together with the Korea Disease Control and Prevention Agency (KDCA), researcher Jeong-Hyeon Lee used 16S rRNA gene analysis to examine the bacterial communities of Cx. pipiens pallens and Cx. pipiens form molestus collected in August 2022 at 23 sites in 22 surveillance areas nationwide. Wolbachia accounted for an average of 45.1% (up to 94.7%) of the total bacterial community, and beneath this dominance, populations from Jeju Island and the mainland harbored distinct bacterial communities. In contrast, there was little clear difference between the two forms, which differ in blood-host preference and diapause traits. This study is the first nationwide survey to show that the microbiome of the Culex pipiens complex in Korea is shaped more by geography than by host form. The study was published in Frontiers in Microbiology."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Sensory Neurobiology Team: SCI Paper Published",
+      "title": "What Shapes the Bacterial Communities of 11 Wetland Mosquito Species",
+      "paragraphs": [
+        "Whether mosquito bacterial communities differ by host species or by habitat has been difficult to determine, because different species are collected in different places. The team addressed this question by comparing several mosquito species that live together in the same wetlands.",
+        "Host Species Is the Strongest Determinant of Bacterial Communities",
+        "Researcher Jeong-Hyeon Lee compared the bacterial communities of 11 mosquito species collected from two wetlands in Korea using 16S rRNA gene analysis. Host species explained about 60% of the variation in community structure, whereas collection site accounted for only 4–11%. The mosquito species fell clearly into two groups according to the level of Wolbachia infection, and the more Wolbachia dominated a species, the fewer kinds of other bacteria it harbored. Acinetobacter was found in all species, and microbiome data were reported for the first time for some species. These results provide baseline data for developing symbiont-based vector control strategies in temperate East Asia. The study was published in Microbial Ecology."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Sensory Neurobiology Team: SCI Paper Published",
+      "title": "Bee Bread and Acacia Honey Improve Honey Bee Memory",
+      "paragraphs": [
+        "Honey bees find food by learning and remembering the association between floral scents and food. As climate change reduces nectar sources and makes bees more dependent on supplementary feed, how the type of food affects honey bee learning and memory has not been sufficiently understood.",
+        "Comparing Learning and Memory by Diet Composition",
+        "Dr. Hyunjee Kim’s research team fed newly emerged worker bees for 15 days with either ① sugar syrup together with bee bread or sugar syrup alone, or ② acacia honey or sugar-fed honey (honey produced by feeding bees sugar), and then used the proboscis extension response (PER) to assess sucrose responsiveness, odor–food associative learning, and 1-hour and 24-hour memory. Sucrose responsiveness did not differ, but bees that also received bee bread showed stronger learning responses and better 1-hour memory (62.18% vs. 32.97%), and bees fed acacia honey also showed better 1-hour memory (34.18% vs. 4.94%). There were no differences in 24-hour memory or survival. These results can inform feeding strategies that support honey bee learning and memory. The study was published in Insects."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Sensory Neurobiology Team: Bio Festival",
+      "title": "Jeong-Hyeon Lee Receives an Encouragement Award at the Bio Festival",
+      "paragraphs": [
+        "At the 2026 College of Life Sciences and Bioengineering Bio Festival (Anchor (RISE)–College of Life Sciences and Bioengineering Research Presentations), researcher Jeong-Hyeon Lee received an Encouragement Award for a poster presentation. Under the title “Genomic Resources and Population Genomics Reveal Cryptic Continental Introgression in the Korean Native Honeybee, Apis cerana koreana,” the presentation brought together a chromosome-level reference genome of the Korean native honey bee, the genomes of seven breeding lines from the national seed bank, and whole-genome analysis of 442 individuals. The Korean native honey bee is distinguished as an independent lineage, but continental-derived gene flow was detected in some individuals, pointing to the need for genetic monitoring to conserve the native honey bee."
+      ],
+      "figures": [
+        "Photo 1. Poster presentation (left) and Encouragement Award (right) at the Bio Festival (Jeong-Hyeon Lee)"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: Bio Festival",
+      "title": "Presentation on Antennal and Maxillary Palp Sensilla of Three Culicoides Species",
+      "paragraphs": [
+        "At the same event, researcher Dareum Heo presented a poster titled “Morphological characteristics of antennal and maxillary palpal sensilla in three East Asian biting midges, Culicoides.” Scanning electron microscopy showed that C. arakawae had more antennal sensilla than the other two species, and some sensilla were found only in particular species. In addition, the sensilla on the third segment of the maxillary palp were clustered inside a sensory pit in C. arakawae and C. tainanus, whereas in C. punctatus they were scattered over the surface, revealing differences among species."
+      ],
+      "figures": [
+        "Photo 2. Poster presentation at the Bio Festival (Dareum Heo)"
+      ]
+    },
+    {
+      "section": "Protein Engineering Team: SCI Paper Published",
+      "title": "Assessing Toxicity in Six Hours Using Barbel Steed Cells",
+      "paragraphs": [
+        "Toxicity assessment using fish cells makes it possible to screen chemicals for toxicity in advance while reducing animal testing. A rapid assessment method using six-hour exposure under low-serum conditions had been applied to cells of other fish species but had not been validated in cells of the barbel steed (Hemibarbus labeo).",
+        "Rapid 6-Hour Assessment Method Validated in Barbel Steed Cells",
+        "The team exposed barbel steed-derived cells to seven chemicals for six hours in medium containing 1% fetal bovine serum and then assessed cell viability and DNA damage. Benzo[a]pyrene reduced cell viability in a concentration-dependent manner, and its half-maximal effective concentration (EC₅₀) was similar in barbel steed cells (522 ppm) and roundtail paradise fish (Macropodus ocellatus) cells (530 ppm). At half the EC₅₀, comet tail length increased by 58.7% and 69.0%, respectively, and DNA damage responses were also confirmed for other substances with reported genotoxicity. This method can be used for early screening of the cytotoxicity and DNA-damaging potential of candidate therapeutics for infectious diseases of aquatic organisms. The study was published in Molecular & Cellular Toxicology."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Virology Team: SCI Paper Published",
+      "title": "Suppressing Japanese Encephalitis Virus with Multi-Target siRNAs",
+      "paragraphs": [
+        "Japanese encephalitis virus is a major cause of viral encephalitis in the Asia-Pacific region, yet vaccination coverage remains insufficient and no antiviral therapeutics have been approved. RNA interference (RNAi) is a promising strategy for suppressing viral gene expression in a sequence-specific manner.",
+        "Antiviral Effects of a Multi-Target siRNA Cocktail",
+        "The Virology Team (Prof. Jung-Yong Yeh) designed small interfering RNAs (siRNAs) targeting prM, NS1, NS3, and NS5, essential genes of Japanese encephalitis virus, and evaluated their effects in HeLa cells. Each siRNA reduced viral protein expression and the production of infectious virus while keeping cell viability above 85%, and a cocktail combining several siRNAs lowered viral replication to about 5–6% of the control level. No increase in PKR phosphorylation, an indicator of the innate immune response, was observed. These results lay the groundwork for developing RNAi-based antiviral strategies against flaviviruses, including Japanese encephalitis virus. The study was published in Scientific Reports."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Virology Team: SCI Paper Published",
+      "title": "Eliminating Mycoplasma, a Persistent Problem in Cell Culture",
+      "paragraphs": [
+        "Mycoplasma contamination is common in continuous cell line cultures and can alter cell physiology and gene expression, leading to erroneous experimental results. Contaminated cells are usually discarded, but an effective elimination method is needed to rescue valuable cell lines.",
+        "An Elimination Method Combining Gene Transfer and G418 Treatment",
+        "The team introduced a neomycin resistance gene into Mycoplasma-contaminated HeLa cells to make them resistant to aminoglycoside antibiotics, and then applied high-concentration G418 (Geneticin) treatment and single-cell cloning to eliminate the Mycoplasma completely. Elimination was confirmed by 16S rRNA gene PCR and fluorescence staining with a Mycoplasma-specific antibody. In addition, the transfection efficiency and expression of a fluorescent reporter increased markedly in the decontaminated cells. This method offers a simple yet effective long-term strategy for eliminating contamination from cell lines. The study was published in Scientific Reports."
+      ],
+      "figures": []
+    }
+  ]
+}

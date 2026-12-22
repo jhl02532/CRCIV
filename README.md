@@ -77,7 +77,18 @@ CRCIV의 공식 홈페이지입니다. 곤충 감각생리, 질병 매개체 제
 
 ## 📰 뉴스레터
 
-새 호 PDF를 `newsletter/` 폴더에 넣고 `python3 scratch/newsletter_sync.py`를 실행하면 파일 이름 정리, 표지 이미지 생성, `newsletter_data.json` 갱신이 한 번에 됩니다(`pymupdf` 필요).
+새 호 PDF를 `newsletter/` 폴더에 넣고 `python3 tools/newsletter_sync.py`를 실행하면 파일 이름 정리, 표지 이미지 생성, `newsletter_data.json` 갱신이 한 번에 됩니다(`pymupdf` 필요). 영문 번역은 `newsletter/en/NNN.json`(`topic_en`, `sections_en`, `articles`)에 두면 카드와 영문 보기(`newsletter-issue.html?issue=NNN`)에 반영됩니다.
+
+## 🌐 영어 버전
+
+- 화면 문구: `assets/js/lab_info.js`의 `ko`/`en` `translations`, 또는 각 페이지의 `labInfo.addTranslations({ko, en})`. HTML 요소에는 `data-translate="키"`를 붙입니다.
+- 데이터: 같은 항목에 `title_en`, `summary_en`, `agency_en`처럼 `_en` 필드를 두면 영어 모드에서 `L(obj, 'title')`가 자동으로 고릅니다. 동기화 스크립트는 기존 `_en` 필드를 지우지 않습니다.
+- 블로그 리뷰 본문(`assets/posts/*.md`)과 뉴스레터 PDF 원문은 한국어만 있습니다.
+
+## 🔧 데이터 갱신과 점검
+
+- `update_data.command`(또는 `bash tools/sync.sh`): 엑셀 → 과제·논문, 뉴스레터 PDF → 목록, 마지막으로 점검까지 한 번에 실행합니다.
+- `python3 tools/validate.py`: 데이터 파일 형식·중복·누락 파일을 점검합니다. GitHub에 푸시할 때마다 Actions에서도 자동으로 돌아갑니다.
 
 ---
 

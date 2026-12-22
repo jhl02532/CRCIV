@@ -1,42 +1,133 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-title-key="pageTitlePost" data-desc-key="metaDescPost">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Post | CRCIV Blog</title>
+    <!-- 화면을 그리기 전에 테마·언어를 적용해 깜박임을 막습니다 -->
+    <script>(function(){try{var d=document.documentElement,t=localStorage.getItem('theme'),l=localStorage.getItem('lang');if(t)d.setAttribute('data-theme',t);if(l==='en'){d.lang='en';d.classList.add('i18n-pending');setTimeout(function(){d.classList.remove('i18n-pending')},2000);}}catch(e){}})();</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap">
+    <title>블로그 글 | CRCIV</title>
+    <meta name="description" content="CRCIV 연구팀의 논문 리뷰.">
+    <meta property="og:title" content="Blog Post | CRCIV">
+    <meta property="og:description" content="Paper reviews from the CRCIV research team.">
+    <meta property="og:url" content="https://jhl02532.github.io/CRCIV/post.html">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://jhl02532.github.io/CRCIV/assets/img/hero_poster.jpg">
     <!-- Styles -->
     <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/search.css">
     <link rel="stylesheet" href="assets/css/blog.css">
-    <!-- Markdown Parser -->
-    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <style>
+        /* 고정 헤더(80px) 아래에서 시작 */
+        main.article-container {
+            margin-top: calc(80px + 3rem);
+            min-height: 0;
+        }
+        #breadcrumbs {
+            margin-bottom: 2rem;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+        #breadcrumbs a {
+            color: inherit;
+            text-decoration: none;
+        }
+        #breadcrumbs a:hover {
+            color: var(--accent-color);
+            text-decoration: underline;
+        }
+        .post-lang-notice {
+            margin: 0 0 2rem;
+            padding: 0.9rem 1.2rem;
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--accent-color);
+            border-radius: 8px;
+            background: var(--bg-gray);
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        .post-status {
+            padding: 3rem 2rem;
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            background: var(--bg-gray);
+            text-align: center;
+        }
+        .post-status h2 {
+            margin: 1rem 0 0.5rem;
+            border: 0;
+            padding: 0;
+        }
+        .post-status .btn-back {
+            display: inline-block;
+            margin-top: 1.5rem;
+            color: var(--accent-color);
+            font-weight: 700;
+        }
+        .article-content img {
+            max-width: 100%;
+            height: auto;
+        }
+        .article-content table {
+            display: block;
+            overflow-x: auto;
+            border-collapse: collapse;
+        }
+        .article-content th,
+        .article-content td {
+            border: 1px solid var(--border-color);
+            padding: 0.4rem 0.7rem;
+        }
+        /* blog.css의 밝은 색 고정값을 다크 모드에서도 읽히게 */
+        .article-tags {
+            border-top-color: var(--border-color);
+        }
+        .article-tag {
+            background: var(--bg-gray);
+            color: var(--text-muted);
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .article-tags:empty {
+            display: none;
+        }
+        [data-theme="dark"] .article-category {
+            color: #0f172a;
+        }
+    </style>
+    <!-- Markdown Parser (버전 고정) -->
+    <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
 </head>
 <body class="bg-white">
 
     <header></header>
 
-    <main class="article-container">
-        <nav id="breadcrumbs" style="margin-bottom: 2rem; font-size: 0.9rem; color: var(--text-muted);">
-            <a href="index.html" style="color: inherit; text-decoration: none;">Home</a> / 
-            <a href="blog.html" style="color: inherit; text-decoration: none;">Blog</a> / 
-            <span id="post-category-breadcrumb">Loading...</span>
+    <main class="article-container" id="main-content">
+        <nav id="breadcrumbs" aria-label="Breadcrumb" data-translate-aria="postBreadcrumb">
+            <a href="index.html" data-translate="postNavHome">홈</a> /
+            <a href="blog.html" data-translate="postNavBlog">블로그</a> /
+            <span id="post-category-breadcrumb" aria-current="page" data-translate="loading">불러오는 중...</span>
         </nav>
 
         <article id="post-content-area">
             <div class="article-header">
-                <span class="article-category" id="post-category">...</span>
-                <h1 class="article-title" id="post-title">Loading post...</h1>
+                <span class="article-category" id="post-category" hidden></span>
+                <h1 class="article-title" id="post-title" data-translate="postLoadingTitle">포스트를 불러오는 중...</h1>
                 <div class="article-meta">
-                    <span id="post-date"><i class="far fa-calendar-alt"></i> ...</span>
-                    <span><i class="far fa-user"></i> CRCIV Team</span>
+                    <span id="post-date" hidden><i class="far fa-calendar-alt" aria-hidden="true"></i> <time></time></span>
+                    <span><i class="far fa-user" aria-hidden="true"></i> <span data-translate="postAuthorShort">CRCIV 연구팀</span></span>
                 </div>
             </div>
 
-            <div id="markdown-body" class="article-content">
+            <p class="post-lang-notice" id="post-lang-notice" lang="en" hidden></p>
+
+            <div id="markdown-body" class="article-content" aria-live="polite">
                 <div style="text-align:center; padding: 5rem 0; opacity: 0.5;">
-                    <i class="fas fa-spinner fa-spin fa-2x"></i>
-                    <p>마크다운 파일을 불러오는 중입니다...</p>
+                    <i class="fas fa-spinner fa-spin fa-2x" aria-hidden="true"></i>
+                    <p data-translate="postLoadingBody">본문을 불러오는 중입니다...</p>
                 </div>
             </div>
 
@@ -44,10 +135,10 @@
         </article>
 
         <div class="article-footer">
-            <img src="https://via.placeholder.com/150/0f172a/ffffff?text=Director" alt="Author" class="author-img">
+            <img src="assets/img/favicon.svg" alt="" class="author-img" width="80" height="80">
             <div class="author-info">
-                <h4>CRCIV Research Team</h4>
-                <p>본 포스팅은 CRCIV 연구팀에서 작성한 마크다운 기반 리뷰입니다.</p>
+                <h4 data-translate="postAuthorTeam">CRCIV 연구팀</h4>
+                <p data-translate="postAuthorNote">본 포스팅은 CRCIV 연구팀에서 작성한 논문 리뷰입니다.</p>
             </div>
         </div>
     </main>
@@ -57,70 +148,186 @@
     <!-- Scripts -->
     <script src="assets/js/lab_info.js"></script>
     <script src="assets/js/layout.js"></script>
-    
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            console.log("Post Loader Initialized");
-            
-            const urlParams = new URLSearchParams(window.location.search);
-            const postId = urlParams.get('id');
-            console.log("Post ID from URL:", postId);
 
+    <script>
+        labInfo.addTranslations({
+            ko: {
+                pageTitlePost: '블로그 글 | CRCIV',
+                pageTitlePostFmt: '{title} | CRCIV 블로그',
+                metaDescPost: 'CRCIV 연구팀의 논문 리뷰.',
+                postBreadcrumb: '현재 위치',
+                postNavHome: '홈',
+                postNavBlog: '블로그',
+                loading: '불러오는 중...',
+                postLoadingTitle: '포스트를 불러오는 중...',
+                postLoadingBody: '본문을 불러오는 중입니다...',
+                postAuthorShort: 'CRCIV 연구팀',
+                postAuthorTeam: 'CRCIV 연구팀',
+                postAuthorNote: '본 포스팅은 CRCIV 연구팀에서 작성한 논문 리뷰입니다.',
+                postKoreanOnly: '',
+                postLoadErrorTitle: '내용을 불러올 수 없습니다',
+                postLoadErrorFile: '본문 파일({path})을 불러오지 못했습니다.',
+                postLocalWarning: '파일을 브라우저에서 바로 열면(file://) 보안 정책 때문에 본문을 불러올 수 없습니다. 로컬 서버(예: VS Code Live Server)로 열어 주세요.',
+                postNotFoundTitle: '글을 찾을 수 없습니다',
+                postNotFound: '주소가 잘못되었거나 삭제된 글입니다.',
+                postMissingId: '어떤 글을 볼지 주소에 지정되지 않았습니다.',
+                postBackToBlog: '블로그 목록으로'
+            },
+            en: {
+                pageTitlePost: 'Blog Post | CRCIV',
+                pageTitlePostFmt: '{title} | CRCIV Blog',
+                metaDescPost: 'Paper reviews from the CRCIV research team.',
+                postBreadcrumb: 'Breadcrumb',
+                postNavHome: 'Home',
+                postNavBlog: 'Blog',
+                loading: 'Loading...',
+                postLoadingTitle: 'Loading post...',
+                postLoadingBody: 'Loading article...',
+                postAuthorShort: 'CRCIV Team',
+                postAuthorTeam: 'CRCIV Research Team',
+                postAuthorNote: 'This post is a paper review written by the CRCIV research team.',
+                postKoreanOnly: 'This review is written in Korean. The title and summary are translated; the full text is available in Korean only.',
+                postLoadErrorTitle: 'Unable to load content',
+                postLoadErrorFile: 'Could not load the article file ({path}).',
+                postLocalWarning: 'When the page is opened directly from disk (file://), the browser blocks loading the article. Please use a local server such as VS Code Live Server.',
+                postNotFoundTitle: 'Post not found',
+                postNotFound: 'The address may be wrong, or the post has been removed.',
+                postMissingId: 'No post was specified in the address.',
+                postBackToBlog: 'Back to the blog'
+            }
+        });
+
+        // marked 결과를 innerHTML에 넣기 전에 위험한 요소·속성을 걷어냅니다.
+        function sanitizeHtml(html) {
+            const tpl = document.createElement('template');
+            tpl.innerHTML = html;
+            tpl.content.querySelectorAll('script, iframe, object, embed, form, link, meta, base, style').forEach(el => el.remove());
+            tpl.content.querySelectorAll('*').forEach(el => {
+                [...el.attributes].forEach(attr => {
+                    const name = attr.name.toLowerCase();
+                    const value = attr.value.replace(/[\s\u0000-\u001f]/g, '').toLowerCase();
+                    if (name.startsWith('on') || name === 'srcdoc' || name === 'style') {
+                        el.removeAttribute(attr.name);
+                    } else if (['href', 'src', 'xlink:href', 'action', 'formaction', 'srcset'].includes(name)
+                        && /^(javascript|vbscript|data):/.test(value) && !/^data:image\/(png|jpe?g|gif|webp);/.test(value)) {
+                        el.removeAttribute(attr.name);
+                    }
+                });
+                // 외부 링크는 새 탭으로
+                if (el.tagName === 'A' && /^https?:\/\//i.test(el.getAttribute('href') || '')) {
+                    el.setAttribute('target', '_blank');
+                    el.setAttribute('rel', 'noopener noreferrer');
+                }
+            });
+            return tpl.innerHTML;
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const isEn = labInfo.currentLang === 'en';
+            const $ = id => document.getElementById(id);
+            const body = $('markdown-body');
+
+            const showStatus = (title, message, icon) => {
+                $('post-title').textContent = title;
+                $('post-title').removeAttribute('data-translate');
+                $('post-category-breadcrumb').textContent = title;
+                $('post-category-breadcrumb').removeAttribute('data-translate');
+                document.title = t('pageTitlePostFmt').replace('{title}', title);
+                body.innerHTML = `
+                    <div class="post-status" role="alert">
+                        <i class="fas ${icon || 'fa-exclamation-triangle'} fa-2x" aria-hidden="true"></i>
+                        <h2>${escapeHtml(title)}</h2>
+                        <p>${message}</p>
+                        <a class="btn-back" href="blog.html"><i class="fas fa-arrow-left" aria-hidden="true"></i> ${escapeHtml(t('postBackToBlog'))}</a>
+                    </div>`;
+            };
+
+            const postId = new URLSearchParams(window.location.search).get('id');
             if (!postId) {
-                console.error("No Post ID found in URL");
-                window.location.href = 'blog.html';
+                showStatus(t('postNotFoundTitle'), escapeHtml(t('postMissingId')), 'fa-search');
                 return;
             }
 
             fetch('blog_data.json')
-                .then(response => response.json())
-                .then(data => {
-                    const blogData = data.items || [];
-                    const postMeta = blogData.find(p => p.id == postId || p.slug == postId);
-                    
-                    if (postMeta) {
-                        document.getElementById('post-title').innerText = postMeta.title;
-                        document.getElementById('post-category').innerText = postMeta.category;
-                        document.getElementById('post-category-breadcrumb').innerText = postMeta.category;
-                        document.getElementById('post-date').innerHTML = `<i class="far fa-calendar-alt"></i> ${postMeta.date}`;
-                        
-                        const mdPath = `assets/posts/${postMeta.slug || postId}.md`;
-                        console.log("Fetching Markdown from:", mdPath);
-                        
-                        fetch(mdPath)
-                            .then(response => {
-                                console.log("Fetch response status:", response.status);
-                                if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
-                                return response.text();
-                            })
-                            .then(text => {
-                                console.log("Markdown content loaded successfully");
-                                // Use marked.parse with a fallback for different versions
-                                const htmlContent = typeof marked.parse === 'function' ? marked.parse(text) : marked(text);
-                                document.getElementById('markdown-body').innerHTML = htmlContent;
-                            })
-                            .catch(err => {
-                                console.error("Error loading or parsing markdown:", err);
-                                
-                                let errorMsg = `마크다운 파일(<b>${mdPath}</b>)을 불러올 수 없습니다.`;
-                                if (window.location.protocol === 'file:') {
-                                    errorMsg += `<br><br><i class="fas fa-info-circle"></i> <b>로컬 보안 경고</b>: 브라우저에서 파일을 직접 열 경우(file://) 보안 정책상 외부 파일을 불러올 수 없습니다. VS Code의 <b>Live Server</b> 확장 프로그램을 사용해 주세요.`;
-                                }
-
-                                document.getElementById('markdown-body').innerHTML = `
-                                    <div style="padding: 3rem; background: #fff1f2; color: #e11d48; border-radius: 12px; text-align: center;">
-                                        <i class="fas fa-exclamation-triangle fa-2x"></i>
-                                        <h3 style="margin-top: 1rem;">내용을 불러올 수 없습니다</h3>
-                                        <p>${errorMsg}</p>
-                                    </div>
-                                `;
-                            });
-                    } else {
-                        console.error("Post meta not found for ID:", postId);
-                        document.getElementById('markdown-body').innerHTML = '<h3>존재하지 않는 포스트입니다.</h3>';
-                    }
+                .then(response => {
+                    if (!response.ok) throw new Error('HTTP ' + response.status);
+                    return response.json();
                 })
-                .catch(error => console.error('Error fetching blog data:', error));
+                .then(data => {
+                    const blogData = (data && data.items) || [];
+                    const postMeta = blogData.find(p => String(p.id) === postId || p.slug === postId);
+
+                    if (!postMeta) {
+                        showStatus(t('postNotFoundTitle'), escapeHtml(t('postNotFound')), 'fa-search');
+                        return;
+                    }
+
+                    const title = L(postMeta, 'title');
+                    const category = L(postMeta, 'category');
+                    const plainTitle = String(title).replace(/\*/g, '');
+
+                    $('post-title').innerHTML = formatItalic(title);
+                    $('post-title').removeAttribute('data-translate');
+                    $('post-category').textContent = category;
+                    $('post-category').hidden = !category;
+                    $('post-category-breadcrumb').textContent = category || plainTitle;
+                    $('post-category-breadcrumb').removeAttribute('data-translate');
+                    const dateEl = $('post-date');
+                    dateEl.querySelector('time').textContent = postMeta.date || '';
+                    dateEl.querySelector('time').setAttribute('datetime', postMeta.date || '');
+                    dateEl.hidden = !postMeta.date;
+
+                    document.title = t('pageTitlePostFmt').replace('{title}', plainTitle);
+                    const summary = L(postMeta, 'summary');
+                    const desc = document.querySelector('meta[name="description"]');
+                    if (desc && summary) desc.setAttribute('content', String(summary).replace(/\*/g, ''));
+
+                    $('post-tags').innerHTML = (postMeta.tags || [])
+                        .map(tag => `<span class="article-tag">#${escapeHtml(tag)}</span>`).join('');
+
+                    // 본문은 한국어로만 쓰여 있습니다: 영어 화면에서는 안내를 띄웁니다
+                    if (isEn && t('postKoreanOnly')) {
+                        $('post-lang-notice').innerHTML = `<i class="fas fa-language" aria-hidden="true"></i> ${escapeHtml(t('postKoreanOnly'))}`;
+                        $('post-lang-notice').hidden = false;
+                        body.setAttribute('lang', 'ko');
+                    }
+
+                    const slug = String(postMeta.slug || postMeta.id).replace(/[^\w.-]/g, '');
+                    const mdPath = `assets/posts/${slug}.md`;
+
+                    return fetch(mdPath)
+                        .then(response => {
+                            if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                            return response.text();
+                        })
+                        .then(text => {
+                            // 본문 첫 줄의 "# 제목"은 위의 <h1>과 겹치므로 뺍니다
+                            const md = text.replace(/^\uFEFF?\s*#\s[^\n]*\n/, '');
+                            let html;
+                            if (typeof marked !== 'undefined') {
+                                html = typeof marked.parse === 'function' ? marked.parse(md) : marked(md);
+                            } else {
+                                // CDN을 못 불러온 경우: 문단만 나눠 글자 그대로 보여 줍니다
+                                html = md.split(/\n{2,}/).map(p => `<p>${escapeHtml(p).replace(/\n/g, '<br>')}</p>`).join('');
+                            }
+                            // 본문 안의 제목은 <h1> 아래 단계가 되도록 h1 → h2
+                            body.innerHTML = sanitizeHtml(html).replace(/<(\/?)h1(\s|>)/gi, '<$1h2$2');
+                        })
+                        .catch(err => {
+                            console.error('Error loading or parsing markdown:', err);
+                            let msg = escapeHtml(t('postLoadErrorFile').replace('{path}', mdPath));
+                            if (window.location.protocol === 'file:') msg += '<br><br>' + escapeHtml(t('postLocalWarning'));
+                            showStatus(t('postLoadErrorTitle'), msg);
+                            // 제목·분류는 이미 알고 있으니 되돌려 둡니다
+                            $('post-title').innerHTML = formatItalic(title);
+                            $('post-category-breadcrumb').textContent = category || plainTitle;
+                            document.title = t('pageTitlePostFmt').replace('{title}', plainTitle);
+                        });
+                })
+                .catch(error => {
+                    console.error('Error fetching blog data:', error);
+                    showStatus(t('postLoadErrorTitle'), escapeHtml(t('loadError')));
+                });
         });
     </script>
 </body>

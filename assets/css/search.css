@@ -16,7 +16,6 @@
     padding-top: 10vh;
     opacity: 0;
     visibility: hidden;
-    transition: all 0.3s ease;
 }
 
 .search-overlay.active {
@@ -58,7 +57,7 @@
     background: none;
     font-size: 1.2rem;
     color: var(--text-main);
-    outline: none;
+    outline: none; /* the search modal frame shows focus */
 }
 
 #search-close {
@@ -144,3 +143,6 @@
     border-top: none;
 }
 
+
+/* Animate only while open/closing, so the overlay never flashes on page load */
+.search-overlay.active, .search-overlay.closing { transition: opacity 0.3s ease, visibility 0.3s ease; }

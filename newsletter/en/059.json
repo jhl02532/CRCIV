@@ -1,0 +1,157 @@
+{
+  "issue": 59,
+  "year": 2026,
+  "month": 10,
+  "topic_en": "Overwintering Honey Bees: Pre-Winter Management Keeps Colonies Alive",
+  "sections_en": [
+    {
+      "title": "Vector-Borne Disease News",
+      "items": [
+        "Overwintering honey bees: pre-winter management keeps colonies alive"
+      ]
+    },
+    {
+      "title": "October Academic & Research Activities",
+      "items": [
+        "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+        "SCI paper published – Integrated assessment of pollen substitute diets",
+        "Pollen substitute production · temperature and humidity monitoring of overwintering colonies",
+        "Oral presentations at the Korean Society of Applied Entomology fall conference (Jeong-Hyeon Lee, Dareum Heo)",
+        "Poster presentations at the Korean Society of Applied Entomology fall conference (Jeong-Hyeon Lee, Hyunjee Kim, Olga Frunze)",
+        "Protein Engineering Team (Prof. Joon Tae Park)",
+        "Domestic patent registered – A novel promoter"
+      ]
+    },
+    {
+      "title": "External Events",
+      "items": [
+        "47th National Beekeepers’ Day · Honey Bee Protection Outcome-Sharing Symposium",
+        "One World, One Health International Conference in Egypt"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "section": "Vector-Borne Disease News",
+      "title": "Overwintering Honey Bees: Pre-Winter Management Keeps Colonies Alive",
+      "paragraphs": [
+        "In October, honey bee colonies begin preparing for winter in earnest. During the winter, honey bees form a tight ball, the winter cluster, inside the hive and generate heat by shivering their flight muscles to protect the queen and the colony. Because the bees rely on their stored honey for energy at this time, a colony that fails to secure enough food before winter may collapse before spring arrives. Autumn is also the season when, as the amount of brood in the colony declines, Varroa mites (Varroa destructor) that had been reproducing in the brood concentrate on adult bees; deformed wing virus (DWV) and other viruses transmitted by the mites shorten the lifespan of the winter bees that must survive the winter, making them a major cause of overwintering failure. Therefore, mite control in autumn, supplementary feeding, and managing and checking the temperature and humidity inside the hive during the winter are key management tasks that determine colony survival.",
+        "Pre-winter management: ① mite control (managing mites and viruses in autumn) → ② supplementary feeding (sugar syrup and pollen substitute) → ③ keeping warm (winter cluster formation and hive insulation) → ④ overwintering checks (monitoring with temperature and humidity sensors). Healthy winter bees are the starting point for colony strength and beekeeping productivity the following spring."
+      ],
+      "figures": [
+        "Figure 1. Pre-winter management of honey bee colonies"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: SCI Paper Published",
+      "title": "Evaluating Pollen Substitute Diets with Three Indicators",
+      "paragraphs": [
+        "As heat waves and shortages of nectar and pollen sources increasingly prevent honey bees from obtaining enough natural pollen, the need for nutritious diets to replace pollen is growing. However, little has been known about how honey bee physiology and responses to high temperature vary with diet composition.",
+        "Promise of the Fermented Defatted Soybean Diet Diet2(M)",
+        "Dr. Hyunjee Kim’s research team fed newly emerged worker bees three pollen substitute diets and two bee bread-based control diets for five days, then exposed them to heat stress at 45℃ for four hours and analyzed the expression of 12 genes related to nutrition, immunity, antioxidant defense, and stress, as well as a ‘predicted biological age’ based on immune genes. In a separate 18-day feeding experiment, the team also assessed food consumption and survival. Diet2(M), which contained defatted soybean fermented with Bacillus subtilis, showed gene expression patterns similar to those of the controls and a lower predicted biological age, and also had higher survival than Diet1(S). However, no improvement in heat tolerance was observed, so field evaluation at the colony level is needed. The study was published in Animals."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Sensory Neurobiology Team: Pollen Substitute Production",
+      "title": "Producing Pollen Substitute Diets for Colonies During the Overwintering Period",
+      "paragraphs": [
+        "In October, in preparation for overwintering and colony development the following spring, the team produced pollen substitute diets in-house. Pollen substitutes are feeds that help supply protein and nutrients to honey bees when pollen is scarce; drawing on the results of its previous diet-evaluation studies, the team is producing these diets and applying them to its research colonies."
+      ],
+      "figures": [
+        "Photo 1. Production of pollen substitute diets"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: Monitoring Overwintering Colonies",
+      "title": "Installing Temperature and Humidity Sensors to Monitor Honey Bees Through the Winter",
+      "paragraphs": [
+        "During the winter, honey bees form a cluster to maintain the temperature inside the hive, and the temperature and humidity inside the hive are important indicators of a colony’s activity and survival. To check the condition of overwintering colonies without opening the hives, the team installed temperature and humidity sensors inside its research hives. The data collected by the sensors will be used to assess the condition of colonies during the overwintering period and in research on honey bee overwintering under climate change."
+      ],
+      "figures": [
+        "Photo 2. Installation of temperature and humidity sensors inside hives for monitoring overwintering colonies"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: Korean Society of Applied Entomology Presentation",
+      "title": "Antennal and Maxillary Palp Sensilla of Three Culicoides Species in Korea",
+      "paragraphs": [
+        "Researcher Dareum Heo gave an oral presentation titled “Morphological characteristics of antennal and maxillary palp sensilla in three Culicoides species (Diptera: Ceratopogonidae) from South Korea” at the 2026 Fall International Conference of the Korean Society of Applied Entomology, held October 21–23 at Sono Belle Byeonsan in Buan, Jeonbuk. Culicoides biting midges are blood-feeding insects that transmit various arboviruses, and they locate hosts and egg-laying sites using olfactory sensilla on their antennae and maxillary palps. The presentation reported the results of scanning electron microscopy observations of three species common in Korea, C. arakawae, C. punctatus, and C. tainanus: seven types of sensilla were identified, the composition and distribution of sensilla differed among species, and some sensilla showed morphological features not previously reported."
+      ],
+      "figures": [
+        "Photo 3. Oral presentation at the Fall International Conference of the Korean Society of Applied Entomology (Dareum Heo)"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: Korean Society of Applied Entomology Presentation",
+      "title": "Genomic Traces of Beekeeping-Mediated Gene Flow in the Korean Native Honey Bee",
+      "paragraphs": [
+        "At the same conference, researcher Jeong-Hyeon Lee gave an oral presentation titled “Genome-wide evidence for beekeeping-mediated introgression in the Korean native honeybee, Apis cerana koreana.” After losing more than 90% of its colonies to sacbrood disease in 2008–2009, the Korean native honey bee recovered through colony replenishment and resistance breeding, but whether its genetic distinctiveness was maintained during this process had never been examined. Analysis of the Korean reference genome (AcerK_1.0) and whole genomes from 442 individuals showed that the Korean native honey bee is still distinguished as an independent lineage, but continental-derived ancestry was detected in 28% of the individuals with both nuclear and mitochondrial data. These results are expected to serve as baseline data for the ongoing monitoring of the genetic distinctiveness of the native honey bee."
+      ],
+      "figures": [
+        "Photo 4. Oral presentation at the Fall International Conference of the Korean Society of Applied Entomology (Jeong-Hyeon Lee)"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: Korean Society of Applied Entomology Poster Presentation",
+      "title": "Chromosome-Scale Genome Assemblies of Two Culicoides Species",
+      "paragraphs": [
+        "Researcher Jeong-Hyeon Lee presented a poster titled “Chromosome-scale genome assemblies of Culicoides biting midges, vectors of livestock and poultry pathogens” at the 2026 Fall International Conference of the Korean Society of Applied Entomology (October 21–23, Sono Belle Byeonsan, Buan).",
+        "Comparing the Genomes of Two Closely Related Species with Different Host Preferences",
+        "Culicoides biting midges transmit pathogens that cause serious damage to livestock, such as bluetongue virus, but because almost no chromosome-level genomes were available, even the differences between species were poorly understood. Using PacBio HiFi sequencing, the team assembled chromosome-level genomes of C. arakawae, which feeds mainly on poultry, and C. tainanus, which prefers mammals. Although the two species are closely related, their genome sizes differed by about 22 Mb; repetitive sequences explained only about half of this difference, and the remainder resulted from a genome-wide reduction rather than the loss of particular chromosomes or local deletions. These genomes, the first genome of C. arakawae and the first chromosome-level genome of C. tainanus, are expected to provide a foundation for identifying receptor genes involved in host seeking and for developing species-specific attractants and genome-based control strategies."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Sensory Neurobiology Team: Korean Society of Applied Entomology Poster Presentation",
+      "title": "Diet-Dependent Heat Responses and a Comparison of Honey Quality",
+      "paragraphs": [
+        "At the same conference, Dr. Hyunjee Kim presented two posters on honey bee nutrition and honey quality.",
+        "Two Posters: Honey Bee Nutrition and Honey Quality",
+        "① “Dietary conditions influence molecular responses of honey bees to acute heat exposure”: Newly emerged worker bees were fed honey, bee bread, sugar syrup, or a pollen substitute diet for five days, exposed to 45℃ for four hours, and then analyzed for gene expression. Bees fed natural diets showed relatively coordinated regulation of metabolic and stress-response pathways, whereas the groups fed sugar syrup and the pollen substitute showed distinct immune and metabolic responses. Expression of the heat shock protein gene hsp70 increased after heat exposure in all treatments.",
+        "② “Comparative physicochemical quality characteristics of honey samples from Kazakhstan and Korea”: The sugar composition, color, moisture, diastase activity, and HMF content of two Kazakh honeys and three Korean honeys were compared. All samples met the quality standards, with moisture below 20%, diastase activity of 8 or higher, and HMF below 80 mg/kg; total sugar content was similar, but enzyme activity, HMF, and color differed."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Sensory Neurobiology Team: Korean Society of Applied Entomology Poster Presentation",
+      "title": "Can People Tell Honeys Apart by Taste?",
+      "paragraphs": [
+        "At the same conference, Dr. Olga Frunze presented a poster titled “From honey bees to consumers: sensory discrimination of different honey types.”",
+        "Sensory Evaluation of Honey with 160 Participants",
+        "The sensory characteristics of honey can reflect its floral source, production conditions, and feeding practices, but whether consumers can detect differences between honeys without laboratory analysis has not been well understood. The team asked 160 participants, 146 members of the general public and 14 beekeepers, to taste three blinded honey samples and classify each as S or N. The general public’s accuracy was 72.6%, 67.8%, and 75.3% for the three samples, all significantly higher than chance (50%), while that of beekeepers ranged from 42.9% to 71.4%. The proportion who identified all three samples correctly was 45.2% for the general public and 42.9% for beekeepers, far exceeding the random expectation (12.5%). These results show that people can distinguish differences in honey by their senses but that beekeeping experience does not confer a consistent advantage, suggesting that reliable honey authentication also requires standardized analytical methods."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Protein Engineering Team: Domestic Patent Registered",
+      "title": "Patent Registered for a Novel Promoter That Boosts Protein Expression",
+      "paragraphs": [
+        "On October 16, 2026, the Protein Engineering Team (Prof. Joon Tae Park) registered a domestic patent for a “Novel promoter” (Patent No. 10-3036373; inventors: Haneur Lee, Youngjoo Byun, and Joon Tae Park). Inserting the promoter of this invention into a recombinant vector can greatly increase the expression of a target protein, and it showed higher protein expression and stability than existing vectors. This technology makes it possible to build expression vectors for more efficient production of protein therapeutics and can also be used to construct vectors for producing therapeutics for infectious diseases."
+      ],
+      "figures": [
+        "Photo 5. Patent certificate for the novel promoter (No. 10-3036373)"
+      ]
+    },
+    {
+      "section": "47th National Beekeepers’ Day · Outcome-Sharing Symposium",
+      "title": "Sharing Research Outcomes on Protecting Honey Bees from Extreme Weather",
+      "paragraphs": [
+        "On October 12, 2026, the “Outcome-Sharing Symposium of the Multi-Ministry Joint Research Program on Honey Bee Protection and Ecosystem Conservation in Response to Extreme Weather” was held at the Naju Culture and Arts Center in Naju, Jeollanam-do, together with the 47th National Beekeepers’ Day and Honey Festival. The symposium shared the outcomes of research conducted over four years by five institutions to address the disappearance of honey bees that results as climate change shortens the flowering period of nectar plants and reduces food resources. Topics included predicting the flowering time of nectar trees, smart feeding management, the development of pollen substitute diets, and a genetic resource platform for honey bee breeding. In a congratulatory address, Prof. Hyung Wook Kwon, President of the Apicultural Society of Korea, emphasized cooperation between researchers and beekeepers so that research outcomes can be carried through to beekeeping practice. On the following day, October 13, the National Beekeepers’ Day ceremony and Honey Festival continued at Yeongsangang Sports Park."
+      ],
+      "figures": [
+        "Photo 6. Congratulatory address at the outcome-sharing symposium (Hyung Wook Kwon, President of the Apicultural Society of Korea)"
+      ]
+    },
+    {
+      "section": "One World, One Health International Conference in Egypt",
+      "title": "Participation in the 3rd BUC Faculty of Veterinary Medicine International Conference",
+      "paragraphs": [
+        "From October 19 to 21, 2026, the Convergence Research Center for Insect Vectors took part in the 3rd BUC Faculty of Veterinary Medicine International Conference, held at Badr University in Cairo (BUC) and in Ain Sokhna, Egypt. Held under the theme “One World, One Health,” the conference addressed both food safety and veterinary innovation, and offered an opportunity to explore directions for international cooperation in vector-borne disease research from a One Health perspective that regards the health of people, animals, and the environment as one."
+      ],
+      "figures": [
+        "Photo 7. Poster of the 3rd BUC Faculty of Veterinary Medicine International Conference"
+      ]
+    }
+  ]
+}

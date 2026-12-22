@@ -1,14 +1,25 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-title-key="pageTitlePublications" data-desc-key="metaDescPublications">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Publications | CRCIV</title>
-    <meta name="description" content="Publications of CRCIV - 곤충 미각, 후각, 벡터 제어 등 주요 연구 논문 및 출판물 목록.">
+    <!-- 화면을 그리기 전에 테마·언어를 적용해 깜박임을 막습니다 -->
+    <script>(function(){try{var d=document.documentElement,t=localStorage.getItem('theme'),l=localStorage.getItem('lang');if(t)d.setAttribute('data-theme',t);if(l==='en'){d.lang='en';d.classList.add('i18n-pending');setTimeout(function(){d.classList.remove('i18n-pending')},2000);}}catch(e){}})();</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap">
+    <title>논문 | CRCIV</title>
+    <meta name="description" content="CRCIV 논문 - 곤충 미각, 후각, 매개체 제어, 유전체 등 주요 연구 논문 및 출판물 목록.">
+    <meta property="og:title" content="Publications | CRCIV">
+    <meta property="og:description" content="Publications of CRCIV: research papers on insect taste, olfaction, vector control, genomics, and more.">
+    <meta property="og:url" content="https://jhl02532.github.io/CRCIV/publications.html">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://jhl02532.github.io/CRCIV/assets/img/hero_poster.jpg">
     <meta name="keywords" content="Publications, CRCIV, Research Papers, Hyung Wook Kwon, 권형욱, 논문">
     <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/search.css">
     <style>
         .badge {
             display: inline-block;
@@ -25,6 +36,28 @@
         
 
 
+        [data-theme="dark"] .badge-q1 { background: rgba(14,165,233,0.15); color: #7dd3fc; border-color: rgba(125,211,252,0.35); }
+        [data-theme="dark"] .badge-high-cited { background: rgba(245,158,11,0.15); color: #fcd34d; border-color: rgba(252,211,77,0.35); }
+        [data-theme="dark"] .badge-impact { background: rgba(34,197,94,0.15); color: #86efac; border-color: rgba(134,239,172,0.35); }
+
+        .pub-count {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin: -0.5rem 0 1.5rem;
+        }
+        .pub-lang-note {
+            font-size: 0.8rem;
+            font-weight: 400;
+            color: var(--text-muted);
+            margin-left: 0.3rem;
+        }
+        .pub-empty {
+            text-align: center;
+            color: var(--text-muted);
+            padding: 3rem 1rem;
+        }
+
         /* Ensure items are visible even if observer fails */
         .pub-item {
             opacity: 1;
@@ -37,12 +70,13 @@
 
 
     <main>
-        <h1 data-translate="publicationsTitle">Publications</h1>
+        <h1 data-translate="publicationsTitle">논문</h1>
         
         <div class="stats">
             <div class="stat-item">
                 <h3 id="stat-total">0</h3>
-                <p data-translate="totalPublications">Total Publications</p>
+                <!-- 선택한 연구실(SNBL/CRCIV)의 전체 논문 수. 분야 필터와 무관 -->
+                <p id="stat-total-label">총 논문 수</p>
             </div>
             <div class="stat-item">
                 <h3 id="stat-citations" data-stat="citations">-</h3>
@@ -56,24 +90,26 @@
 
         <!-- Lab Toggle -->
         <div class="filters" id="lab-filters" style="margin-bottom: 1rem;">
-            <button class="filter-btn active" data-lab="SNBL">SNBL (Sensory Neurobiology Brain Laboratory)</button>
-            <button class="filter-btn" data-lab="CRCIV">CRCIV (Research Center)</button>
+            <button class="filter-btn active" data-lab="SNBL" aria-pressed="true" data-translate="labBtnSNBL">SNBL (감각인지뇌과학연구실)</button>
+            <button class="filter-btn" data-lab="CRCIV" aria-pressed="false" data-translate="labBtnCRCIV">CRCIV (매개체감염병연구소)</button>
         </div>
 
         <p id="lab-description" style="text-align: center; color: var(--text-muted); margin-bottom: 2rem; font-style: italic;">
-            SNBL(Sensory Neurobiology Brain Laboratory)의 모든 연구 실적입니다.
+            SNBL(감각인지뇌과학연구실)의 모든 연구 실적입니다.
         </p>
 
         <!-- Category Filters -->
         <div class="filters" id="category-filters">
-            <button class="filter-btn active" data-filter="all" data-translate="allFields">All Fields</button>
-            <button class="filter-btn" data-filter="Sensory" data-translate="catSensory">Insect Sensory</button>
-            <button class="filter-btn" data-filter="Vector Control" data-translate="vectorControl">Vector Control</button>
-            <button class="filter-btn" data-filter="Genomics" data-translate="genomics">Genomics &amp; Microbiome</button>
-            <button class="filter-btn" data-filter="Biosensors" data-translate="biosensors">Biosensors &amp; AI</button>
-            <button class="filter-btn" data-filter="Ecology" data-translate="catEcology">Bee Health &amp; Climate</button>
-            <button class="filter-btn" data-filter="Collaborative" data-translate="catCollaborative">Other &amp; Interdisciplinary</button>
+            <button class="filter-btn active" aria-pressed="true" data-filter="all" data-translate="allFields">All Fields</button>
+            <button class="filter-btn" aria-pressed="false" data-filter="Sensory" data-translate="catSensory">Insect Sensory</button>
+            <button class="filter-btn" aria-pressed="false" data-filter="Vector Control" data-translate="vectorControl">Vector Control</button>
+            <button class="filter-btn" aria-pressed="false" data-filter="Genomics" data-translate="genomics">Genomics &amp; Microbiome</button>
+            <button class="filter-btn" aria-pressed="false" data-filter="Biosensors" data-translate="biosensors">Biosensors &amp; AI</button>
+            <button class="filter-btn" aria-pressed="false" data-filter="Ecology" data-translate="catEcology">Bee Health &amp; Climate</button>
+            <button class="filter-btn" aria-pressed="false" data-filter="Collaborative" data-translate="catCollaborative">Other &amp; Interdisciplinary</button>
         </div>
+
+        <p class="pub-count" id="pub-count" aria-live="polite"></p>
 
         <div class="pub-list" id="pub-list">
             <!-- Populated via JS -->
@@ -89,47 +125,79 @@
     <script src="assets/js/main.js"></script>
 
     <script>
+        labInfo.addTranslations({
+            ko: {
+                pageTitlePublications: '논문 | CRCIV',
+                metaDescPublications: 'CRCIV 논문 - 곤충 미각, 후각, 매개체 제어, 유전체 등 주요 연구 논문 및 출판물 목록.',
+                publicationsTitle: '논문',
+                pubsLabTotal: '{lab} 총 논문 수',
+                pubsShowing: '{total}편 중 {n}편 표시',
+                labBtnSNBL: 'SNBL (감각인지뇌과학연구실)',
+                labBtnCRCIV: 'CRCIV (매개체감염병연구소)',
+                labDescSNBL: 'SNBL(감각인지뇌과학연구실)의 모든 연구 실적입니다.',
+                labDescCRCIV: '매개체감염병연구소(CRCIV) 주도의 대학중점연구소 사업 성과입니다.',
+                pubsEmpty: '해당 분야의 논문이 없습니다.',
+                pubInKorean: ''
+            },
+            en: {
+                pageTitlePublications: 'Publications | CRCIV',
+                metaDescPublications: 'Publications of CRCIV: research papers on insect taste, olfaction, vector control, genomics, and more.',
+                publicationsTitle: 'Publications',
+                pubsLabTotal: 'Total Publications ({lab})',
+                pubsShowing: 'Showing {n} of {total}',
+                labBtnSNBL: 'SNBL (Sensory Neurobiology Brain Laboratory)',
+                labBtnCRCIV: 'CRCIV (Research Center)',
+                labDescSNBL: 'All research publications of SNBL (Sensory Neurobiology Brain Laboratory).',
+                labDescCRCIV: 'Research outputs of the University Key Research Institute Program led by CRCIV.',
+                pubsEmpty: 'No publications in this category.',
+                pubInKorean: '(in Korean)'
+            }
+        });
+
         document.addEventListener('DOMContentLoaded', () => {
             const pubList = document.getElementById('pub-list');
             const labBtns = document.querySelectorAll('#lab-filters .filter-btn');
             const catBtns = document.querySelectorAll('#category-filters .filter-btn');
             const labDesc = document.getElementById('lab-description');
-            
+            const isEn = labInfo.currentLang === 'en';
+
             let currentLab = 'SNBL';
             let currentCat = 'all';
-
-            // 제목의 *학명* 표기를 이탤릭으로 바꾸고 HTML 특수문자는 이스케이프
-            const escapeHtml = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-            const formatTitle = s => escapeHtml(s).replace(/\*([^*]+)\*/g, '<em>$1</em>');
 
             const catKeys = {
                 'Sensory': 'catSensory', 'Vector Control': 'vectorControl', 'Genomics': 'genomics',
                 'Biosensors': 'biosensors', 'Ecology': 'catEcology', 'Collaborative': 'catCollaborative'
             };
-            const catLabel = cat => {
-                const t = (typeof labInfo !== 'undefined') ? labInfo.get().translations : {};
-                return (t && t[catKeys[cat]]) || cat || '';
-            };
+            const catLabel = cat => (catKeys[cat] ? t(catKeys[cat], cat) : (cat || ''));
+            const badgeClass = b => (b.includes('Classic') || b.includes('Highly')) ? 'badge-high-cited'
+                : (b.includes('IF') || b.includes('Q1')) ? 'badge-q1' : 'badge-impact';
+            const setPressed = (btns, active) => btns.forEach(b => {
+                b.classList.toggle('active', b === active);
+                b.setAttribute('aria-pressed', String(b === active));
+            });
+
+            if (typeof publicationsData === 'undefined' || !Array.isArray(publicationsData)) {
+                console.error('publicationsData is not defined');
+                pubList.innerHTML = `<p class="pub-empty" role="alert">${escapeHtml(t('loadError'))}</p>`;
+                return;
+            }
 
             // 연구 활동 년수: 가장 오래된 논문 연도부터 올해까지
-            if (typeof publicationsData !== 'undefined' && publicationsData.length) {
+            if (publicationsData.length) {
                 const firstYear = Math.min(...publicationsData.map(p => Number(p.year) || 9999));
                 document.getElementById('stat-years').innerText = new Date().getFullYear() - firstYear + 1;
             }
 
+            function updateLabText() {
+                labDesc.textContent = t(currentLab === 'SNBL' ? 'labDescSNBL' : 'labDescCRCIV');
+                document.getElementById('stat-total-label').textContent = t('pubsLabTotal').replace('{lab}', currentLab);
+            }
+
             function renderPublications() {
-                if (typeof publicationsData === 'undefined') {
-                    console.error('publicationsData is not defined');
-                    return;
-                }
-                
                 pubList.innerHTML = '';
-                
-                const filtered = publicationsData.filter(pub => {
-                    const labMatch = pub.labs && pub.labs.includes(currentLab);
-                    const catMatch = currentCat === 'all' || pub.category === currentCat;
-                    return labMatch && catMatch;
-                });
+
+                const labPubs = publicationsData.filter(pub => pub.labs && pub.labs.includes(currentLab));
+                const filtered = labPubs.filter(pub => currentCat === 'all' || pub.category === currentCat);
 
                 // 최신순: 연도 → 게재일(date, YYYY-MM-DD) 내림차순. 날짜가 없으면 그 해의 맨 뒤.
                 const sortKey = pub => {
@@ -139,81 +207,79 @@
                 };
                 filtered.sort((a, b) => sortKey(b).localeCompare(sortKey(a)));
 
-                document.getElementById('stat-total').innerText = filtered.length;
+                // 통계 칸은 선택한 연구실의 전체 수, 아래 줄은 분야 필터 결과 수
+                document.getElementById('stat-total').innerText = labPubs.length;
+                document.getElementById('pub-count').textContent = t('pubsShowing')
+                    .replace('{n}', filtered.length).replace('{total}', labPubs.length);
 
+                if (!filtered.length) {
+                    pubList.innerHTML = `<p class="pub-empty">${escapeHtml(t('pubsEmpty'))}</p>`;
+                    return;
+                }
+
+                const frag = document.createDocumentFragment();
                 filtered.forEach(pub => {
                     try {
                         const item = document.createElement('div');
                         item.className = 'pub-item fade-up visible'; // Force visibility for now
                         item.setAttribute('data-category', pub.category || '');
                         item.setAttribute('data-year', pub.year || '');
-                        
+
                         let badgesHtml = '';
                         if (pub.badges && Array.isArray(pub.badges)) {
                             badgesHtml = `<div style="margin-bottom: 8px;">
-                                ${pub.badges.map(b => `<span class="badge ${b.includes('Classic') || b.includes('Highly') ? 'badge-high-cited' : b.includes('IF') || b.includes('Q1') ? 'badge-q1' : 'badge-impact'}">${b}</span>`).join('')}
+                                ${pub.badges.map(b => `<span class="badge ${badgeClass(String(b))}">${escapeHtml(b)}</span>`).join('')}
                             </div>`;
                         }
 
                         // Safe DOI link handling
-                        const doi = pub.doi || '#';
-                        const doiLink = doi !== '#' ? (doi.startsWith('http') ? doi : 'https://doi.org/' + doi) : '#';
+                        const doi = String(pub.doi || '').trim();
+                        const doiLink = doi ? (/^https?:\/\//.test(doi) ? doi : 'https://doi.org/' + doi) : '';
+
+                        // 한국어 제목 논문은 영어 화면에서 title_en을 보여 주고 원문이 한국어임을 표시
+                        const translated = isEn && pub.title_en;
+                        const titleHtml = formatItalic(L(pub, 'title'))
+                            + (translated && t('pubInKorean') ? ` <span class="pub-lang-note">${escapeHtml(t('pubInKorean'))}</span>` : '');
 
                         item.innerHTML = `
                             ${badgesHtml}
-                            <h3>${doi !== '#'
-                                ? `<a href="${doiLink}" target="_blank" rel="noopener noreferrer">${formatTitle(pub.title)} <i class="fas fa-external-link-alt"></i></a>`
-                                : formatTitle(pub.title)}</h3>
+                            <h3>${doiLink
+                                ? `<a href="${escapeHtml(doiLink)}" target="_blank" rel="noopener noreferrer">${titleHtml} <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>`
+                                : titleHtml}</h3>
                             ${pub.authors ? `<div class="authors">${escapeHtml(pub.authors)}</div>` : ''}
-                            <div class="venue">${escapeHtml([pub.venue, pub.year].filter(Boolean).join(', '))}</div>
+                            <div class="venue">${formatItalic([pub.venue, pub.year].filter(Boolean).join(', '))}</div>
                             <div class="tags">
-                                <span class="year">${pub.year || ''}</span>
+                                <span class="year">${escapeHtml(pub.year || '')}</span>
                                 <span class="tag">${escapeHtml(catLabel(pub.category))}</span>
                             </div>
                         `;
-                        pubList.appendChild(item);
+                        frag.appendChild(item);
                     } catch (err) {
                         console.error('Error rendering publication:', pub, err);
                     }
                 });
+                pubList.appendChild(frag);
             }
 
             labBtns.forEach(btn => {
                 btn.addEventListener('click', () => {
-                    labBtns.forEach(b => b.classList.remove('active'));
-                    btn.classList.add('active');
+                    setPressed(labBtns, btn);
                     currentLab = btn.dataset.lab;
-                    
-                    const lang = (typeof labInfo !== 'undefined') ? labInfo.currentLang : 'ko';
-                    if (currentLab === 'SNBL') {
-                        labDesc.innerText = lang === 'en' 
-                            ? 'All research publications of SNBL (Sensory Neurobiology Brain Laboratory).' 
-                            : 'SNBL(Sensory Neurobiology Brain Laboratory)의 모든 연구 실적입니다.';
-                    } else {
-                        labDesc.innerText = lang === 'en' 
-                            ? 'Research achievements from the University Key Research Institute Program led by CRCIV.' 
-                            : '매개체감염병연구소(CRCIV) 주도의 대학중점연구소 사업 성과입니다.';
-                    }
+                    updateLabText();
                     renderPublications();
                 });
             });
 
             catBtns.forEach(btn => {
                 btn.addEventListener('click', () => {
-                    catBtns.forEach(b => b.classList.remove('active'));
-                    btn.classList.add('active');
+                    setPressed(catBtns, btn);
                     currentCat = btn.dataset.filter;
                     renderPublications();
                 });
             });
 
-            // Initial render description
-            const lang = (typeof labInfo !== 'undefined') ? labInfo.currentLang : 'ko';
-            labDesc.innerText = lang === 'en' 
-                ? 'All research publications of SNBL (Sensory Neurobiology Brain Laboratory).' 
-                : 'SNBL(Sensory Neurobiology Brain Laboratory)의 모든 연구 실적입니다.';
-
             // Initial render
+            updateLabText();
             renderPublications();
         });
     </script>

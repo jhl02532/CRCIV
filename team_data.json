@@ -9,13 +9,21 @@
     "role": "Director of CRCIV & SNBL",
     "role_ko": "매개체감염병연구소(CRCIV) 소장 / 감각인지뇌과학연구실 지도교수",
     "role_en": "Director of CRCIV & SNBL",
-    "affiliations": [
+    "affiliations_ko": [
       "국립 인천대학교 생명과학부 정교수",
       "인천대학교 매개체감염병연구소 (CRCIV) 소장",
       "감각인지뇌과학연구실 (SNBL) 지도교수",
       "수도 1권역 기후변화 매개체 감시거점센터 센터장 (질병관리청)",
       "(사)한국방역학회 초대 학회장 / 한국양봉학회 학회장",
       "주식회사 인센소리 (Insensory Inc.) 대표이사 (CEO)"
+    ],
+    "affiliations_en": [
+      "Professor, Division of Life Sciences, Incheon National University",
+      "Director, Convergence Research Center for Insect Vector (CRCIV), Incheon National University",
+      "Principal Investigator, Sensory Neurobiology Brain Laboratory (SNBL)",
+      "Director, Capital Region 1 Climate Change Vector Surveillance Center (KDCA)",
+      "Inaugural President, Korea Society of Quarantine / President, Apicultural Society of Korea",
+      "CEO, Insensory Inc."
     ],
     "education": [
       "Ph.D. Entomology/Neuroscience, University of Arizona (2004)",
@@ -27,20 +35,35 @@
       "Assistant Professor, Seoul National University (Former)",
       "Founder & President, Korea Society of Quarantine (2022-Present)"
     ],
-    "interests": [
+    "interests_ko": [
+      "신경행동학 및 분자신경생물학",
+      "매개체 감염병 및 역학",
+      "초파리 질환 모델링",
+      "모기 감각기관 해부학 및 스마트 트랩",
+      "꿀벌 유전체학 및 화학 바이오센서"
+    ],
+    "interests_en": [
       "Neuroethology & Molecular Neurobiology",
       "Vector-Borne Diseases & Epidemiology",
       "Drosophila Disease Modeling",
       "Mosquito Sensory Anatomy & Smart Traps",
       "Honeybee Genomics & Chemical Biosensors"
     ],
-    "awards": [
+    "awards_ko": [
       "보건복지부 장관상 (2023.12.07) - 감염병 감시 사업 최우수 유공"
+    ],
+    "awards_en": [
+      "Minister of Health and Welfare Commendation (December 7, 2023) – Outstanding Merit in the Infectious Disease Surveillance Program"
     ],
     "stats": {
       "publications": "-",
       "citations": "-",
-      "highlights": [
+      "highlights_ko": [
+        "PNAS (2006): 말라리아 모기의 후각 신호 전달",
+        "BMC Genomics (2015): 세계 최초 동양꿀벌(Apis cerana) 유전체 해독",
+        "Scientific Reports: AI 기반 모기 분류"
+      ],
+      "highlights_en": [
         "PNAS (2006): Malaria mosquito olfactory signaling",
         "BMC Genomics (2015): First Apis cerana genome",
         "Scientific Reports: AI-based mosquito classification"
@@ -105,9 +128,9 @@
   ],
   "phd": [
     {
-      "name": "이정현 (Jeonghyeon Lee)",
+      "name": "이정현 (Jeong-Hyeon Lee)",
       "name_ko": "이정현",
-      "name_en": "Jeonghyeon Lee",
+      "name_en": "Jeong-Hyeon Lee",
       "title": "Ph.D. Student",
       "title_ko": "박사과정",
       "title_en": "Ph.D. Student",

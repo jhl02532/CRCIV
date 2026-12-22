@@ -1,0 +1,100 @@
+{
+  "issue": 58,
+  "year": 2026,
+  "month": 9,
+  "topic_en": "Beware of Tick- and Mite-Borne Diseases During the Grave-Tending Season",
+  "sections_en": [
+    {
+      "title": "Vector-Borne Disease News",
+      "items": [
+        "Beware of tick- and mite-borne diseases during the grave-tending and ancestral-visit season"
+      ]
+    },
+    {
+      "title": "September Academic & Research Activities",
+      "items": [
+        "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+        "SCI paper published – Establishment of the Tropilaelaps mite in temperate regions",
+        "Publication of the multilingual foundation edition of the “International Encyclopedia of Honey Bee Science and Beekeeping”",
+        "Preparing honey bees for winter – sugar syrup feeding",
+        "Protein Engineering Team (Prof. Joon Tae Park)",
+        "International patent (PCT) application – Methylnissolin 3-O-β-glucoside",
+        "SCI paper published – A common carp cell-based platform for assessing plasticizer toxicity",
+        "SCI paper published – Mechanism by which formononetin attenuates cellular senescence"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "section": "Vector-Borne Disease News",
+      "title": "Beware of Tick- and Mite-Borne Diseases During the Grave-Tending and Ancestral-Visit Season",
+      "paragraphs": [
+        "September, the month leading up to Chuseok, is a time when people often enter grassy areas to tend family graves (beolcho), visit ancestral graves (seongmyo), and do farm work. The infectious diseases that call for particular caution at this time are severe fever with thrombocytopenia syndrome (SFTS) and scrub typhus, both transmitted by ticks and mites. SFTS is contracted through the bite of virus-carrying ticks such as the Asian longhorned tick (Haemaphysalis longicornis); it causes high fever, gastrointestinal symptoms such as vomiting and diarrhea, and a drop in platelet count, and has a relatively high case-fatality rate. Because there is still no preventive vaccine or specific treatment, avoiding bites is most important. Scrub typhus is a disease caused by infection with the bacterium Orientia tsutsugamushi through the bite of chigger (trombiculid mite) larvae; cases are concentrated in autumn, when chigger larvae become more active, especially in October and November. A characteristic sign is a black scab (eschar) at the bite site, and most patients recover with early antibiotic treatment. During outdoor activities, it is advisable to wear long clothing and use insect repellent, avoid sitting or lying directly on the grass, and shower and wash clothes immediately after returning home.",
+        "Route of infection: ① activities in grassy areas (grave-tending, ancestral visits, farm work) → ② blood-feeding by ticks or chigger larvae → ③ infection with the SFTS virus or Orientia tsutsugamushi → ④ fever and symptoms (high fever, gastrointestinal symptoms, eschar). Prevention: long clothing and repellent · do not lie on the grass · shower and wash clothes after returning home."
+      ],
+      "figures": [
+        "Figure 1. Routes of infection for tick- and mite-borne diseases"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: SCI Paper Published",
+      "title": "The Tropilaelaps Mite Takes Hold in Temperate Regions",
+      "paragraphs": [
+        "The Tropilaelaps mite (Tropilaelaps mercedesae), a parasitic mite of honey bees originally distributed in tropical Asia, has recently been expanding its range into cooler regions of Eurasia. However, little is known about how this mite becomes established in temperate regions or how it changes with the seasons.",
+        "Year-Round Monitoring at Three Sites in Russia and Kazakhstan",
+        "Dr. Olga Frunze, together with researchers from the Rudnitsky Federal Agricultural Research Center of the North-East (Russia) and the Kazakh Research Institute of Livestock and Fodder Production, surveyed honey bee colonies year-round in three climatically distinct locations: Sochi and Makhachkala in Russia, and Zhetisay in Kazakhstan. Tropilaelaps mercedesae was found every year at all survey sites, showing that it can establish itself stably outside its original range. Infestation levels differed among regions but varied seasonally with the amount of brood, the mite’s reproductive site. Analysis of six morphological traits distinguished the regional populations with 70.9% accuracy, and four honey bee viruses, including deformed wing virus (DWV), were detected in the mites. These results provide baseline data for developing early-detection and monitoring strategies in preparation for the mite’s possible introduction into Korea. The study was published in Insects (IF 3.0)."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Sensory Neurobiology Team: Honey Bee Encyclopedia Published",
+      "title": "Multilingual Foundation Edition of the “International Encyclopedia of Honey Bee Science and Beekeeping” Published",
+      "paragraphs": [
+        "The Sensory Neurobiology Team has published the multilingual foundation edition of the “International Encyclopedia of Honey Bee Science and Beekeeping”, which compiles key terms in honey bee science and beekeeping in four languages: Korean, English, Chinese, and Russian. Prof. Hyung Wook Kwon served as Editor-in-Chief and Dr. Olga Frunze as Managing Editor, with Dr. Hyunjee Kim, researcher Jeong-Hyeon Lee, and Dr. Soon Ok Woo of the National Institute of Agricultural Sciences serving on the editorial board. The book covers a wide range of topics, from honey bee taxonomy and morphology, development, caste biology, and sensation and communication to health and ecology, breeding, apiary management, bee products, and experimental research. It is expected to help researchers, students, beekeepers, translators, and others use accurate terminology and communicate without language barriers."
+      ],
+      "figures": [
+        "Photo 1. Covers of the Korean edition (left) and English edition (right) of the “International Encyclopedia of Honey Bee Science and Beekeeping”"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: Preparing Honey Bees for Winter",
+      "title": "Sugar Syrup Feeding for Colonies Ahead of Winter",
+      "paragraphs": [
+        "As autumn deepens, nectar plants produce fewer flowers, and the food that honey bees can gather on their own declines sharply. Because colonies need ample stored honey to cluster together and maintain their body temperature through the winter, supplementary feeding before overwintering is a critical task that determines colony survival. In September, to prepare its research colonies for winter, the team made sugar syrup and fed it to the colonies, and checked the food status of the bees ahead of winter."
+      ],
+      "figures": [
+        "Photo 2. Making sugar syrup to prepare honey bees for winter"
+      ]
+    },
+    {
+      "section": "Protein Engineering Team: International Patent (PCT) Application",
+      "title": "International Patent Application Filed for an Anti-Aging Composition Containing Methylnissolin 3-O-β-Glucoside",
+      "paragraphs": [
+        "On September 8, 2026, the Protein Engineering Team (Prof. Joon Tae Park) filed an international patent application (PCT) for an “Anti-aging composition comprising methylnissolin 3-O-β-glucoside as an active ingredient” (PCT/KR2026/013520; inventors: Minseon Kim, Duyeol Kim, Hyung Wook Kwon, Youngjoo Byun, Ki Yong Lee, and Joon Tae Park). Following the domestic patent application filed in April, this international application lays the groundwork for securing rights overseas. The invention presents a new strategy for treating diseases associated with mitochondrial dysfunction as well as infectious diseases, and is expected to be applied to the development of therapeutics for diseases caused by mitochondrial dysfunction, such as Alzheimer’s disease, Parkinson’s disease, diabetes, and obesity, and to the development of therapeutics for infectious diseases."
+      ],
+      "figures": [
+        "Photo 3. International patent (PCT) application"
+      ]
+    },
+    {
+      "section": "Protein Engineering Team: SCI Paper Published",
+      "title": "Rapid Assessment of Plasticizer Toxicity Using Common Carp Cells",
+      "paragraphs": [
+        "Plasticizers released as plastics and microplastics break down are drawing attention as emerging aquatic pollutants. The conventional 96-hour acute fish toxicity test is essential for chemical risk assessment, but it has limitations, including variability between individual fish, ethical concerns, and low throughput.",
+        "Establishing a 96-Hour Cell-Based Toxicity Assessment Platform",
+        "The team established a 96-hour cell-based platform that uses cells derived from the common carp (Cyprinus carpio) to evaluate the cytotoxicity and genotoxicity of plasticizers, and assessed four representative plasticizers (DBP, DIBP, TBP, and TBEP). The half-maximal effective concentrations (EC₅₀) obtained in the cells were similar to the median lethal concentrations (LC₅₀) reported for various fish species, and in the comet assay, DNA damage indicators increased by 124–143% relative to the control, confirming that the platform is also suitable for genotoxicity assessment. The platform has also been applied to the evaluation of herbicides, fungicides, and insecticides, and could be used in the future to assess the safety of candidate therapeutics for infectious diseases of aquatic organisms. The study was published in Molecular & Cellular Toxicology."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Protein Engineering Team: SCI Paper Published",
+      "title": "Formononetin Reverses Cellular Senescence via FOS",
+      "paragraphs": [
+        "Cellular senescence is a state in which the cell cycle is arrested and mitochondrial function declines, and no effective therapeutic strategy for reversing it has yet been established. The team screened plant-derived secondary metabolites for substances that strongly induce the proliferation of senescent fibroblasts.",
+        "A New Mechanism by Which Formononetin Attenuates Senescence",
+        "The screening identified formononetin as a substance that strongly induces the proliferation of senescent fibroblasts. Formononetin lowered the expression of cell-cycle inhibitors such as p53 and Rb-1 and restored mitochondrial function. Transcriptome analysis identified the FOS gene as a downstream regulator, and increasing FOS expression alone was found to reproduce the anti-senescence effect of formononetin. This study is expected to provide a basis for developing host-directed adjunctive therapeutic strategies that help damaged tissue recover after infection when the capacity for tissue repair has declined with aging. The study was published in Biogerontology."
+      ],
+      "figures": []
+    }
+  ]
+}

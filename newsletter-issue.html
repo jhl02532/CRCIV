@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko" data-title-key="pageTitleNlIssue" data-desc-key="metaDescNlIssue">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 화면을 그리기 전에 테마·언어를 적용해 깜박임을 막습니다 -->
+    <script>(function(){try{var d=document.documentElement,t=localStorage.getItem('theme'),l=localStorage.getItem('lang');if(t)d.setAttribute('data-theme',t);if(l==='en'){d.lang='en';d.classList.add('i18n-pending');setTimeout(function(){d.classList.remove('i18n-pending')},2000);}}catch(e){}})();</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap">
+    <title>CRCIV MAGAZINE (English) | CRCIV</title>
+    <meta name="description" content="English translation of CRCIV MAGAZINE, the monthly newsletter of the Convergence Research Center for Insect Vectors, Incheon National University.">
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/search.css">
+    <style>
+        .nli-wrap { max-width: 820px; margin: 0 auto; padding: 8.5rem 1.5rem 5rem; }
+        .nli-back { display: inline-flex; gap: 0.4rem; align-items: center; font-size: 0.9rem; color: var(--accent-color); margin-bottom: 1.5rem; }
+        .nli-kicker { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.04em; color: var(--accent-color); text-transform: uppercase; }
+        .nli-title { font-size: 2.2rem; line-height: 1.25; color: var(--primary-color); margin: 0.4rem 0 1rem; }
+        .nli-note { font-size: 0.88rem; color: var(--text-muted); background: var(--bg-gray); border: 1px solid var(--border-color); border-radius: 10px; padding: 0.8rem 1rem; margin-bottom: 2rem; }
+        .nli-note a { color: var(--accent-color); font-weight: 600; }
+        .nli-toc { border: 1px solid var(--border-color); border-radius: 12px; padding: 1.25rem 1.5rem; margin-bottom: 2.5rem; background: var(--white); }
+        .nli-toc h2 { font-size: 1.05rem; margin-bottom: 0.75rem; color: var(--primary-color); }
+        .nli-toc h3 { font-size: 0.95rem; margin: 0.9rem 0 0.35rem; color: var(--primary-color); }
+        .nli-toc ul { padding-left: 1.1rem; font-size: 0.92rem; color: var(--text-main); }
+        .nli-toc li { margin-bottom: 0.2rem; }
+        .nli-toc li.nli-team { list-style: none; margin-left: -1.1rem; font-weight: 600; margin-top: 0.4rem; }
+        .nli-article { padding: 1.75rem 0; border-top: 1px solid var(--border-color); }
+        .nli-section { font-size: 0.8rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; }
+        .nli-article h2 { font-size: 1.45rem; line-height: 1.35; margin: 0.3rem 0 0.9rem; color: var(--primary-color); }
+        .nli-article p { margin-bottom: 0.9rem; line-height: 1.75; color: var(--text-main); }
+        .nli-fig { font-size: 0.85rem; color: var(--text-muted); font-style: italic; margin-top: 0.3rem; }
+        .nli-nav { display: flex; justify-content: space-between; gap: 1rem; margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border-color); font-size: 0.92rem; }
+        .nli-nav a { color: var(--accent-color); font-weight: 600; }
+        .nli-empty { padding: 3rem 0; color: var(--text-muted); text-align: center; }
+        @media (max-width: 768px) { .nli-wrap { padding-top: 7rem; } .nli-title { font-size: 1.7rem; } }
+    </style>
+</head>
+<body>
+    <header></header>
+
+    <main class="nli-wrap" id="nli">
+        <a class="nli-back" href="newsletter.html"><i class="fas fa-arrow-left" aria-hidden="true"></i> <span data-translate="nlBack">뉴스레터 목록</span></a>
+        <div id="nli-content" lang="en"><p class="nli-empty" data-translate="loading">Loading…</p></div>
+    </main>
+
+    <footer></footer>
+
+    <script src="assets/js/lab_info.js"></script>
+    <script src="assets/js/layout.js"></script>
+    <script>
+        labInfo.addTranslations({
+            ko: { pageTitleNlIssue: 'CRCIV MAGAZINE 영문 번역 | CRCIV', metaDescNlIssue: 'CRCIV MAGAZINE 영문 번역본입니다.',
+                  nlBack: '뉴스레터 목록', loading: '불러오는 중…' },
+            en: { pageTitleNlIssue: 'CRCIV MAGAZINE (English) | CRCIV', metaDescNlIssue: 'English translation of CRCIV MAGAZINE, the monthly newsletter of the Convergence Research Center for Insect Vectors, Incheon National University.',
+                  nlBack: 'All issues', loading: 'Loading…' }
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const box = document.getElementById('nli-content');
+            const issue = parseInt(new URLSearchParams(location.search).get('issue'), 10);
+            const ko = labInfo.currentLang === 'ko';
+            const monthName = (y, m) => new Date(y, m - 1, 1).toLocaleDateString('en-US', { year: 'numeric', month: 'long' });
+            const fail = msg => { box.innerHTML = `<p class="nli-empty">${escapeHtml(msg)}</p>`; };
+
+            if (!issue) { fail(ko ? '호수가 지정되지 않았습니다.' : 'No issue was specified.'); return; }
+
+            Promise.all([
+                fetch('newsletter_data.json').then(r => r.json()),
+                fetch(`newsletter/en/${String(issue).padStart(3, '0')}.json`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+            ]).then(([list, en]) => {
+                const items = (list.items || []).sort((a, b) => a.issue - b.issue);
+                const meta = items.find(it => it.issue === issue) || {};
+                const idx = items.indexOf(meta);
+                const prev = idx > 0 ? items[idx - 1] : null;
+                const next = idx >= 0 && idx < items.length - 1 ? items[idx + 1] : null;
+                const isTeam = s => /\bTeam\b.*\(Prof\./.test(s);
+
+                document.title = `CRCIV MAGAZINE No. ${issue} (${monthName(en.year, en.month)}) | CRCIV`;
+
+                const toc = (en.sections_en || []).map(sec => `
+                    <h3>${escapeHtml(sec.title)}</h3>
+                    <ul>${(sec.items || []).map(x => `<li${isTeam(x) ? ' class="nli-team"' : ''}>${escapeHtml(x)}</li>`).join('')}</ul>`).join('');
+
+                const articles = (en.articles || []).map(a => `
+                    <article class="nli-article">
+                        <div class="nli-section">${escapeHtml(a.section || '')}</div>
+                        <h2>${escapeHtml(a.title || '')}</h2>
+                        ${(a.paragraphs || []).map(p => `<p>${escapeHtml(p)}</p>`).join('')}
+                        ${(a.figures || []).map(f => `<p class="nli-fig">${escapeHtml(f)}</p>`).join('')}
+                    </article>`).join('');
+
+                const pdf = meta.file ? `<a href="${escapeHtml(meta.file)}" target="_blank" rel="noopener">${ko ? '원문 PDF(한국어)' : 'original Korean PDF'}</a>` : '';
+                box.innerHTML = `
+                    <div class="nli-kicker">CRCIV MAGAZINE · No. ${issue} · ${escapeHtml(monthName(en.year, en.month))}</div>
+                    <h1 class="nli-title">${escapeHtml(en.topic_en || '')}</h1>
+                    <p class="nli-note"${ko ? ' lang="ko"' : ''}>${ko
+                        ? `이 페이지는 CRCIV MAGAZINE ${issue}호의 영문 번역입니다. 그림과 사진은 ${pdf}에서 볼 수 있습니다.`
+                        : `This is an English translation of the newsletter, originally published in Korean. Figures and photos are in the ${pdf}.`}</p>
+                    <nav class="nli-toc" aria-label="Contents">
+                        <h2>In this issue</h2>
+                        ${toc}
+                    </nav>
+                    ${articles}
+                    <div class="nli-nav">
+                        <span>${prev ? `<a href="newsletter-issue.html?issue=${prev.issue}">← No. ${prev.issue}</a>` : ''}</span>
+                        <span>${next ? `<a href="newsletter-issue.html?issue=${next.issue}">No. ${next.issue} →</a>` : ''}</span>
+                    </div>`;
+            }).catch(err => {
+                console.error('Error loading newsletter translation:', err);
+                fail(ko ? '이 호의 영문 번역을 찾을 수 없습니다.' : 'The English translation of this issue is not available.');
+            });
+        });
+    </script>
+</body>
+</html>

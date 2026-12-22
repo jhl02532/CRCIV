@@ -32,7 +32,32 @@
       "pages": 11,
       "file": "newsletter/crciv-magazine-060-2026-11.pdf",
       "cover": "newsletter/covers/crciv-magazine-060.jpg",
-      "sizeKB": 629
+      "sizeKB": 629,
+      "topic_en": "Mosquitoes That Don’t Disappear in Winter: How Culex pipiens pallens Overwinters",
+      "sections_en": [
+        {
+          "title": "Vector-Borne Disease News",
+          "items": [
+            "Mosquitoes that don’t disappear in winter: overwintering of Culex pipiens pallens"
+          ]
+        },
+        {
+          "title": "November Academic & Research Activities",
+          "items": [
+            "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+            "SCI paper published – Microbiome of the Culex pipiens complex in Korea",
+            "SCI paper published – Bacterial communities and Wolbachia in 11 wetland mosquito species",
+            "SCI paper published – Effects of diet on honey bee learning and memory",
+            "Poster presentations at the Bio Festival (Jeong-Hyeon Lee, Encouragement Award; Dareum Heo)",
+            "Protein Engineering Team (Prof. Joon Tae Park)",
+            "SCI paper published – Rapid toxicity assessment using barbel steed (Hemibarbus labeo) cells",
+            "Virology Team (Prof. Jung-Yong Yeh)",
+            "SCI paper published – Suppression of Japanese encephalitis virus with multi-target siRNAs",
+            "SCI paper published – Elimination of Mycoplasma contamination from HeLa cells"
+          ]
+        }
+      ],
+      "english": "newsletter/en/060.json"
     },
     {
       "issue": 59,
@@ -70,7 +95,36 @@
       "pages": 14,
       "file": "newsletter/crciv-magazine-059-2026-10.pdf",
       "cover": "newsletter/covers/crciv-magazine-059.jpg",
-      "sizeKB": 1217
+      "sizeKB": 1217,
+      "topic_en": "Overwintering Honey Bees: Pre-Winter Management Keeps Colonies Alive",
+      "sections_en": [
+        {
+          "title": "Vector-Borne Disease News",
+          "items": [
+            "Overwintering honey bees: pre-winter management keeps colonies alive"
+          ]
+        },
+        {
+          "title": "October Academic & Research Activities",
+          "items": [
+            "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+            "SCI paper published – Integrated assessment of pollen substitute diets",
+            "Pollen substitute production · temperature and humidity monitoring of overwintering colonies",
+            "Oral presentations at the Korean Society of Applied Entomology fall conference (Jeong-Hyeon Lee, Dareum Heo)",
+            "Poster presentations at the Korean Society of Applied Entomology fall conference (Jeong-Hyeon Lee, Hyunjee Kim, Olga Frunze)",
+            "Protein Engineering Team (Prof. Joon Tae Park)",
+            "Domestic patent registered – A novel promoter"
+          ]
+        },
+        {
+          "title": "External Events",
+          "items": [
+            "47th National Beekeepers’ Day · Honey Bee Protection Outcome-Sharing Symposium",
+            "One World, One Health International Conference in Egypt"
+          ]
+        }
+      ],
+      "english": "newsletter/en/059.json"
     },
     {
       "issue": 58,
@@ -102,7 +156,30 @@
       "pages": 9,
       "file": "newsletter/crciv-magazine-058-2026-09.pdf",
       "cover": "newsletter/covers/crciv-magazine-058.jpg",
-      "sizeKB": 751
+      "sizeKB": 751,
+      "topic_en": "Beware of Tick- and Mite-Borne Diseases During the Grave-Tending Season",
+      "sections_en": [
+        {
+          "title": "Vector-Borne Disease News",
+          "items": [
+            "Beware of tick- and mite-borne diseases during the grave-tending and ancestral-visit season"
+          ]
+        },
+        {
+          "title": "September Academic & Research Activities",
+          "items": [
+            "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+            "SCI paper published – Establishment of the Tropilaelaps mite in temperate regions",
+            "Publication of the multilingual foundation edition of the “International Encyclopedia of Honey Bee Science and Beekeeping”",
+            "Preparing honey bees for winter – sugar syrup feeding",
+            "Protein Engineering Team (Prof. Joon Tae Park)",
+            "International patent (PCT) application – Methylnissolin 3-O-β-glucoside",
+            "SCI paper published – A common carp cell-based platform for assessing plasticizer toxicity",
+            "SCI paper published – Mechanism by which formononetin attenuates cellular senescence"
+          ]
+        }
+      ],
+      "english": "newsletter/en/058.json"
     },
     {
       "issue": 57,
@@ -141,7 +218,37 @@
       "pages": 13,
       "file": "newsletter/crciv-magazine-057-2026-08.pdf",
       "cover": "newsletter/covers/crciv-magazine-057.jpg",
-      "sizeKB": 1381
+      "sizeKB": 1381,
+      "topic_en": "A New Threat to Honey Bees: The Tropilaelaps Mite",
+      "sections_en": [
+        {
+          "title": "Vector-Borne Disease News",
+          "items": [
+            "A new threat to honey bees: the Tropilaelaps mite (Tropilaelaps mercedesae)"
+          ]
+        },
+        {
+          "title": "August Academic & Research Activities",
+          "items": [
+            "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+            "Keynote lecture at AMV 2026 (Pattaya, Thailand)",
+            "SCI paper published – Description of the new species Miltochrista marginipicta from Laos",
+            "Protein Engineering Team (Prof. Joon Tae Park)",
+            "SCI paper published – Mechanism by which KB3409 restores mitochondrial function",
+            "Metabolomics Team (Prof. Jae Kwang Kim)",
+            "SCI paper published – Metabolomics-based safety assessment of GM maize"
+          ]
+        },
+        {
+          "title": "International Exchange & External Events",
+          "items": [
+            "International joint research in Kazakhstan – technical exchange on Tropilaelaps mite response",
+            "Honey bee research exchange in Perm, Russia",
+            "42nd Summer Conference of the Apicultural Society of Korea and MOU signing ceremony"
+          ]
+        }
+      ],
+      "english": "newsletter/en/057.json"
     },
     {
       "issue": 56,
@@ -181,7 +288,38 @@
       "pages": 10,
       "file": "newsletter/crciv-magazine-056-2026-07.pdf",
       "cover": "newsletter/covers/crciv-magazine-056.jpg",
-      "sizeKB": 1014
+      "sizeKB": 1014,
+      "topic_en": "Heat Waves and Mosquitoes: Faster Virus Transmission",
+      "sections_en": [
+        {
+          "title": "Vector-Borne Disease News",
+          "items": [
+            "Heat waves and mosquitoes: faster virus transmission"
+          ]
+        },
+        {
+          "title": "July Academic & Research Activities",
+          "items": [
+            "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+            "SCI paper published – HIVE: a large-scale dataset for AI pest recognition",
+            "SCI paper published – Diet quality and the heat-wave response of honey bees (Hyunjee Kim)",
+            "SCI paper published – Sensilla morphology of East Asian biting midges (Dareum Heo)",
+            "SCI paper published – Description of a new species of Korean Zygaenidae (Ulziijargal)",
+            "RDA interim report · VectorScan comparison · ultrasound experiments",
+            "Protein Engineering Team (Prof. Joon Tae Park)",
+            "Domestic patent registered – ROSA26 BAC endogenous promoter",
+            "Information & Communication Engineering Team (Prof. Sungtek Kahng)",
+            "Organizing Committee Chair of the ICEE 2026 international conference"
+          ]
+        },
+        {
+          "title": "External Events",
+          "items": [
+            "Overseas volunteer work in Cambodia (July 27)"
+          ]
+        }
+      ],
+      "english": "newsletter/en/056.json"
     },
     {
       "issue": 55,
@@ -207,7 +345,24 @@
       "pages": 5,
       "file": "newsletter/crciv-magazine-055-2026-06.pdf",
       "cover": "newsletter/covers/crciv-magazine-055.jpg",
-      "sizeKB": 559
+      "sizeKB": 559,
+      "topic_en": "Rainy Season: Beware of Japanese Encephalitis Vector Mosquitoes",
+      "sections_en": [
+        {
+          "title": "Vector-Borne Disease News",
+          "items": [
+            "Rainy season: beware of Japanese encephalitis vector mosquitoes"
+          ]
+        },
+        {
+          "title": "June Education & Research Activities",
+          "items": [
+            "Vector surveillance specialist training program",
+            "A busy summer of collecting: research activities continuing in the field"
+          ]
+        }
+      ],
+      "english": "newsletter/en/055.json"
     },
     {
       "issue": 54,
@@ -243,7 +398,34 @@
       "pages": 10,
       "file": "newsletter/crciv-magazine-054-2026-05.pdf",
       "cover": "newsletter/covers/crciv-magazine-054.jpg",
-      "sizeKB": 734
+      "sizeKB": 734,
+      "topic_en": "Malaria Season: Monitoring Mosquitoes with AI",
+      "sections_en": [
+        {
+          "title": "Vector-Borne Disease News",
+          "items": [
+            "Malaria season: monitoring mosquitoes with AI"
+          ]
+        },
+        {
+          "title": "May Academic & Research Activities",
+          "items": [
+            "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+            "SCI paper published – Predicting the biological age of honey bees from immune genes",
+            "SCI paper published – A biosensor for real-time detection of queen bee pheromone"
+          ]
+        },
+        {
+          "title": "External Events",
+          "items": [
+            "3rd Expert Seminar – Prof. Teerapap Charoenwiriyapap",
+            "3rd Forum and MOU – Korea–Zambia AI Collaboration Strategy",
+            "4th Expert Seminar – Prof. Suan Lee (Semyung University)",
+            "Teachers' Day event"
+          ]
+        }
+      ],
+      "english": "newsletter/en/054.json"
     },
     {
       "issue": 53,
@@ -284,7 +466,39 @@
       "pages": 17,
       "file": "newsletter/crciv-magazine-053-2026-04.pdf",
       "cover": "newsletter/covers/crciv-magazine-053.jpg",
-      "sizeKB": 1470
+      "sizeKB": 1470,
+      "topic_en": "Honey Bee Enemies That Awaken When Flowers Bloom: Varroa Mites and Viruses",
+      "sections_en": [
+        {
+          "title": "Vector-Borne Disease News",
+          "items": [
+            "Honey bee enemies that awaken when flowers bloom: Varroa mites and viruses"
+          ]
+        },
+        {
+          "title": "April Academic & Research Activities",
+          "items": [
+            "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+            "Spring flowering-season field survey of honey bees",
+            "Poster presentations at the Korean Society of Applied Entomology Spring Conference (2)",
+            "Poster presentation at the 9th Molecular Insect Science Conference",
+            "Protein Engineering Team (Prof. Joon Tae Park)",
+            "Korean patent registered – Anti-aging composition containing oxazole analogs",
+            "Korean patent application – Methylnissolin 3-O-β-glucoside",
+            "SCI paper published – Senescence-reversing effect of 2-methoxystypandrone",
+            "Metabolomics Team (Prof. Jae Kwang Kim)",
+            "Excellent Poster Award from the Korean Society for Metabolomics (Bokyung Kim)"
+          ]
+        },
+        {
+          "title": "International Exchange",
+          "items": [
+            "Visit to the National Institutes of Biotechnology Malaysia (NIBM)",
+            "Field sampling at a local apiary in Malaysia"
+          ]
+        }
+      ],
+      "english": "newsletter/en/053.json"
     },
     {
       "issue": 52,
@@ -321,7 +535,35 @@
       "pages": 13,
       "file": "newsletter/crciv-magazine-052-2026-03.pdf",
       "cover": "newsletter/covers/crciv-magazine-052.jpg",
-      "sizeKB": 1221
+      "sizeKB": 1221,
+      "topic_en": "The Microbiome: A Key to Mosquito Control",
+      "sections_en": [
+        {
+          "title": "Vector-Borne Disease News",
+          "items": [
+            "The Microbiome: A Key to Mosquito Control"
+          ]
+        },
+        {
+          "title": "March Academic & Research Activities",
+          "items": [
+            "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+            "SCI paper published (Abdulkadir Yusif Maigoro)",
+            "Protein Engineering Team (Prof. Joon Tae Park)",
+            "Korean patent application – Oxazole derivatives and their senescence-reversing effect",
+            "U.S. patent application – Development of an RMCE landing pad"
+          ]
+        },
+        {
+          "title": "External Events",
+          "items": [
+            "Beyond innovation in disinfection technology, now toward an institutional framework – National Assembly forum",
+            "1st Expert Seminar – Prof. Ju Hyeon Kim (Seoul National University) and Prof. Keon Mook Seong (Chungnam National University)",
+            "2nd Expert Seminar – Dr. Seungjae Lee"
+          ]
+        }
+      ],
+      "english": "newsletter/en/052.json"
     },
     {
       "issue": 51,
@@ -359,7 +601,35 @@
       "pages": 10,
       "file": "newsletter/crciv-magazine-051-2026-02.pdf",
       "cover": "newsletter/covers/crciv-magazine-051.jpg",
-      "sizeKB": 969
+      "sizeKB": 969,
+      "topic_en": "The Crisis of the Native Korean Honey Bee",
+      "sections_en": [
+        {
+          "title": "Vector-Borne Disease News",
+          "items": [
+            "The Crisis of the Native Korean Honey Bee"
+          ]
+        },
+        {
+          "title": "February Academic & Research Activities",
+          "items": [
+            "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+            "Effects of auxin herbicide residues on honey bees (conference presentation)",
+            "Mathematical modeling of physiological aging in honey bees (conference presentation)",
+            "Protein Engineering Team (Prof. Joon Tae Park)",
+            "Development of an anti-aging composition"
+          ]
+        },
+        {
+          "title": "External Events",
+          "items": [
+            "Field survey for AI-based vector surveillance and data collection in Laos",
+            "Building a disease-control system without borders: joint cooperation between the Convergence Research Center for Insect Vectors and Kasetsart University, Thailand",
+            "AI-based vector control technology spreads worldwide through cooperation with Zambia"
+          ]
+        }
+      ],
+      "english": "newsletter/en/051.json"
     },
     {
       "issue": 50,
@@ -392,7 +662,31 @@
       "pages": 7,
       "file": "newsletter/crciv-magazine-050-2026-01.pdf",
       "cover": "newsletter/covers/crciv-magazine-050.jpg",
-      "sizeKB": 677
+      "sizeKB": 677,
+      "topic_en": "In Search of the Worker Bees",
+      "sections_en": [
+        {
+          "title": "Vector-Borne Disease News",
+          "items": [
+            "In Search of the Worker Bees"
+          ]
+        },
+        {
+          "title": "January Academic & Research Activities",
+          "items": [
+            "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+            "SCI paper published"
+          ]
+        },
+        {
+          "title": "External Events",
+          "items": [
+            "Participation in the PAG Conference",
+            "Field validation of an AI-based vector surveillance system in Thailand"
+          ]
+        }
+      ],
+      "english": "newsletter/en/050.json"
     }
   ]
 }

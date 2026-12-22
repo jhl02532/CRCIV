@@ -1,13 +1,20 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-title-key="pageTitleTeam" data-desc-key="pageDescTeam">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Team | CRCIV</title>
+    <!-- 화면을 그리기 전에 테마·언어를 적용해 깜박임을 막습니다 -->
+    <script>(function(){try{var d=document.documentElement,t=localStorage.getItem('theme'),l=localStorage.getItem('lang');if(t)d.setAttribute('data-theme',t);if(l==='en'){d.lang='en';d.classList.add('i18n-pending');setTimeout(function(){d.classList.remove('i18n-pending')},2000);}}catch(e){}})();</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap">
+    <title>구성원 | CRCIV</title>
+    <meta name="description" content="매개체감염병연구소(CRCIV) 연구책임자 권형욱 교수와 박사후 연구원, 대학원생, 연구원, 학부 연구생을 소개합니다.">
     <!-- Styles -->
     <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/search.css">
     <style>
         .team-hero {
             background: var(--bg-gray);
@@ -16,6 +23,18 @@
             border-bottom: 1px solid var(--border-color);
         }
         
+        .team-hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        .team-hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+        }
+
         .team-container {
             max-width: 1200px;
             margin: 4rem auto;
@@ -60,6 +79,43 @@
             color: var(--accent-color);
             margin-bottom: 2rem;
             opacity: 0.8;
+        }
+
+        .pi-social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .pi-social-links a {
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: var(--white);
+            border: 1px solid var(--border-color);
+            color: var(--accent-color);
+            font-size: 1.2rem;
+            transition: all var(--transition-normal);
+        }
+
+        .pi-social-links a:hover,
+        .pi-social-links a:focus-visible {
+            border-color: var(--accent-color);
+            transform: translateY(-3px);
+        }
+
+        .pi-role {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+        }
+
+        .team-load-error {
+            text-align: center;
+            color: var(--text-muted);
+            padding: 3rem 1rem;
         }
 
         .pi-stat-grid {
@@ -107,7 +163,7 @@
         .pi-header .role-badge {
             display: inline-block;
             background: var(--accent-color);
-            color: white;
+            color: var(--bg-light);
             padding: 0.4rem 1rem;
             border-radius: 50px;
             font-size: 0.85rem;
@@ -186,6 +242,26 @@
             border-color: var(--accent-color);
         }
 
+        .member-name-new {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 0.3rem;
+        }
+
+        .member-role-new {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+        }
+
+        .member-bio-new {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: var(--text-main);
+        }
+
         .member-icon-new {
             width: 80px;
             height: 80px;
@@ -217,16 +293,18 @@
 
     <header></header>
 
-    <section class="team-hero">
-        <h1 style="font-size: 3.5rem; font-weight: 800; margin-bottom: 1rem;">Our Team</h1>
-        <p style="font-size: 1.2rem; color: var(--text-muted);">세계적 수준의 곤충학 및 신경생물학 연구를 이끄는 CRCIV 전문가 그룹입니다.</p>
-    </section>
+    <main id="main-content">
+        <section class="team-hero">
+            <h1 data-translate="teamTitle">구성원</h1>
+            <p data-translate="teamSub">세계적 수준의 곤충학 및 신경생물학 연구를 이끄는 CRCIV 전문가 그룹입니다.</p>
+        </section>
 
-    <main class="team-container">
-        <!-- PI Section -->
-        <div id="pi-container"></div>
-        <!-- Categories -->
-        <div id="team-sections"></div>
+        <div class="team-container">
+            <!-- PI Section -->
+            <div id="pi-container"></div>
+            <!-- Categories -->
+            <div id="team-sections"></div>
+        </div>
     </main>
 
     <footer></footer>
@@ -238,162 +316,179 @@
     <script src="assets/js/main.js"></script>
     
     <script>
+        // 이 페이지에서만 쓰는 번역 (기본은 한국어)
+        labInfo.addTranslations({
+            ko: {
+                pageTitleTeam: "구성원 | CRCIV",
+                pageDescTeam: "매개체감염병연구소(CRCIV) 연구책임자 권형욱 교수와 박사후 연구원, 대학원생, 연구원, 학부 연구생을 소개합니다.",
+                teamTitle: "구성원",
+                teamSub: "세계적 수준의 곤충학 및 신경생물학 연구를 이끄는 CRCIV 전문가 그룹입니다.",
+                piTitleBadge: "연구책임자",
+                teamAffiliations: "현재 소속 및 약력",
+                teamEducation: "학력",
+                teamInterests: "관심 연구 분야",
+                teamAwards: "수상 및 핵심 성과",
+                teamPostdocs: "박사후 연구원",
+                teamPhD: "박사과정",
+                teamMasters: "석사과정",
+                teamResearchers: "연구원",
+                teamUndergrads: "학부 연구생",
+                linkEmailLabel: "이메일",
+                linkScholarLabel: "Google Scholar",
+                linkResearchGateLabel: "ResearchGate"
+            },
+            en: {
+                pageTitleTeam: "Team | CRCIV",
+                pageDescTeam: "Meet the CRCIV team: Principal Investigator Prof. Hyung Wook Kwon, postdoctoral researchers, graduate students, researchers and undergraduate researchers.",
+                teamTitle: "Our Team",
+                teamSub: "The CRCIV team of experts leading world-class research in entomology and neurobiology.",
+                piTitleBadge: "Principal Investigator",
+                teamAffiliations: "Current Affiliations",
+                teamEducation: "Education",
+                teamInterests: "Research Interests",
+                teamAwards: "Awards & Highlights",
+                teamPostdocs: "Post-Doctoral Researchers",
+                teamPhD: "Ph.D. Students",
+                teamMasters: "Master's Students",
+                teamResearchers: "Researchers",
+                teamUndergrads: "Undergraduate Researchers",
+                linkEmailLabel: "Email",
+                linkScholarLabel: "Google Scholar",
+                linkResearchGateLabel: "ResearchGate"
+            }
+        });
+
         let teamData = {};
-        
+
         document.addEventListener('DOMContentLoaded', () => {
             fetch('team_data.json')
-                .then(response => response.json())
+                .then(response => {
+                    if (!response.ok) throw new Error('HTTP ' + response.status);
+                    return response.json();
+                })
                 .then(data => {
                     teamData = data;
                     renderTeam();
-                    if (typeof fillStats === 'function') fillStats();
-                    if (typeof initScrollAnimations === 'function') {
-                        initScrollAnimations();
-                    }
+                    // 비동기로 넣은 라벨·[data-stat] 수치를 다시 번역·채움
+                    if (typeof applyLanguageTranslations === 'function') applyLanguageTranslations();
+                    if (typeof initScrollAnimations === 'function') initScrollAnimations();
                 })
-                .catch(error => console.error('Error fetching team data:', error));
+                .catch(error => {
+                    console.error('Error fetching team data:', error);
+                    const box = document.getElementById('pi-container');
+                    if (box) box.innerHTML = `<p class="team-load-error" role="alert">${escapeHtml(t('loadError'))}</p>`;
+                });
         });
 
-        function renderTeam() {
-            const piContainer = document.getElementById('pi-container');
-            const sectionsContainer = document.getElementById('team-sections');
+        // 문자열 배열을 <li> 목록으로 (값은 모두 이스케이프)
+        function listItems(items) {
+            return (Array.isArray(items) ? items : []).map(v => `<li>${escapeHtml(v)}</li>`).join('');
+        }
 
-            if (!piContainer || !sectionsContainer) return;
+        function renderPI(pi) {
+            const links = pi.links || {};
+            const stats = pi.stats || {};
+            const socialLinks = [
+                { href: links.email, icon: 'fas fa-envelope', key: 'linkEmailLabel', external: false },
+                { href: links.scholar, icon: 'fas fa-graduation-cap', key: 'linkScholarLabel', external: true },
+                { href: links.researchgate, icon: 'fab fa-researchgate', key: 'linkResearchGateLabel', external: true }
+            ].filter(l => l.href).map(l => `
+                            <a href="${escapeHtml(l.href)}" aria-label="${escapeHtml(t(l.key))}" title="${escapeHtml(t(l.key))}" data-translate-aria="${l.key}" data-translate-title="${l.key}"${l.external ? ' target="_blank" rel="noopener noreferrer"' : ''}><i class="${l.icon}" aria-hidden="true"></i></a>`).join('');
 
-            // Render PI (Detailed)
-            const pi = teamData.pi;
-            const lang = labInfo.currentLang;
-            
-            const name = pi[`name_${lang}`] || pi.name;
-            const role = pi[`role_${lang}`] || pi.role;
-            
-            let affiliations = pi.affiliations;
-            let awards = pi.awards;
-            if (lang === 'en') {
-                affiliations = [
-                    "Professor, School of Biological Sciences, Incheon National University",
-                    "Director, Convergence Research Center for Insect Vector (CRCIV)",
-                    "Advising Professor, Sensory Neurobiology Brain Laboratory (SNBL)",
-                    "Director, Climate Change Vector Surveillance Center (Capital Region 1), KDCA",
-                    "Inaugural President, Korea Society of Quarantine / President, Korea Apiculture Society",
-                    "CEO, Insensory Inc."
-                ];
-                awards = [
-                    "Ministerial Commendation, Ministry of Health and Welfare (Dec 7, 2023) - Excellent Merit in Disease Surveillance Project"
-                ];
-            }
-
-            const affiliationsTitle = lang === 'en' ? 'Current Affiliations' : '현재 소속 및 약력';
-            const educationTitle = lang === 'en' ? 'Education' : '학력';
-            const interestsTitle = lang === 'en' ? 'Research Interests' : '관심 연구 분야';
-            const awardsTitle = lang === 'en' ? 'Awards & Highlights' : '수상 및 핵심 성과';
-
-            piContainer.innerHTML = `
+            return `
                 <div class="pi-card-detailed fade-up">
                     <div class="pi-sidebar">
-                        <div class="pi-icon-placeholder">
+                        <div class="pi-icon-placeholder" aria-hidden="true">
                             <i class="fas fa-user-tie"></i>
                         </div>
-                        <div class="social-links">
-                            <a href="${pi.links.email}"><i class="fas fa-envelope"></i></a>
-                            <a href="${pi.links.scholar}"><i class="fas fa-graduation-cap"></i></a>
-                            <a href="${pi.links.researchgate}"><i class="fab fa-researchgate"></i></a>
+                        <div class="pi-social-links">${socialLinks}
                         </div>
                         <div class="pi-stat-grid">
                             <div class="pi-stat-item">
-                                <span class="pi-stat-val" data-stat="publications">${pi.stats.publications}</span>
-                                <span class="pi-stat-label" data-translate="papersLabel">Publications</span>
+                                <span class="pi-stat-val" data-stat="publications">${escapeHtml(stats.publications)}</span>
+                                <span class="pi-stat-label" data-translate="papersLabel">${escapeHtml(t('papersLabel'))}</span>
                             </div>
                             <div class="pi-stat-item">
-                                <span class="pi-stat-val" data-stat="citations">${pi.stats.citations}</span>
-                                <span class="pi-stat-label" data-translate="citationsLabel">Citations</span>
+                                <span class="pi-stat-val" data-stat="citations">${escapeHtml(stats.citations)}</span>
+                                <span class="pi-stat-label" data-translate="citationsLabel">${escapeHtml(t('citationsLabel'))}</span>
                             </div>
                         </div>
                     </div>
                     <div class="pi-content">
                         <div class="pi-header">
-                            <span class="role-badge" data-translate="piTitleBadge">Principal Investigator</span>
-                            <h2>${name}</h2>
-                            <p style="font-size: 1.1rem; color: var(--text-muted);">${role}</p>
+                            <span class="role-badge" data-translate="piTitleBadge">${escapeHtml(t('piTitleBadge'))}</span>
+                            <h2>${escapeHtml(L(pi, 'name'))}</h2>
+                            <p class="pi-role">${escapeHtml(L(pi, 'role'))}</p>
                         </div>
 
                         <div class="info-grid">
                             <div class="info-section">
-                                <h3><i class="fas fa-university"></i> ${affiliationsTitle}</h3>
-                                <ul class="info-list">
-                                    ${affiliations.map(a => `<li>${a}</li>`).join('')}
-                                </ul>
+                                <h3 data-translate="teamAffiliations"><i class="fas fa-university" aria-hidden="true"></i> ${escapeHtml(t('teamAffiliations'))}</h3>
+                                <ul class="info-list">${listItems(L(pi, 'affiliations'))}</ul>
                             </div>
                             <div class="info-section">
-                                <h3><i class="fas fa-graduation-cap"></i> ${educationTitle}</h3>
-                                <ul class="info-list">
-                                    ${pi.education.map(e => `<li>${e}</li>`).join('')}
-                                </ul>
+                                <h3 data-translate="teamEducation"><i class="fas fa-graduation-cap" aria-hidden="true"></i> ${escapeHtml(t('teamEducation'))}</h3>
+                                <ul class="info-list">${listItems(L(pi, 'education'))}</ul>
                             </div>
                             <div class="info-section">
-                                <h3><i class="fas fa-microscope"></i> ${interestsTitle}</h3>
-                                <ul class="info-list">
-                                    ${pi.interests.map(i => `<li>${i}</li>`).join('')}
-                                </ul>
+                                <h3 data-translate="teamInterests"><i class="fas fa-microscope" aria-hidden="true"></i> ${escapeHtml(t('teamInterests'))}</h3>
+                                <ul class="info-list">${listItems(L(pi, 'interests'))}</ul>
                             </div>
                             <div class="info-section">
-                                <h3><i class="fas fa-award"></i> ${awardsTitle}</h3>
-                                <ul class="info-list">
-                                    ${awards.map(a => `<li>${a}</li>`).join('')}
-                                    ${pi.stats.highlights.map(h => `<li>${h}</li>`).join('')}
-                                </ul>
+                                <h3 data-translate="teamAwards"><i class="fas fa-award" aria-hidden="true"></i> ${escapeHtml(t('teamAwards'))}</h3>
+                                <ul class="info-list">${listItems(L(pi, 'awards'))}${listItems(L(stats, 'highlights'))}</ul>
                             </div>
                         </div>
                     </div>
                 </div>
             `;
+        }
 
-            // Render other categories
-            const categories = [
-                { key: 'postdocs', title: 'Post-Doctoral Researchers' },
-                { key: 'phd', title: 'Ph.D. Students' },
-                { key: 'masters', title: "Master's Students" },
-                { key: 'researchers', title: 'Researchers' },
-                { key: 'undergrads', title: 'Undergraduate Researchers' }
-            ];
-
-            categories.forEach(cat => {
-                const members = teamData[cat.key];
-                if (!members || members.length === 0) return;
-
-                const section = document.createElement('section');
-                const lang = labInfo.currentLang;
-                const catTitle = lang === 'en' ? cat.title : (cat.title === 'Post-Doctoral Researchers' ? '박사후 연구원' : 
-                                  cat.title === 'Ph.D. Students' ? '박사과정' : 
-                                  cat.title === "Master's Students" ? '석사과정' : 
-                                  cat.title === 'Researchers' ? '연구원' : '학부 연구생');
-                
-                section.innerHTML = `
-                    <h2 class="category-title">${catTitle}</h2>
-                    <div class="member-grid-full">
-                        ${members.map(m => {
-                            const name = m[`name_${lang}`] || m.name;
-                            const title = m[`title_${lang}`] || m.title;
-                            const bio = m[`bio_${lang}`] || m.bio;
-                            return `
+        function renderMember(m) {
+            const papers = L(m, 'papers');
+            const hasPapers = Array.isArray(papers) && papers.length > 0;
+            return `
                                 <div class="member-card-new fade-up">
-                                    <div class="member-icon-new">
+                                    <div class="member-icon-new" aria-hidden="true">
                                         <i class="fas fa-user-graduate"></i>
                                     </div>
-                                    <div class="member-name-new">${name}</div>
-                                    <div class="member-role-new">${title}</div>
-                                    <p class="member-bio-new">${bio}</p>
-                                    ${m.papers ? `
+                                    <h3 class="member-name-new">${escapeHtml(L(m, 'name'))}</h3>
+                                    <div class="member-role-new">${escapeHtml(L(m, 'title'))}</div>
+                                    <p class="member-bio-new">${escapeHtml(L(m, 'bio'))}</p>
+                                    ${hasPapers ? `
                                         <div class="member-papers-box">
-                                            <div class="member-papers-title" data-translate="repPapersLabel">Representative Papers</div>
-                                            <ul class="member-papers-list">
-                                                ${m.papers.map(p => `<li>${p}</li>`).join('')}
-                                            </ul>
+                                            <div class="member-papers-title" data-translate="repPapersLabel">${escapeHtml(t('repPapersLabel'))}</div>
+                                            <ul class="member-papers-list">${listItems(papers)}</ul>
                                         </div>
                                     ` : ''}
-                                </div>
-                            `;
-                        }).join('')}
+                                </div>`;
+        }
+
+        function renderTeam() {
+            const piContainer = document.getElementById('pi-container');
+            const sectionsContainer = document.getElementById('team-sections');
+            if (!piContainer || !sectionsContainer) return;
+
+            if (teamData.pi) piContainer.innerHTML = renderPI(teamData.pi);
+
+            const categories = [
+                { key: 'postdocs', titleKey: 'teamPostdocs' },
+                { key: 'phd', titleKey: 'teamPhD' },
+                { key: 'masters', titleKey: 'teamMasters' },
+                { key: 'researchers', titleKey: 'teamResearchers' },
+                { key: 'undergrads', titleKey: 'teamUndergrads' }
+            ];
+
+            sectionsContainer.innerHTML = '';
+            categories.forEach(cat => {
+                const members = teamData[cat.key];
+                if (!Array.isArray(members) || members.length === 0) return;
+
+                const section = document.createElement('section');
+                section.setAttribute('aria-labelledby', `team-${cat.key}-title`);
+                section.innerHTML = `
+                    <h2 class="category-title" id="team-${cat.key}-title" data-translate="${cat.titleKey}">${escapeHtml(t(cat.titleKey))}</h2>
+                    <div class="member-grid-full">${members.map(renderMember).join('')}
                     </div>
                 `;
                 sectionsContainer.appendChild(section);

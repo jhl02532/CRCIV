@@ -28,9 +28,9 @@ const researchData = [
             "Sensory pathways of host detection in vector mosquitoes (Anopheles, Aedes)"
         ],
         papers: [
-            { title: "Olfactory responses in a gustatory organ of the malaria vector mosquito Anopheles gambiae", venue: "PNAS, 2006", doi: "10.1073/pnas.0601107103" },
+            { title: "Olfactory responses in a gustatory organ of the malaria vector mosquito *Anopheles gambiae*", venue: "PNAS, 2006", doi: "10.1073/pnas.0601107103" },
             { title: "Chronic heat stress disrupts foraging motivation in honey bees", venue: "J. Insect Physiol., 2026", doi: "10.1016/j.jinsphys.2026.104945" },
-            { title: "Functional characterization of sugar receptors in the western honeybee, Apis mellifera", venue: "J. Asia-Pac. Entomol., 2015", doi: "10.1016/j.aspen.2014.10.011" }
+            { title: "Functional characterization of sugar receptors in the western honeybee, *Apis mellifera*", venue: "J. Asia-Pac. Entomol., 2015", doi: "10.1016/j.aspen.2014.10.011" }
         ]
     },
     {
@@ -58,7 +58,7 @@ const researchData = [
             "Vector distribution tracking under climate change and collaboration on epidemiological surveillance"
         ],
         papers: [
-            { title: "A single mutation in the mosquito (Aedes aegypti) olfactory receptor 8 causes loss of function to 1-octen-3-ol", venue: "IBMB, 2024", doi: "10.1016/j.ibmb.2023.104069" },
+            { title: "A single mutation in the mosquito (*Aedes aegypti*) olfactory receptor 8 causes loss of function to 1-octen-3-ol", venue: "IBMB, 2024", doi: "10.1016/j.ibmb.2023.104069" },
             { title: "A novel olfactory pathway is essential for fast and efficient blood-feeding in mosquitoes", venue: "Scientific Reports, 2015", doi: "10.1038/srep13444" }
         ]
     },
@@ -87,7 +87,7 @@ const researchData = [
             "Population genomic pipelines and tracking adaptive genes related to climate change stress"
         ],
         papers: [
-            { title: "Chromosome level de novo hybrid assembly of Asian honeybee, Apis cerana Koreana", venue: "Scientific Reports, 2025", doi: "10.1038/s41598-025-12338-3" },
+            { title: "Chromosome level de novo hybrid assembly of Asian honeybee, *Apis cerana Koreana*", venue: "Scientific Reports, 2025", doi: "10.1038/s41598-025-12338-3" },
             { title: "Uncovering the novel characteristics of Asian honey bee by whole genome sequencing", venue: "BMC Genomics, 2015", doi: "10.1186/1471-2164-16-1" }
         ]
     },
@@ -147,7 +147,7 @@ const researchData = [
         ],
         papers: [
             { title: "Chronic heat stress disrupts foraging motivation in honey bees", venue: "J. Insect Physiol., 2026", doi: "10.1016/j.jinsphys.2026.104945" },
-            { title: "Volatile disease markers of American foulbrood-infected larvae in Apis mellifera", venue: "J. Insect Physiol., 2020", doi: "10.1016/j.jinsphys.2020.104040" }
+            { title: "Volatile disease markers of American foulbrood-infected larvae in *Apis mellifera*", venue: "J. Insect Physiol., 2020", doi: "10.1016/j.jinsphys.2020.104040" }
         ]
     }
 ];

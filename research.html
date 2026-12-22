@@ -1,27 +1,46 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-title-key="pageTitleResearch" data-desc-key="metaDescResearch">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Research | CRCIV</title>
+    <!-- 화면을 그리기 전에 테마·언어를 적용해 깜박임을 막습니다 -->
+    <script>(function(){try{var d=document.documentElement,t=localStorage.getItem('theme'),l=localStorage.getItem('lang');if(t)d.setAttribute('data-theme',t);if(l==='en'){d.lang='en';d.classList.add('i18n-pending');setTimeout(function(){d.classList.remove('i18n-pending')},2000);}}catch(e){}})();</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap">
+    <title>연구분야 | CRCIV</title>
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Research Areas of CRCIV - 곤충 미각, 후각, 벡터 제어, 비교 게노믹스 및 바이오센서 기술 연구.">
+    <meta name="description" content="CRCIV 연구분야 - 곤충 미각, 후각, 벡터 제어, 비교 게노믹스 및 바이오센서 기술 연구.">
     <meta name="keywords" content="Research, CRCIV, Taste Receptors, Vector Control, Olfaction, Comparative Genomics, Biosensors">
     <meta property="og:title" content="Research | CRCIV">
-    <meta property="og:description" content="Research Areas of CRCIV - 곤충 미각, 후각, 벡터 제어, 비교 게노믹스 및 바이오센서 기술 연구.">
+    <meta property="og:description" content="CRCIV 연구분야 - 곤충 미각, 후각, 벡터 제어, 비교 게노믹스 및 바이오센서 기술 연구.">
     <meta property="og:type" content="website">
 
     <!-- Styles -->
     <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/search.css">
+    <style>
+        /* 연구분야 상세 카드: 글과 그림을 나란히, 좁은 화면에서는 위아래로 */
+        .research-flex-container { display: flex; gap: 3rem; align-items: flex-start; flex-wrap: wrap; }
+        .research-text { flex: 1 1 300px; min-width: 0; }
+        .research-visual-side { flex: 0 1 350px; max-width: 100%; text-align: center; }
+        .research-text h2 { flex-wrap: wrap; overflow-wrap: anywhere; }
+        .key-papers a { overflow-wrap: anywhere; }
+        @media (max-width: 768px) {
+            .research-flex-container { gap: 1.5rem; }
+            .research-visual-side { flex: 1 1 300px; max-width: 100%; }
+            #research-details-container .research-area { padding: 1.25rem !important; }
+        }
+    </style>
 </head>
 <body>
     <header></header>
 
 
-    <main>
-        <h1 data-translate="researchAreas">Research Areas</h1>
+    <main id="main-content">
+        <h1 data-translate="researchAreas">주요 연구 분야</h1>
         <p class="subtitle" data-translate="researchSub">CRCIV의 5대 핵심 연구 분야</p>
 
         <div id="research-details-container">
@@ -31,17 +50,25 @@
 
         <div style="background: var(--bg-light); padding: 2rem; border-radius: 10px; margin-top: 2rem;">
             <h2 style="color: var(--primary-color); margin-bottom: 1rem;" data-translate="researchImpactTitle">Research Impact</h2>
-            <p data-translate="researchImpactDesc">
-                CRCIV의 연구는 기초과학의 발전뿐만 아니라, 곤충 매개 감염병 제어, 바이오센서 개발, 식품 안전성 향상 등 
-                실질적인 사회 문제 해결에 기여하고 있습니다. 우리의 연구 결과는 다양한 국제 학술지에 발표되고 있으며, 
-                높은 인용도를 기록하고 있습니다.
-            </p>
+            <p data-translate="researchImpactDesc">CRCIV의 연구는 기초과학의 발전뿐만 아니라, 곤충 매개 감염병 제어, 바이오센서 개발, 식품 안전성 향상 등 실질적인 사회 문제 해결에 기여하고 있습니다. 우리의 연구 결과는 다양한 국제 학술지에 발표되고 있으며, 높은 인용도를 기록하고 있습니다.</p>
         </div>
     </main>
 
     <footer></footer>
 
     <script src="assets/js/lab_info.js"></script>
+    <script>
+        labInfo.addTranslations({
+            ko: {
+                pageTitleResearch: '연구분야 | CRCIV',
+                metaDescResearch: 'CRCIV 연구분야 - 곤충 미각, 후각, 벡터 제어, 비교 게노믹스 및 바이오센서 기술 연구.'
+            },
+            en: {
+                pageTitleResearch: 'Research | CRCIV',
+                metaDescResearch: 'Research areas of CRCIV: insect taste and olfaction, vector control, comparative genomics, and biosensor technologies.'
+            }
+        });
+    </script>
     <script src="assets/js/research_data.js"></script>
     <script src="assets/js/layout.js"></script>
 

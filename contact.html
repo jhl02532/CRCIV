@@ -1,11 +1,16 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-title-key="pageTitleContact" data-desc-key="metaDescContact">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | CRCIV</title>
+    <!-- 화면을 그리기 전에 테마·언어를 적용해 깜박임을 막습니다 -->
+    <script>(function(){try{var d=document.documentElement,t=localStorage.getItem('theme'),l=localStorage.getItem('lang');if(t)d.setAttribute('data-theme',t);if(l==='en'){d.lang='en';d.classList.add('i18n-pending');setTimeout(function(){d.classList.remove('i18n-pending')},2000);}}catch(e){}})();</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap">
+    <title>문의 | CRCIV</title>
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Contact CRCIV for collaboration, inquiries, or joining our research team at Incheon National University.">
+    <meta name="description" content="인천대학교 매개체감염병연구소(CRCIV) 협업·문의·연구팀 합류 안내.">
     <meta name="keywords" content="Contact, CRCIV, Incheon National University, 인천대학교, 매개체감염병연구소">
     <meta property="og:title" content="Contact Us | CRCIV">
     <meta property="og:description" content="Contact CRCIV for collaboration, inquiries, or joining our research team at Incheon National University.">
@@ -15,97 +20,98 @@
     <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/search.css">
 </head>
 <body>
     <header></header>
 
 
     <main>
-        <h1 data-translate="contactTitle">Contact Us</h1>
+        <h1 data-translate="contactTitle">문의하기</h1>
         <p class="subtitle" data-translate="contactSub">CRCIV에 연락해주세요. 협업 및 문의 사항을 환영합니다.</p>
 
         <div class="contact-container">
             <!-- Contact Information -->
             <div class="contact-info">
-                <h2 data-translate="contactInfoTitle">Contact Information</h2>
+                <h2 data-translate="contactInfoTitle">연락처 정보</h2>
                 
                 <div class="info-item">
                     <i class="fas fa-map-marker-alt"></i>
                     <div>
-                        <h3 data-translate="locationTitle">Location</h3>
-                        <p>Room 501, Biocomplex (Bldg 41)<br>Incheon National University<br>265 Harmony-ro, Yeonsu-gu<br>Incheon, Republic of Korea</p>
+                        <h3 data-translate="locationTitle">위치</h3>
+                        <p id="contact-address" data-translate="contactAddressHtml">인천광역시 연수구 하모니로 265<br>인천대학교 41호관(바이오컴플렉스) 501호</p>
                     </div>
                 </div>
 
                 <div class="info-item">
                     <i class="fas fa-phone"></i>
                     <div>
-                        <h3 data-translate="phoneTitle">Phone</h3>
-                        <p><a href="tel:+82328354428">+82-32-835-4428</a></p>
-                        <p style="font-size: 0.85rem; color: #999;">Office hours: Mon-Fri 9AM-6PM (KST)</p>
+                        <h3 data-translate="phoneTitle">전화</h3>
+                        <p><a href="tel:+82328354428" id="contact-phone">032-835-4428</a></p>
+                        <p style="font-size: 0.85rem; color: #999;" data-translate="officeHours">운영 시간: 월–금 09:00–18:00 (KST)</p>
                     </div>
                 </div>
 
                 <div class="info-item">
                     <i class="fas fa-envelope"></i>
                     <div>
-                        <h3 data-translate="emailTitle">Email</h3>
-                        <p><a href="mailto:hwkwon@inu.ac.kr">hwkwon@inu.ac.kr</a></p>
-                        <p style="font-size: 0.85rem; color: #999;">Principal Investigator: Hyung Wook Kwon</p>
+                        <h3 data-translate="emailTitle">이메일</h3>
+                        <p><a href="mailto:hwkwon@inu.ac.kr" id="contact-email">hwkwon@inu.ac.kr</a></p>
+                        <p style="font-size: 0.85rem; color: #999;" data-translate="contactPI">연구책임자: 권형욱 교수</p>
                     </div>
                 </div>
 
                 <div class="info-item">
                     <i class="fas fa-university"></i>
                     <div>
-                        <h3 data-translate="affiliationTitle">Affiliation</h3>
-                        <p>Incheon National University<br>School of Biological Sciences<br>Convergence Research Center for Insect Vector (CRCIV)</p>
+                        <h3 data-translate="affiliationTitle">소속 기관</h3>
+                        <p data-translate="contactAffiliationHtml">인천대학교<br>생명과학부<br>매개체감염병연구소 (CRCIV)</p>
                     </div>
                 </div>
 
                 <div class="info-item">
                     <i class="fas fa-microscope"></i>
                     <div>
-                        <h3 data-translate="researchFocusTitle">Research Focus</h3>
-                        <p>Insect Sensory Biology<br>Disease Vector Control & Monitoring<br>Comparative Insect Genomics</p>
+                        <h3 data-translate="researchFocusTitle">주요 연구 분야</h3>
+                        <p data-translate="contactFocusHtml">곤충 감각생물학<br>질병 매개체 제어 및 감시<br>비교 곤충 유전체학</p>
                     </div>
                 </div>
             </div>
 
             <!-- Contact Form -->
             <div class="contact-form">
-                <h2 data-translate="sendMessageTitle">Send a Message</h2>
+                <h2 data-translate="sendMessageTitle">메시지 보내기</h2>
                 <form id="contactForm">
                     <div class="form-group">
-                        <label for="name" data-translate="formName">Name</label>
+                        <label for="name" data-translate="formName">이름</label>
                         <input type="text" id="name" name="name" required>
                     </div>
 
                     <div class="form-group">
-                        <label for="email" data-translate="formEmail">Email</label>
+                        <label for="email" data-translate="formEmail">이메일</label>
                         <input type="email" id="email" name="email" required>
                     </div>
 
                     <div class="form-group">
-                        <label for="subject" data-translate="formSubject">Subject</label>
+                        <label for="subject" data-translate="formSubject">제목</label>
                         <input type="text" id="subject" name="subject" required>
                     </div>
 
                     <div class="form-group">
-                        <label for="message" data-translate="formMessage">Message</label>
+                        <label for="message" data-translate="formMessage">메시지</label>
                         <textarea id="message" name="message" required></textarea>
                     </div>
 
-                    <button type="submit" class="submit-btn" data-translate="formSubmit">Send Message</button>
+                    <button type="submit" class="submit-btn" data-translate="formSubmit">메일로 보내기</button>
                 </form>
             </div>
         </div>
 
         <!-- Map Section -->
         <div class="location-map">
-            <h2 style="margin-top: 3rem; margin-bottom: 1rem;" data-translate="ourLocationTitle">Our Location</h2>
+            <h2 style="margin-top: 3rem; margin-bottom: 1rem;" data-translate="ourLocationTitle">연구소 위치</h2>
             <div class="map-placeholder">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3167.3197607311746!2d126.63004557551062!3d37.375681137092984!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357b777a82862b51%3A0xc6c7b1bc0fcb3b64!2sIncheon%20National%20University%20Songdo%20Campus!5e0!3m2!1sen!2skr!4v1700000000000!5m2!1sen!2skr" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <iframe title="인천대학교 송도캠퍼스 지도" data-translate-title="mapTitle" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3167.3197607311746!2d126.63004557551062!3d37.375681137092984!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357b777a82862b51%3A0xc6c7b1bc0fcb3b64!2sIncheon%20National%20University%20Songdo%20Campus!5e0!3m2!1sen!2skr!4v1700000000000!5m2!1sen!2skr" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             </div>
         </div>
     </main>
@@ -115,6 +121,59 @@
 
     <script src="assets/js/lab_info.js"></script>
     <script src="assets/js/layout.js"></script>
+    <script>
+        // 이 페이지 전용 번역. 주소는 lab_info.js(address) 한 곳의 값을 씁니다.
+        (function () {
+            function addressHtml(lang) {
+                const addr = (labInfo[lang] && labInfo[lang].address) || '';
+                if (lang === 'en') {
+                    // "Room 501, Biocomplex (Bldg 41), Incheon National University, 265 Harmony-ro, Yeonsu-gu, Incheon, Republic of Korea"
+                    const parts = addr.split(', ').map(escapeHtml);
+                    if (parts.length >= 7) {
+                        return [parts.slice(0, 2).join(', '), parts[2], parts.slice(3, 5).join(', '), parts.slice(5).join(', ')].join('<br>');
+                    }
+                    return escapeHtml(addr);
+                }
+                // "인천광역시 연수구 하모니로 265 인천대학교 41호관(바이오컴플렉스) 501호" → 도로명 주소 / 건물
+                const m = addr.match(/^(.*?\d+)\s+(.*)$/);
+                return m ? `${escapeHtml(m[1])}<br>${escapeHtml(m[2])}` : escapeHtml(addr);
+            }
+            labInfo.addTranslations({
+                ko: {
+                    pageTitleContact: '문의 | CRCIV',
+                    metaDescContact: '인천대학교 매개체감염병연구소(CRCIV) 협업·문의·연구팀 합류 안내.',
+                    contactAddressHtml: addressHtml('ko'),
+                    officeHours: '운영 시간: 월–금 09:00–18:00 (KST)',
+                    contactPI: '연구책임자: 권형욱 교수',
+                    contactAffiliationHtml: '인천대학교<br>생명과학부<br>매개체감염병연구소 (CRCIV)',
+                    contactFocusHtml: '곤충 감각생물학<br>질병 매개체 제어 및 감시<br>비교 곤충 유전체학',
+                    mapTitle: '인천대학교 송도캠퍼스 지도'
+                },
+                en: {
+                    pageTitleContact: 'Contact | CRCIV',
+                    metaDescContact: 'Contact CRCIV for collaboration, inquiries, or joining our research team at Incheon National University.',
+                    contactAddressHtml: addressHtml('en'),
+                    officeHours: 'Office hours: Mon–Fri 9 AM–6 PM (KST)',
+                    contactPI: 'Principal Investigator: Prof. Hyung Wook Kwon',
+                    contactAffiliationHtml: 'Incheon National University<br>Division of Life Sciences<br>Convergence Research Center for Insect Vector (CRCIV)',
+                    contactFocusHtml: 'Insect Sensory Biology<br>Disease Vector Control &amp; Monitoring<br>Comparative Insect Genomics',
+                    mapTitle: 'Map of Incheon National University, Songdo Campus'
+                }
+            });
+
+            document.addEventListener('DOMContentLoaded', () => {
+                // 전화번호·이메일 표시는 현재 언어의 lab_info.js 값으로 맞춥니다(링크는 국제 형식 유지).
+                const info = labInfo.get();
+                const phone = document.getElementById('contact-phone');
+                if (phone && info.phone) phone.textContent = info.phone;
+                const email = document.getElementById('contact-email');
+                if (email && info.email) {
+                    email.textContent = info.email;
+                    email.setAttribute('href', 'mailto:' + info.email);
+                }
+            });
+        })();
+    </script>
     <script src="assets/js/main.js"></script>
 
 </body>

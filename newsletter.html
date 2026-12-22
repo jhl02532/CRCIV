@@ -1,12 +1,19 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-title-key="pageTitleNewsletter" data-desc-key="metaDescNewsletter">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 화면을 그리기 전에 테마·언어를 적용해 깜박임을 막습니다 -->
+    <script>(function(){try{var d=document.documentElement,t=localStorage.getItem('theme'),l=localStorage.getItem('lang');if(t)d.setAttribute('data-theme',t);if(l==='en'){d.lang='en';d.classList.add('i18n-pending');setTimeout(function(){d.classList.remove('i18n-pending')},2000);}}catch(e){}})();</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap">
     <title>Newsletter | CRCIV</title>
+    <meta name="description" content="인천대학교 매개체감염병연구소(CRCIV) 월간 소식지 CRCIV MAGAZINE.">
     <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/search.css">
     <style>
         .nl-hero {
             background: var(--bg-gray);
@@ -76,7 +83,7 @@
 
     <section class="nl-hero">
         <h1>CRCIV MAGAZINE</h1>
-        <p class="subtitle" id="nl-subtitle">매개체감염병연구소가 매달 발행하는 소식지입니다. 감염병 매개체 소식과 연구소의 연구·교류 활동을 전합니다.</p>
+        <p class="subtitle" id="nl-subtitle" data-translate="nlSub">매개체감염병연구소가 매달 발행하는 소식지입니다. 감염병 매개체 소식과 연구소의 연구·교류 활동을 전합니다.</p>
     </section>
 
     <main class="nl-wrap" id="nl-container"></main>
@@ -86,19 +93,31 @@
     <script src="assets/js/lab_info.js"></script>
     <script src="assets/js/layout.js"></script>
     <script>
+        labInfo.addTranslations({
+            ko: { pageTitleNewsletter: 'Newsletter | CRCIV', metaDescNewsletter: '인천대학교 매개체감염병연구소(CRCIV) 월간 소식지 CRCIV MAGAZINE.',
+                  nlSub: '매개체감염병연구소가 매달 발행하는 소식지입니다. 감염병 매개체 소식과 연구소의 연구·교류 활동을 전합니다.' },
+            en: { pageTitleNewsletter: 'Newsletter | CRCIV', metaDescNewsletter: 'CRCIV MAGAZINE, the monthly newsletter of the Convergence Research Center for Insect Vectors, Incheon National University.',
+                  nlSub: 'The monthly newsletter of the Convergence Research Center for Insect Vectors (CRCIV): vector-borne disease news and our research and outreach activities. Original issues are in Korean; English translations are provided.' }
+        });
+
         document.addEventListener('DOMContentLoaded', () => {
             const isEn = labInfo.currentLang === 'en';
             const T = isEn
-                ? { sub: 'The monthly newsletter of the Convergence Research Center for Insect Vectors (CRCIV): vector-borne disease news and our research and outreach activities. (Korean only)',
-                    view: 'Read PDF', dl: 'Download', issue: n => `Issue ${n}`, pages: n => `${n} pages`, empty: 'No issues yet.', ym: (y, m) => `${y}.${String(m).padStart(2, '0')}` }
-                : { sub: null, view: 'PDF 보기', dl: '내려받기', issue: n => `${n}호`, pages: n => `${n}쪽`, empty: '등록된 뉴스레터가 없습니다.', ym: (y, m) => `${y}년 ${m}월` };
-            if (T.sub) document.getElementById('nl-subtitle').textContent = T.sub;
+                ? { pdf: 'Original PDF (Korean)', read: 'Read in English', dl: 'Download', issue: n => `Issue ${n}`, pages: n => `${n} pages`, empty: 'No issues yet.',
+                    ym: (y, m) => new Date(y, m - 1, 1).toLocaleDateString('en-US', { year: 'numeric', month: 'long' }), cover: n => `Cover of CRCIV MAGAZINE issue ${n}` }
+                : { pdf: 'PDF 보기', read: '영문 번역', dl: '내려받기', issue: n => `${n}호`, pages: n => `${n}쪽`, empty: '등록된 뉴스레터가 없습니다.',
+                    ym: (y, m) => `${y}년 ${m}월`, cover: n => `CRCIV MAGAZINE ${n}호 표지` };
 
-            const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
             const container = document.getElementById('nl-container');
 
+            // 카드에 보일 주요 소식: 연구팀 이름 줄은 빼고 활동 항목만
+            const highlights = (sections, en) => (sections || []).slice(1)
+                .flatMap(s => s.items || [])
+                .filter(x => en ? !/\bTeam\b.*\(Prof\./.test(x) : !/연구팀\s*\(/.test(x))
+                .slice(0, 4);
+
             fetch('newsletter_data.json')
-                .then(r => r.json())
+                .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
                 .then(data => {
                     const items = (data.items || []).slice().sort((a, b) => b.issue - a.issue);
                     if (!items.length) { container.innerHTML = `<p class="nl-empty">${T.empty}</p>`; return; }
@@ -110,15 +129,16 @@
                         <h2 class="nl-year">${year}</h2>
                         <div class="nl-grid">
                             ${byYear[year].map(it => {
-                                // Highlights: activity items, skipping the research-team header lines
-                                const hl = (it.sections || []).slice(1)
-                                    .flatMap(s => s.items)
-                                    .filter(x => !/연구팀\s*\(/.test(x))
-                                    .slice(0, 4);
+                                const useEn = isEn && it.topic_en;
+                                const topic = useEn ? it.topic_en : it.topic;
+                                const hl = useEn ? highlights(it.sections_en, true) : highlights(it.sections, false);
+                                const reader = `newsletter-issue.html?issue=${it.issue}`;
+                                const mainHref = useEn ? reader : it.file;
+                                const mainAttrs = useEn ? '' : ' target="_blank" rel="noopener"';
                                 return `
                                 <article class="nl-card">
-                                    <a class="nl-cover" href="${esc(it.file)}" target="_blank" rel="noopener">
-                                        <img src="${esc(it.cover)}" alt="${esc(it.title)} 표지" loading="lazy">
+                                    <a class="nl-cover" href="${escapeHtml(mainHref)}"${mainAttrs}>
+                                        <img src="${escapeHtml(it.cover)}" alt="${escapeHtml(T.cover(it.issue))}" loading="lazy" width="560" height="792">
                                     </a>
                                     <div class="nl-body">
                                         <div class="nl-meta">
@@ -126,11 +146,14 @@
                                             <span>${T.ym(it.year, it.month)}</span>
                                             <span>${T.pages(it.pages)}</span>
                                         </div>
-                                        <h3 class="nl-topic">${esc(it.topic)}</h3>
-                                        <ul class="nl-highlights">${hl.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+                                        <h3 class="nl-topic">${escapeHtml(topic)}</h3>
+                                        <ul class="nl-highlights">${hl.map(x => `<li>${escapeHtml(x)}</li>`).join('')}</ul>
                                         <div class="nl-actions">
-                                            <a class="nl-btn primary" href="${esc(it.file)}" target="_blank" rel="noopener"><i class="far fa-file-pdf"></i> ${T.view}</a>
-                                            <a class="nl-btn" href="${esc(it.file)}" download><i class="fas fa-download"></i> ${T.dl}</a>
+                                            ${useEn ? `<a class="nl-btn primary" href="${escapeHtml(reader)}"><i class="fas fa-book-open" aria-hidden="true"></i> ${T.read}</a>
+                                            <a class="nl-btn" href="${escapeHtml(it.file)}" target="_blank" rel="noopener"><i class="far fa-file-pdf" aria-hidden="true"></i> ${T.pdf}</a>`
+                                            : `<a class="nl-btn primary" href="${escapeHtml(it.file)}" target="_blank" rel="noopener"><i class="far fa-file-pdf" aria-hidden="true"></i> ${T.pdf}</a>
+                                            ${it.topic_en ? `<a class="nl-btn" href="${escapeHtml(reader)}" lang="en"><i class="fas fa-language" aria-hidden="true"></i> ${T.read}</a>`
+                                                          : `<a class="nl-btn" href="${escapeHtml(it.file)}" download><i class="fas fa-download" aria-hidden="true"></i> ${T.dl}</a>`}`}
                                         </div>
                                     </div>
                                 </article>`;
@@ -139,7 +162,7 @@
                 })
                 .catch(err => {
                     console.error('Error loading newsletter data:', err);
-                    container.innerHTML = `<p class="nl-empty">${T.empty}</p>`;
+                    container.innerHTML = `<p class="nl-empty">${t('loadError')}</p>`;
                 });
         });
     </script>

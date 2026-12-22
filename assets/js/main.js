@@ -3,6 +3,14 @@
  * Handles dynamic content rendering and scroll animations.
  */
 
+// main.js가 쓰는 문구(연구분야 상세, 문의 메일 제목)
+if (typeof labInfo !== 'undefined' && typeof labInfo.addTranslations === 'function') {
+    labInfo.addTranslations({
+        ko: { researchTopicsTitle: '주요 연구 내용', mailSubjectPrefix: '[CRCIV 문의] ' },
+        en: { researchTopicsTitle: 'Key Research Topics', mailSubjectPrefix: '[CRCIV Inquiry] ' }
+    });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     // 1. Render Dynamic Content
     initDynamicContent();
@@ -21,65 +29,67 @@ document.addEventListener('DOMContentLoaded', () => {
  * Initialize dynamic content based on the current page
  */
 function initDynamicContent() {
-    const lang = (typeof labInfo !== 'undefined') ? labInfo.currentLang : 'ko';
-    
+    if (typeof researchData === 'undefined') return;
+    // lab_info.js의 도우미(t, L, escapeHtml, formatItalic)를 씁니다. 없으면 한국어·이스케이프만 합니다.
+    const esc = (typeof escapeHtml === 'function') ? escapeHtml
+        : v => String(v === undefined || v === null ? '' : v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const ital = (typeof formatItalic === 'function') ? formatItalic : esc;
+    const tr = (key, fallback) => (typeof t === 'function') ? t(key, fallback) : fallback;
+    const loc = (obj, field) => (typeof L === 'function') ? L(obj, field) : (obj[field + '_ko'] || obj[field] || obj[field + '_en'] || '');
+    const isEn = (typeof labInfo !== 'undefined') && labInfo.currentLang === 'en';
+
     // Render Research Grid if on index.html
     const researchGrid = document.getElementById('research-grid');
-    if (researchGrid && typeof researchData !== 'undefined') {
-        researchGrid.innerHTML = researchData.map(area => {
-            const title = area[`title_${lang}`] || area.title_en;
-            const description = area[`description_${lang}`] || area.description_en;
-            return `
-                <a href="research.html#${area.id}" class="card-link fade-up">
+    if (researchGrid) {
+        researchGrid.innerHTML = researchData.map(area => `
+                <a href="research.html#${encodeURIComponent(area.id)}" class="card-link fade-up">
                     <div class="card">
-                        <i class="${area.icon}"></i>
-                        <h3>${title}</h3>
-                        <p>${description}</p>
+                        <i class="${esc(area.icon)}" aria-hidden="true"></i>
+                        <h3>${esc(loc(area, 'title'))}</h3>
+                        <p>${esc(loc(area, 'description'))}</p>
                     </div>
                 </a>
-            `;
-        }).join('');
+            `).join('');
     }
 
     // Render Research Details if on research.html
     const researchDetailsContainer = document.getElementById('research-details-container');
-    if (researchDetailsContainer && typeof researchData !== 'undefined') {
+    if (researchDetailsContainer) {
+        const topicsTitle = tr('researchTopicsTitle', isEn ? 'Key Research Topics' : '주요 연구 내용');
+        const papersTitle = tr('repPublications', isEn ? 'Representative Publications' : '대표 연구 실적');
+
         researchDetailsContainer.innerHTML = researchData.map(area => {
-            const title = area[`title_${lang}`] || area.title_en;
-            const description = area[`description_${lang}`] || area.description_en;
-            const imageCaption = area[`imageCaption_${lang}`] || area.imageCaption_en;
-            const topics = area[`topics_${lang}`] || area.topics_en;
-            
-            const topicsTitle = lang === 'en' ? 'Key Research Topics' : '주요 연구 내용';
-            
+            const title = loc(area, 'title');
+            const topics = loc(area, 'topics');
+            const topicList = Array.isArray(topics) ? topics : [];
+            const papers = Array.isArray(area.papers) ? area.papers : [];
+
             return `
-                <div class="research-area fade-up" id="${area.id}" style="margin-bottom: 4rem; padding: 2rem; background: var(--white); border-radius: 20px; border: 1px solid var(--border-color);">
-                    <div class="research-flex-container" style="display: flex; gap: 3rem; align-items: flex-start; flex-wrap: wrap;">
-                        
-                        <div class="research-text" style="flex: 1; min-width: 300px;">
-                            <h2 style="margin-top: 0;"><i class="${area.icon}"></i> ${title}</h2>
-                            <p class="description" style="font-size: 1.1rem; line-height: 1.6; margin-bottom: 2rem;">${description}</p>
-                            
-                            <h3 style="font-size: 1.1rem; margin-bottom: 1rem;">${topicsTitle}</h3>
+                <div class="research-area fade-up" id="${esc(area.id)}" style="margin-bottom: 4rem; padding: 2rem; background: var(--white); border-radius: 20px; border: 1px solid var(--border-color);">
+                    <div class="research-flex-container">
+
+                        <div class="research-text">
+                            <h2 style="margin-top: 0;"><i class="${esc(area.icon)}" aria-hidden="true"></i> ${esc(title)}</h2>
+                            <p class="description" style="font-size: 1.1rem; line-height: 1.6; margin-bottom: 2rem;">${esc(loc(area, 'description'))}</p>
+
+                            <h3 style="font-size: 1.1rem; margin-bottom: 1rem;">${esc(topicsTitle)}</h3>
                             <ul style="margin-bottom: 2rem; padding-left: 1.5rem;">
-                                ${topics.map(topic => `<li style="margin-bottom: 0.5rem;">${topic}</li>`).join('')}
+                                ${topicList.map(topic => `<li style="margin-bottom: 0.5rem;">${esc(topic)}</li>`).join('')}
                             </ul>
- 
+
                             <div class="key-papers" style="background: var(--bg-gray); padding: 1.2rem; border-radius: 12px; font-size: 0.85rem;">
-                                <p style="font-weight: 800; color: var(--primary-color); margin-bottom: 0.8rem;">Representative Publications:</p>
-                                ${area.papers.map(paper => `
-                                    <p style="margin-bottom: 0.4rem;">• <a href="https://doi.org/${paper.doi}" target="_blank" class="paper-link" style="color: var(--accent-color); font-weight: 600;">
-                                        ${paper.title}
-                                    </a> (${paper.venue})</p>
+                                <p style="font-weight: 800; color: var(--primary-color); margin-bottom: 0.8rem;">${esc(papersTitle)}</p>
+                                ${papers.map(paper => `
+                                    <p style="margin-bottom: 0.4rem;">• <a href="https://doi.org/${esc(paper.doi)}" target="_blank" rel="noopener" class="paper-link" style="color: var(--accent-color); font-weight: 600;">${ital(paper.title)}</a> (${esc(paper.venue)})</p>
                                 `).join('')}
                             </div>
                         </div>
- 
-                        <div class="research-visual-side" style="flex: 0 0 350px; text-align: center;">
-                            <img src="${area.image}" alt="${title}" style="width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);">
-                            <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem; font-style: italic; line-height: 1.4;">${imageCaption}</p>
+
+                        <div class="research-visual-side">
+                            <img src="${esc(area.image)}" alt="${esc(title)}" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);">
+                            <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 1rem; font-style: italic; line-height: 1.4;">${esc(loc(area, 'imageCaption'))}</p>
                         </div>
- 
+
                     </div>
                 </div>
             `;
@@ -149,7 +159,9 @@ function initContactForm() {
             const subject = this.querySelector('#subject').value.trim();
             const message = this.querySelector('#message').value.trim();
             const body = `${message}\n\n---\n${name} <${email}>`;
-            window.location.href = `mailto:${to}?subject=${encodeURIComponent('[CRCIV 문의] ' + subject)}&body=${encodeURIComponent(body)}`;
+            const isEn = typeof labInfo !== 'undefined' && labInfo.currentLang === 'en';
+            const prefix = (typeof t === 'function') ? t('mailSubjectPrefix') : (isEn ? '[CRCIV Inquiry] ' : '[CRCIV 문의] ');
+            window.location.href = `mailto:${to}?subject=${encodeURIComponent(prefix + subject)}&body=${encodeURIComponent(body)}`;
         });
     }
 }

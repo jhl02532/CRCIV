@@ -2,7 +2,7 @@
 
 꿀벌 군집이 붕괴하는 데는 여러 원인이 있다. 바이러스, 기생충, 농약, 서식지 파괴. 그 중에서도 **미국부저병(American Foulbrood, AFB)**은 양봉가들이 가장 두려워하는 세균성 질병 중 하나다. 한 번 감염되면 군집 전체가 무너지고, 벌통째 소각해야 하는 경우도 생긴다. 그런데 꿀벌 자신은 어떻게 감염된 유충을 알아채는 걸까? 이 연구는 그 냄새의 정체를 처음으로 밝혔다.
 
-> **Lee, M.-Y., et al. & Kwon, H. W. (2020).** Volatile disease markers of American foulbrood-infected larvae in *Apis mellifera*. *Journal of Insect Physiology*, 122, 104034. https://doi.org/10.1016/j.jinsphys.2020.104034
+> **Lee, M.-Y., et al. & Kwon, H. W. (2020).** Volatile disease markers of American foulbrood-infected larvae in *Apis mellifera*. *Journal of Insect Physiology*, 122, 104040. https://doi.org/10.1016/j.jinsphys.2020.104040
 
 ---
 
@@ -72,7 +72,7 @@ EAG 실험의 결과는 놀라웠다. **중령 일벌(위생 행동 담당 연�
 
 ## 참고문헌
 
-- Lee, M.-Y., et al. & Kwon, H. W. (2020). Volatile disease markers of American foulbrood-infected larvae in *Apis mellifera*. *Journal of Insect Physiology*, 122, 104034. https://doi.org/10.1016/j.jinsphys.2020.104034
+- Lee, M.-Y., et al. & Kwon, H. W. (2020). Volatile disease markers of American foulbrood-infected larvae in *Apis mellifera*. *Journal of Insect Physiology*, 122, 104040. https://doi.org/10.1016/j.jinsphys.2020.104040
 - Spivak, M., & Reuter, G. S. (2001). Resistance to American foulbrood disease by honey bee colonies *Apis mellifera* bred for hygienic behavior. *Apidologie*, 32(6), 555–565.
 - Gramacho, K. P., & Spivak, M. (2003). Differences in olfactory sensitivity and behavioral responses among honey bees bred for hygienic behavior. *Behavioral Ecology and Sociobiology*, 54(5), 472–479.
 - Alaux, C., et al. (2011). Honey bee aggression supports a link between gene regulation and behavioral evolution. *Proceedings of the National Academy of Sciences*, 108(36), 15ballpark-15020.

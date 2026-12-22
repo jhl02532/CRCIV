@@ -1,0 +1,113 @@
+{
+  "issue": 54,
+  "year": 2026,
+  "month": 5,
+  "topic_en": "Malaria Season: Monitoring Mosquitoes with AI",
+  "sections_en": [
+    {
+      "title": "Vector-Borne Disease News",
+      "items": [
+        "Malaria season: monitoring mosquitoes with AI"
+      ]
+    },
+    {
+      "title": "May Academic & Research Activities",
+      "items": [
+        "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+        "SCI paper published – Predicting the biological age of honey bees from immune genes",
+        "SCI paper published – A biosensor for real-time detection of queen bee pheromone"
+      ]
+    },
+    {
+      "title": "External Events",
+      "items": [
+        "3rd Expert Seminar – Prof. Teerapap Charoenwiriyapap",
+        "3rd Forum and MOU – Korea–Zambia AI Collaboration Strategy",
+        "4th Expert Seminar – Prof. Suan Lee (Semyung University)",
+        "Teachers' Day event"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "section": "Vector-Borne Disease News",
+      "title": "Malaria Season: Monitoring Mosquitoes with AI",
+      "paragraphs": [
+        "May is when rising temperatures bring the full onset of activity of Anopheles mosquitoes, which transmit malaria. In Korea, cases of vivax malaria are reported every year, mainly in areas bordering the Demilitarized Zone such as Incheon, northern Gyeonggi Province, and northern Gangwon Province, while worldwide, sub-Saharan Africa still accounts for the majority of malaria cases and deaths. The starting point of malaria control is accurately determining when vector mosquitoes emerge and at what density. However, conventional mosquito surveillance requires each mosquito collected in traps to be identified one by one under a microscope, demanding considerable time and trained personnel. Recently, remote surveillance technologies that combine traps with cameras and communication equipment, and in which artificial intelligence (AI) automatically identifies mosquito images, have been attracting attention. These technologies make it possible to track the distribution of vector mosquitoes in real time and to decide quickly when and where to apply control measures, and they can also be used for malaria response in African regions where trained personnel are scarce.",
+        "① Mosquito collection – automatic capture by traps; ② Imaging – camera capture and data transmission; ③ AI identification – automatic classification of vector species; ④ Control decisions – occurrence maps and risk prediction. Real-time surveillance data enable rapid decisions on the timing and location of control."
+      ],
+      "figures": [
+        "Figure 1. Workflow of AI-based remote surveillance of vector mosquitoes"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: SCI Paper Published",
+      "title": "Reading the 'Biological Age' of Honey Bees through Immune Genes",
+      "paragraphs": [
+        "Honey bees are important insects that not only produce honey and beeswax but also pollinate major crops; unlike humans or livestock, however, they lack tools for comprehensively diagnosing their health status. By the time disease symptoms become visible in a colony, the window for response has often already passed, so indicators that can detect abnormal signs early are needed.",
+        "Development of an immune gene-based age prediction model",
+        "Focusing on 'biological age', which reflects physiological condition rather than chronological age, Dr. Olga Frunze's research team developed a model that predicts the biological age of honey bees from the expression levels of four immune-related genes (Dome, Relish, SOD1, and Apid1). Trained on healthy bees (0–25 days after emergence), the model sensitively captured the elevated biological age of diseased individuals and also distinguished the aging patterns of long-lived overwintering bees. The entire analysis pipeline is implemented as R-based scripts with a Shiny interface so that anyone can reproduce it, and it can be applied to stress detection, health monitoring, and the evaluation of management interventions in honey bees. This study was published in Ecological Informatics (IF 7.3)."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Sensory Neurobiology Team: SCI Paper Published",
+      "title": "A Biosensor That Detects the Presence of the Queen Bee in Real Time",
+      "paragraphs": [
+        "Queen loss is one of the most important factors that hasten colony collapse, but most beekeepers check for the queen visually by opening the hive, making it difficult to notice queen loss early. 9-ODA, the main component of the queen mandibular pheromone (QMP) secreted by the queen, is a key pheromone that maintains colony cohesion and can serve as an indicator of the queen's presence.",
+        "A hydrogel sensor based on a honey bee olfactory receptor",
+        "The research team developed a biosensor by coupling nanovesicles carrying the honey bee olfactory receptor that recognizes 9-ODA (AmOr11) to a black phosphorus-based field-effect transistor (BP-FET) and coating it with a hydrogel that stably maintains receptor function. The sensor detected ultra-trace levels of 9-ODA in real time—down to 1 aM in liquid and 8.16 ppt in gas—and discriminated it from other pheromone-related compounds with high selectivity. It also worked in complex samples such as propolis and detected, in real time, 9-ODA secreted by a living queen, demonstrating its potential as a field-deployable queen monitoring technology. This study was published in ACS Applied Materials & Interfaces (IF 7.8)."
+      ],
+      "figures": []
+    },
+    {
+      "section": "3rd Expert Seminar – Prof. Teerapap (Thailand)",
+      "title": "Emerging Vector-Borne Diseases in Southeast Asia and Future Control Strategies",
+      "paragraphs": [
+        "On May 4, 2026, the Convergence Research Center for Insect Vectors held its 3rd Expert Seminar of 2026 in Room 109, Building 41, Incheon National University. Prof. Teerapap Charoenwiriyapap and researcher Pitak Phonphai from Thailand spoke on \"Emerging Vector-Borne Diseases in Southeast Asia and Future Control Strategies.\" The presentation introduced the current status of vector-borne diseases that are newly emerging or re-spreading in Southeast Asia, along with control strategies, and the seminar also served as an occasion to discuss domestic response strategies to prepare for vector-borne diseases that may be introduced from abroad."
+      ],
+      "figures": []
+    },
+    {
+      "section": "3rd Forum and MOU – Korea–Zambia AI Collaboration Strategy",
+      "title": "Korea–Zambia AI Collaboration for Malaria Control",
+      "paragraphs": [
+        "On May 8, 2026, the Convergence Research Center for Insect Vectors, together with the Embassy of the Republic of Zambia in Korea, held the forum \"Korea–Zambia AI Collaboration Strategy for Malaria Control and Agricultural Biosecurity\" on the 3rd floor of the Faculty Hall at Incheon National University. On this day, H.E. Andrew Banda, Ambassador of Zambia to Korea, and other embassy officials visited Incheon National University, paid a courtesy call on the President, and then attended the forum.",
+        "Following an introduction of the institute by Director Hyung Wook Kwon, Vice President Jun-Young Park presented ICT- and AI-based remote monitoring technologies for vector insects, and Dr. Abdulkadir Yusif Maigoro introduced plans for an international cooperation agreement."
+      ],
+      "figures": [
+        "Photo 1. Group photo of the Korea–Zambia AI Collaboration Forum"
+      ]
+    },
+    {
+      "section": "3rd Forum and MOU – Korea–Zambia AI Collaboration Strategy",
+      "title": "Discussion of Joint Cooperation, Including the VectorScan Pilot Project",
+      "paragraphs": [
+        "Building on the cooperation between the Convergence Research Center for Insect Vectors at Incheon National University and the University of Zambia (UNZA), the forum focused on the VectorScan pilot project, a CEC CSR partnership, and the Zambeef smart agriculture initiative. Participants shared the institute's research achievements, proceeded with a research agreement, and discussed ways to cooperate in applying AI-based vector surveillance technologies to malaria control and agricultural biosecurity in Zambia."
+      ],
+      "figures": [
+        "Photo 2. Congratulatory remarks and presentations at the forum"
+      ]
+    },
+    {
+      "section": "4th Expert Seminar – Prof. Suan Lee (Semyung University)",
+      "title": "AI as a Research Partner: Intelligent Research with AI",
+      "paragraphs": [
+        "On May 22, 2026, the Convergence Research Center for Insect Vectors invited Prof. Suan Lee of Semyung University to hold its 4th Expert Seminar of 2026 in Room 204, Building 41, Incheon National University, on the theme \"Collaborating with AI in Research.\" The seminar was organized to consider together how to use AI not merely as a tool but as a research partner, and it introduced ways of using AI to improve research efficiency as well as directions for research collaboration with artificial intelligence."
+      ],
+      "figures": [
+        "Photo 4. Poster of the 4th Expert Seminar"
+      ]
+    },
+    {
+      "section": "Teachers' Day Event",
+      "title": "Expressing Gratitude on Teachers' Day",
+      "paragraphs": [
+        "On the occasion of Teachers' Day in May, members of the institute took time to express their gratitude to the professors. The researchers prepared a cake and flowers to thank them for their guidance and spent a meaningful time together taking commemorative photos."
+      ],
+      "figures": [
+        "Photo 5. Teachers' Day event"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "issue": 55,
+  "year": 2026,
+  "month": 6,
+  "topic_en": "Rainy Season: Beware of Japanese Encephalitis Vector Mosquitoes",
+  "sections_en": [
+    {
+      "title": "Vector-Borne Disease News",
+      "items": [
+        "Rainy season: beware of Japanese encephalitis vector mosquitoes"
+      ]
+    },
+    {
+      "title": "June Education & Research Activities",
+      "items": [
+        "Vector surveillance specialist training program",
+        "A busy summer of collecting: research activities continuing in the field"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "section": "Vector-Borne Disease News",
+      "title": "Rainy Season: Beware of Japanese Encephalitis Vector Mosquitoes",
+      "paragraphs": [
+        "When the rainy season begins in June, standing water in rice paddies, puddles, and similar sites increases, and the population of Culex tritaeniorhynchus, the mosquito that transmits Japanese encephalitis, also grows rapidly. Japanese encephalitis virus multiplies in pigs and wading birds and is then transmitted to humans by mosquitoes that have fed on these animals. Humans are dead-end hosts, in whom the virus does not multiply sufficiently to be passed on to other mosquitoes, so human-to-human transmission does not occur. Most infected people have no symptoms or only a mild fever, but in rare cases the infection progresses to acute encephalitis, with high fever, reduced consciousness, and seizures, and neurological sequelae may remain even after recovery. Because Culex tritaeniorhynchus feeds actively mainly after sunset, it is important to wear light-colored long clothing and use repellents when going out at night, and for those eligible for vaccination to complete it according to the standard schedule.",
+        "① Amplifying hosts – virus multiplies in pigs and wading birds; ② Mosquito infection – Culex tritaeniorhynchus becomes infected through blood-feeding; ③ Human infection – virus is transmitted when the mosquito bites; ④ Dead-end host – no human-to-human transmission. Prevention: vaccination, long clothing and repellents at night, and removal of standing water nearby."
+      ],
+      "figures": [
+        "Figure 1. Transmission pathway of Japanese encephalitis virus"
+      ]
+    },
+    {
+      "section": "Vector Surveillance Specialist Training Program",
+      "title": "Training to Develop Field-Ready Vector Surveillance Personnel",
+      "paragraphs": [
+        "In June, the Convergence Research Center for Insect Vectors ran its vector surveillance specialist training program. The program consisted of theoretical lectures on the basic concepts of vector surveillance and on major vector insects, and laboratory practice in which participants directly observed and identified insect specimens under the microscope. Through the lectures and hands-on sessions, participants acquired both the basic knowledge and the practical skills needed in vector surveillance in the field."
+      ],
+      "figures": [
+        "Photo 1. Theoretical lecture (top) and hands-on practice (bottom) of the vector surveillance specialist training program"
+      ]
+    },
+    {
+      "section": "Field Research Activities",
+      "title": "A Busy Summer of Collecting: Research Activities Continuing in the Field",
+      "paragraphs": [
+        "Researchers at the Convergence Research Center for Insect Vectors are continuing field collection activities in various regions to understand the occurrence patterns and ecological characteristics of vector insects. Summer in particular is the season when vector insects are most active, and the researchers are busy installing attractant traps at major survey sites such as farms and regularly collecting samples. The samples collected in this way are used for species identification and analysis of occurrence status, and they will serve as important baseline data for future surveillance of vector-borne diseases and the development of control strategies."
+      ],
+      "figures": [
+        "Photo 2. Trap installation in the field"
+      ]
+    }
+  ]
+}

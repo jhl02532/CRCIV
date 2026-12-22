@@ -7,18 +7,27 @@
 document.addEventListener('DOMContentLoaded', () => {
     const prefix = getPathPrefix();
     
-    injectSearchCSS(prefix);
-    injectHeader(prefix);
-    injectFooter();
-    injectSearchOverlay(prefix);
-    handleActiveNav();
-    initMobileMenu();
-    handleScrollHeader();
-    initTheme();
-    applyLanguageTranslations();
+    document.documentElement.lang = labInfo.currentLang;
+    // 한 단계가 실패해도 나머지(특히 번역)는 계속 실행되도록 단계별로 보호한다
+    [
+        () => injectSearchCSS(prefix),
+        () => injectHeader(prefix),
+        () => injectFooter(),
+        () => injectSearchOverlay(prefix),
+        () => handleActiveNav(),
+        () => initMobileMenu(),
+        () => handleScrollHeader(),
+        () => initTheme(),
+        () => applyLanguageTranslations()
+    ].forEach(step => {
+        try { step(); } catch (e) { console.error('[layout]', e); }
+    });
+    document.documentElement.classList.remove('i18n-pending');
 });
 
 function injectSearchCSS(prefix) {
+    // 각 페이지 <head>에 이미 링크돼 있으면 다시 넣지 않는다
+    if (document.querySelector('link[href$="search.css"]')) return;
     const link = document.createElement('link');
     link.rel = 'stylesheet';
     link.href = prefix + 'assets/css/search.css';
@@ -26,6 +35,8 @@ function injectSearchCSS(prefix) {
 }
 
 function getPathPrefix() {
+    // 404.html 처럼 <base href>로 경로를 고정한 페이지는 접두어가 필요 없다
+    if (document.querySelector('base[href]')) return '';
     const path = window.location.pathname;
     if (path.includes('/blog/')) return '../';
     return '';
@@ -41,12 +52,12 @@ function injectHeader(prefix) {
     let navItemsHtml = info.nav.map(link => {
         const url = (link.url === 'index.html' && prefix === '') ? 'index.html' : prefix + link.url;
         const isActive = (currentPath === link.url) ? 'active' : '';
-        return `<li><a href="${url}" class="${isActive}">${link.name}</a></li>`;
+        return `<li><a href="${url}" class="${isActive}"${isActive ? ' aria-current="page"' : ''}>${escapeHtml(link.name)}</a></li>`;
     }).join('');
 
     header.innerHTML = `
         <div class="logo">
-            <a href="${prefix}index.html">${info.abbreviation.replace(/IV$/, '')}<span>IV</span></a>
+            <a href="${prefix}index.html" aria-label="${escapeHtml(info.abbreviation)} ${isEn() ? 'home' : '홈'}">${info.abbreviation.replace(/IV$/, '')}<span>IV</span></a>
         </div>
         
         <nav id="main-nav">
@@ -56,15 +67,15 @@ function injectHeader(prefix) {
         </nav>
         
         <div class="header-tools">
-            <button class="tool-btn" id="search-toggle" title="Search"><i class="fas fa-search"></i></button>
-            <button class="tool-btn" id="theme-toggle" title="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
-            <button class="tool-btn" id="lang-toggle" title="Switch Language">${labInfo.currentLang === 'ko' ? 'EN' : 'KR'}</button>
+            <button class="tool-btn" id="search-toggle" title="${isEn() ? 'Search' : '검색'}" aria-label="${isEn() ? 'Search' : '검색'}"><i class="fas fa-search" aria-hidden="true"></i></button>
+            <button class="tool-btn" id="theme-toggle" title="${isEn() ? 'Toggle dark mode' : '다크 모드 전환'}" aria-label="${isEn() ? 'Toggle dark mode' : '다크 모드 전환'}"><i class="fas fa-moon" aria-hidden="true"></i></button>
+            <button class="tool-btn" id="lang-toggle" title="${isEn() ? '한국어로 보기' : 'View in English'}" aria-label="${isEn() ? '한국어로 보기' : 'View in English'}" lang="${isEn() ? 'ko' : 'en'}">${isEn() ? 'KR' : 'EN'}</button>
             
-            <div class="mobile-toggle" id="mobile-toggle">
+            <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="${isEn() ? 'Menu' : '메뉴'}" aria-expanded="false" aria-controls="main-nav">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
         </div>
     `;
 
@@ -72,6 +83,10 @@ function injectHeader(prefix) {
     document.getElementById('theme-toggle').addEventListener('click', toggleTheme);
     document.getElementById('lang-toggle').addEventListener('click', switchLanguage);
     document.getElementById('search-toggle').addEventListener('click', openSearch);
+}
+
+function isEn() {
+    return labInfo.currentLang === 'en';
 }
 
 let searchCache = {
@@ -119,17 +134,16 @@ function injectSearchOverlay(prefix) {
     overlay.id = 'search-overlay';
     overlay.className = 'search-overlay';
     
-    const isEn = labInfo.currentLang === 'en';
-    const searchPlaceholder = isEn ? 'Search posts, research, papers...' : '논문, 연구원, 과제, 포스트 검색...';
-    const typePlaceholder = isEn ? 'Type to search...' : '검색어를 입력해 주세요...';
-    const noResultsText = isEn ? 'No results found.' : '검색 결과가 없습니다.';
+    const searchPlaceholder = isEn() ? 'Search papers, people, projects, posts...' : '논문, 연구원, 과제, 포스트 검색...';
+    const typePlaceholder = isEn() ? 'Type to search...' : '검색어를 입력해 주세요...';
+    const noResultsText = isEn() ? 'No results found.' : '검색 결과가 없습니다.';
     
     overlay.innerHTML = `
         <div class="search-modal">
             <div class="search-header">
                 <i class="fas fa-search"></i>
-                <input type="text" id="search-input" placeholder="${searchPlaceholder}" autocomplete="off">
-                <button id="search-close"><i class="fas fa-times"></i></button>
+                <input type="search" id="search-input" placeholder="${searchPlaceholder}" aria-label="${searchPlaceholder}" autocomplete="off">
+                <button id="search-close" aria-label="${isEn() ? 'Close search' : '검색 닫기'}"><i class="fas fa-times" aria-hidden="true"></i></button>
             </div>
             <div id="search-results" class="search-results">
                 <div class="search-placeholder">${typePlaceholder}</div>
@@ -163,7 +177,9 @@ function injectSearchOverlay(prefix) {
         // 1. Search Blog
         const blogMatches = (searchCache.blog || []).filter(item => 
             (item.title && item.title.toLowerCase().includes(query)) || 
+            (item.title_en && item.title_en.toLowerCase().includes(query)) ||
             (item.summary && item.summary.toLowerCase().includes(query)) ||
+            (item.summary_en && item.summary_en.toLowerCase().includes(query)) ||
             (item.tags && item.tags.some(t => t.toLowerCase().includes(query)))
         );
 
@@ -177,7 +193,9 @@ function injectSearchOverlay(prefix) {
         // 3. Search Projects
         const projMatches = (searchCache.projects || []).filter(item => 
             (item.title && item.title.toLowerCase().includes(query)) || 
+            (item.title_en && item.title_en.toLowerCase().includes(query)) ||
             (item.agency && item.agency.toLowerCase().includes(query)) ||
+            (item.agency_en && item.agency_en.toLowerCase().includes(query)) ||
             (item.pi && item.pi.toLowerCase().includes(query))
         );
 
@@ -214,11 +232,11 @@ function injectSearchOverlay(prefix) {
         if (blogMatches.length > 0) {
             html += `
                 <div class="search-section">
-                    <div class="search-section-title"><i class="fas fa-blog"></i> Blog (${blogMatches.length})</div>
+                    <div class="search-section-title"><i class="fas fa-blog" aria-hidden="true"></i> ${isEn() ? 'Blog' : '블로그'} (${blogMatches.length})</div>
                     ${blogMatches.map(item => `
-                        <a href="${prefix}${item.link}" class="search-result-item">
-                            <div class="res-title">${item.title}</div>
-                            <div class="res-meta">${item.date} • ${item.category}</div>
+                        <a href="${escapeHtml(prefix + item.link)}" class="search-result-item">
+                            <div class="res-title">${escapeHtml(L(item, 'title'))}</div>
+                            <div class="res-meta">${escapeHtml(item.date)} • ${escapeHtml(item.category)}</div>
                         </a>
                     `).join('')}
                 </div>
@@ -228,14 +246,14 @@ function injectSearchOverlay(prefix) {
         if (pubMatches.length > 0) {
             html += `
                 <div class="search-section">
-                    <div class="search-section-title"><i class="fas fa-file-alt"></i> Publications (${pubMatches.length})</div>
+                    <div class="search-section-title"><i class="fas fa-file-alt" aria-hidden="true"></i> ${isEn() ? 'Publications' : '논문'} (${pubMatches.length})</div>
                     ${pubMatches.map(item => {
                         const doi = item.doi || '#';
                         const doiLink = doi !== '#' ? (doi.startsWith('http') ? doi : 'https://doi.org/' + doi) : '#';
                         return `
                             <a href="${prefix}publications.html" class="search-result-item">
-                                <div class="res-title">${item.title}</div>
-                                <div class="res-meta">${item.authors || ''} • ${item.venue || ''} (${item.year || ''})</div>
+                                <div class="res-title">${formatItalic(item.title)}</div>
+                                <div class="res-meta">${escapeHtml(item.authors || '')} • ${escapeHtml(item.venue || '')} (${escapeHtml(item.year || '')})</div>
                             </a>
                         `;
                     }).join('')}
@@ -246,11 +264,11 @@ function injectSearchOverlay(prefix) {
         if (projMatches.length > 0) {
             html += `
                 <div class="search-section">
-                    <div class="search-section-title"><i class="fas fa-tasks"></i> Projects (${projMatches.length})</div>
+                    <div class="search-section-title"><i class="fas fa-tasks" aria-hidden="true"></i> ${isEn() ? 'Projects' : '연구 과제'} (${projMatches.length})</div>
                     ${projMatches.map(item => `
                         <a href="${prefix}projects.html" class="search-result-item">
-                            <div class="res-title">${item.title}</div>
-                            <div class="res-meta">PI: ${item.pi} • Agency: ${item.agency} • ${item.period}</div>
+                            <div class="res-title">${escapeHtml(L(item, 'title'))}</div>
+                            <div class="res-meta">${isEn() ? 'PI' : '연구책임자'}: ${escapeHtml(L(item, 'pi'))} • ${isEn() ? 'Agency' : '기관'}: ${escapeHtml(L(item, 'agency'))} • ${escapeHtml(item.period)}</div>
                         </a>
                     `).join('')}
                 </div>
@@ -260,15 +278,15 @@ function injectSearchOverlay(prefix) {
         if (teamMatches.length > 0) {
             html += `
                 <div class="search-section">
-                    <div class="search-section-title"><i class="fas fa-user-friends"></i> Team Members (${teamMatches.length})</div>
+                    <div class="search-section-title"><i class="fas fa-user-friends" aria-hidden="true"></i> ${isEn() ? 'Team Members' : '구성원'} (${teamMatches.length})</div>
                     ${teamMatches.map(item => {
                         const name = item[`name_${lang}`] || item.name;
-                        const role = item[`title_${lang}`] || item.title || 'Member';
+                        const role = item[`title_${lang}`] || item.title || (isEn() ? 'Member' : '구성원');
                         const bio = item[`bio_${lang}`] || item.bio || '';
                         return `
                             <a href="${prefix}team.html" class="search-result-item">
-                                <div class="res-title">${name}</div>
-                                <div class="res-meta">${role} • ${bio.length > 60 ? bio.substring(0, 60) + '...' : bio}</div>
+                                <div class="res-title">${escapeHtml(name)}</div>
+                                <div class="res-meta">${escapeHtml(role)} • ${escapeHtml(bio.length > 60 ? bio.substring(0, 60) + '...' : bio)}</div>
                             </a>
                         `;
                     }).join('')}
@@ -289,9 +307,20 @@ function openSearch() {
 
 function closeSearch() {
     const overlay = document.getElementById('search-overlay');
+    if (!overlay.classList.contains('active')) return;
+    overlay.classList.add('closing');
     overlay.classList.remove('active');
+    setTimeout(() => overlay.classList.remove('closing'), 300);
     document.body.style.overflow = '';
 }
+
+document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    const overlay = document.getElementById('search-overlay');
+    if (overlay && overlay.classList.contains('active')) closeSearch();
+    const nav = document.getElementById('main-nav');
+    if (nav && nav.classList.contains('active')) toggleMobileMenu(false);
+});
 
 function initTheme() {
     const savedTheme = localStorage.getItem('theme') || 'light';
@@ -327,19 +356,19 @@ function injectFooter() {
         <div class="footer-content">
             <div class="footer-grid">
                 <div class="footer-info">
-                    <p><strong>${info.name || 'CRCIV'} (${info.abbreviation || 'CRCIV'})</strong></p>
+                    <p><strong>${isEn() ? (info.name || 'CRCIV') : ((info.university || '') + ' ' + (info.koreanName || info.name || ''))} (${info.abbreviation || 'CRCIV'})</strong></p>
                     <p>${info.university || 'Incheon National University'}</p>
-                    <p>Director: ${info.director || 'Prof. Hyung Wook Kwon'}</p>
+                    <p>${isEn() ? 'Director' : '소장'}: ${info.director || 'Prof. Hyung Wook Kwon'}</p>
                 </div>
                 <div class="footer-contact">
                     <p><i class="fas fa-map-marker-alt"></i> ${info.address || '인천광역시 연수구 하모니로 265'}</p>
                     <p><i class="fas fa-phone"></i> ${info.phone || '032-835-4428'}</p>
-                    <p><i class="fas fa-envelope"></i> <a href="mailto:${info.email || 'hwkwon@inu.ac.kr'}" style="color: white;">${info.email || 'hwkwon@inu.ac.kr'}</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:${info.email || 'hwkwon@inu.ac.kr'}">${info.email || 'hwkwon@inu.ac.kr'}</a></p>
                 </div>
             </div>
             <div class="social-links">
-                <a href="${(labInfo.social && labInfo.social.github) || '#'}" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-                <a href="${(labInfo.social && labInfo.social.email) || '#'}" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="${(labInfo.social && labInfo.social.github) || '#'}" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                <a href="${(labInfo.social && labInfo.social.email) || '#'}" title="Email" aria-label="${isEn() ? 'Email' : '이메일'}"><i class="fas fa-envelope" aria-hidden="true"></i></a>
             </div>
             <div class="footer-bottom">
                 <p>&copy; ${new Date().getFullYear()} ${info.abbreviation || 'CRCIV'}. All rights reserved.</p>
@@ -350,7 +379,7 @@ function injectFooter() {
 
 function handleActiveNav() {
     const currentPath = window.location.pathname.split('/').pop() || 'index.html';
-    const navLinks = document.querySelectorAll('nav a');
+    const navLinks = document.querySelectorAll('#main-nav a');
     navLinks.forEach(link => {
         const href = link.getAttribute('href').split('/').pop();
         if (href === currentPath) {
@@ -359,16 +388,20 @@ function handleActiveNav() {
     });
 }
 
-function initMobileMenu() {
+function toggleMobileMenu(force) {
     const toggle = document.getElementById('mobile-toggle');
     const nav = document.getElementById('main-nav');
-    if (toggle && nav) {
-        toggle.addEventListener('click', () => {
-            toggle.classList.toggle('active');
-            nav.classList.toggle('active');
-            document.body.classList.toggle('no-scroll');
-        });
-    }
+    if (!toggle || !nav) return;
+    const open = force !== undefined ? force : !nav.classList.contains('active');
+    toggle.classList.toggle('active', open);
+    nav.classList.toggle('active', open);
+    document.body.classList.toggle('no-scroll', open);
+    toggle.setAttribute('aria-expanded', String(open));
+}
+
+function initMobileMenu() {
+    const toggle = document.getElementById('mobile-toggle');
+    if (toggle) toggle.addEventListener('click', () => toggleMobileMenu());
 }
 
 function handleScrollHeader() {
@@ -398,20 +431,48 @@ function applyLanguageTranslations() {
             if (translation.includes('<br>') || translation.includes('<i>') || translation.includes('<b>')) {
                 el.innerHTML = translation;
             } else {
-                el.textContent = translation;
+                // 아이콘(<i class="fa…">)은 남기고 글자만 바꾼다
+                const icons = [...el.children].filter(c => c.tagName === 'I');
+                if (icons.length) {
+                    const firstNode = [...el.childNodes].find(n => n.nodeType === 1 || n.textContent.trim());
+                    const iconFirst = firstNode === icons[0];
+                    el.textContent = '';
+                    if (iconFirst) { el.append(icons[0], ' ' + translation, ...icons.slice(1)); }
+                    else { el.append(translation + ' ', ...icons); }
+                } else {
+                    el.textContent = translation;
+                }
             }
         }
     });
+
+    // 1-1. Attributes: data-translate-placeholder / -aria / -title
+    [['placeholder', 'placeholder'], ['aria', 'aria-label'], ['title', 'title']].forEach(([suffix, attr]) => {
+        document.querySelectorAll(`[data-translate-${suffix}]`).forEach(el => {
+            const v = info.translations[el.getAttribute(`data-translate-${suffix}`)];
+            if (v) el.setAttribute(attr, v);
+        });
+    });
+
+    // 1-2. <html data-title-key="..." data-desc-key="...">: 탭 제목과 설명
+    const root = document.documentElement;
+    root.lang = labInfo.currentLang;
+    const titleKey = root.getAttribute('data-title-key');
+    if (titleKey && info.translations[titleKey]) document.title = info.translations[titleKey];
+    const descKey = root.getAttribute('data-desc-key');
+    const desc = document.querySelector('meta[name="description"]');
+    if (descKey && desc && info.translations[descKey]) desc.setAttribute('content', info.translations[descKey]);
 
     // 2. Translate elements with data-translate-list attribute
     document.querySelectorAll('[data-translate-list]').forEach(el => {
         const key = el.getAttribute('data-translate-list');
         const listData = info[key];
         if (listData && Array.isArray(listData)) {
-            el.innerHTML = listData.map(item => `<li>${item}</li>`).join('');
+            el.innerHTML = listData.map(item => `<li>${escapeHtml(item)}</li>`).join('');
         }
     });
 
+    root.classList.remove('i18n-pending');
     fillStats();
 }
 

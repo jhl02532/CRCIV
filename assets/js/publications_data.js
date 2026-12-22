@@ -1227,6 +1227,7 @@ const publicationsData = [
     },
     {
         "title": "서해북부 대표 개발지역에 도래하는 조류 실태 및 서식지 관리방안 수립, 송도일원을 대상으로",
+        "title_en": "Status of Birds Visiting a Representative Development Area on the Northern West Coast of Korea and Habitat Management Measures: The Songdo Area",
         "authors": "",
         "year": 2023,
         "date": "2023",
@@ -1239,6 +1240,7 @@ const publicationsData = [
     },
     {
         "title": "국내 KDR 시장의 구조와 과제",
+        "title_en": "Structure and Challenges of the Domestic KDR Market",
         "authors": "",
         "year": 2023,
         "date": "2023",
@@ -1915,6 +1917,7 @@ const publicationsData = [
     },
     {
         "title": "중소기업 생태계의 역동성 제고를 위한 제도 개선점 : 진입과 퇴출을 중심으로",
+        "title_en": "Institutional Improvements to Enhance the Dynamism of the SME Ecosystem: Focusing on Entry and Exit",
         "authors": "",
         "year": 2022,
         "date": "2022",
@@ -1927,6 +1930,7 @@ const publicationsData = [
     },
     {
         "title": "민사소송 인지제도와 법원 예산",
+        "title_en": "The Court Stamp Fee System in Civil Litigation and the Court Budget",
         "authors": "",
         "year": 2022,
         "date": "2022",
@@ -1939,6 +1943,7 @@ const publicationsData = [
     },
     {
         "title": "개화기간 온도 차이에 따른 유채꽃 (*Brassica napus* L.)의 향기 성분 조성",
+        "title_en": "Floral Scent Composition of Rapeseed (*Brassica napus* L.) Flowers under Different Temperatures during the Flowering Period",
         "authors": "",
         "year": 2022,
         "date": "2022",
@@ -1951,6 +1956,7 @@ const publicationsData = [
     },
     {
         "title": "개미 둥지에 서식하는 한국 미기록속 Ippa Walker (나비목, 곡식좀나방과)에 대한 보고",
+        "title_en": "Report of the Genus *Ippa* Walker (Lepidoptera, Tineidae), Newly Recorded from Korea, Inhabiting Ant Nests",
         "authors": "",
         "year": 2022,
         "date": "2022",

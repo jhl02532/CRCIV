@@ -1,0 +1,122 @@
+{
+  "issue": 52,
+  "year": 2026,
+  "month": 3,
+  "topic_en": "The Microbiome: A Key to Mosquito Control",
+  "sections_en": [
+    {
+      "title": "Vector-Borne Disease News",
+      "items": [
+        "The Microbiome: A Key to Mosquito Control"
+      ]
+    },
+    {
+      "title": "March Academic & Research Activities",
+      "items": [
+        "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+        "SCI paper published (Abdulkadir Yusif Maigoro)",
+        "Protein Engineering Team (Prof. Joon Tae Park)",
+        "Korean patent application – Oxazole derivatives and their senescence-reversing effect",
+        "U.S. patent application – Development of an RMCE landing pad"
+      ]
+    },
+    {
+      "title": "External Events",
+      "items": [
+        "Beyond innovation in disinfection technology, now toward an institutional framework – National Assembly forum",
+        "1st Expert Seminar – Prof. Ju Hyeon Kim (Seoul National University) and Prof. Keon Mook Seong (Chungnam National University)",
+        "2nd Expert Seminar – Dr. Seungjae Lee"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "section": "Vector-Borne Disease News",
+      "title": "The Microbiome",
+      "paragraphs": [
+        "The microbiome refers to the entire community of microorganisms living together in a particular organism or environment, along with their genetic information. Mosquitoes also harbor diverse bacteria in various tissues, including the gut, salivary glands, and reproductive organs, and these microbes act as important biological factors that influence the mosquito's survival, development, immunity, feeding activity, and even its ability to transmit pathogens. In particular, the mosquito midgut microbiome has attracted attention because a pathogen that enters the mosquito must multiply in the midgut and cross the midgut barrier to reach the salivary glands before it can be transmitted to a host at the next blood meal. For example, symbionts such as Wolbachia are known as representative microbes that suppress pathogen replication, and in some regions control strategies that use them to reduce the transmission of vector-borne diseases such as dengue fever have been developed. Conversely, it has been suggested that when such antiviral symbionts are scarce or absent, mosquitoes may become more susceptible to certain viruses."
+      ],
+      "figures": [
+        "Figure 1. Flow diagram of a pathogen inside the mosquito body"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: SCI Paper Published",
+      "title": "Spatiotemporal Variation in the Microbiome of Aedes vexans",
+      "paragraphs": [
+        "Aedes vexans is a species that has drawn attention for its potential to transmit West Nile virus (WNV). The microbiome inside a mosquito is not merely information about accompanying bacteria; it is directly linked to how well the mosquito can carry and transmit pathogens (vector competence), how infectious disease risk can be predicted, and how the mosquito may be controlled in the future. However, how the internal microbiome of this species changes by region and season has not yet been sufficiently studied.",
+        "Mosquito microbiome analysis linking region and season",
+        "In this study, 16S rRNA sequencing was performed on Aedes vexans collected over three consecutive months from 16 regions in Korea to track spatial and temporal changes in the microbiome. The analysis showed that bacterial genera in the mosquito microbiome, such as Dickeya, Spiroplasma, and Enterobacterales, differed markedly by region and season. In particular, Dickeya was abundant during warm and humid periods and was found specifically in Korean populations, indicating its potential use as a regional indicator. In contrast, Wolbachia, known as an antiviral symbiont, was detected only very sparsely, providing important clues for understanding the pathogen susceptibility of Korean Aedes vexans and the risk of infectious disease transmission.",
+        "The results show that the internal microbiome of Aedes vexans is not fixed but is continuously restructured according to season and region. In June and September, relatively diverse bacterial groups coexisted, whereas in August certain bacterial groups became dominant and the community structure was simplified. These changes suggest that the mosquito microbiome is closely linked to environmental change."
+      ],
+      "figures": [
+        "Figure 2. Composition of the Aedes vexans microbiome by season and region"
+      ]
+    },
+    {
+      "section": "Protein Engineering Team: Discovery of the Effect of Oxazole Derivatives",
+      "title": "The Core of Aging: Mitochondrial Dysfunction and Reactive Oxygen Species",
+      "paragraphs": [
+        "Aging is closely associated with mitochondrial dysfunction within cells and the resulting increase in reactive oxygen species (ROS), and this phenomenon is known to act as an important mechanism in the skin aging process as well. Accordingly, research on substances that improve mitochondrial function and influence ROS regulation is being actively pursued.",
+        "Discovery of the anti-aging effect of oxazole derivatives",
+        "In this invention, treatment with oxazole derivatives was shown to significantly reduce intracellular ROS levels in a senescence-induced fibroblast model. The compounds also increased cell viability and inhibited apoptosis. Furthermore, partial recovery of senescence-related markers was observed. These results suggest that oxazole derivatives may have a senomorphic action that alleviates the cellular senescence phenotype in senescent fibroblasts by improving mitochondrial function and regulating ROS."
+      ],
+      "figures": [
+        "Figure 3. Patent application for oxazole derivatives"
+      ]
+    },
+    {
+      "section": "Protein Engineering Team: Development of an RMCE Landing Pad",
+      "title": "A Step Toward More Efficient Biopharmaceutical Production",
+      "paragraphs": [
+        "Cell lines for biopharmaceutical production are the core foundation that determines the efficiency of therapeutic protein development and production. Until now, however, a new cell line had to be built each time the protein to be produced changed, which required considerable time and cost. Accordingly, there has been a steady need for a platform technology that can stably maintain high expression levels while allowing the gene of interest to be exchanged efficiently.",
+        "Building an RMCE landing pad using a high-expression gene locus",
+        "This invention targets the Fer1L4 gene locus, previously reported to have high expression levels, and introduces an RMCE (recombinase-mediated cassette exchange) landing pad through SSI (site-specific integration), designed so that foreign genes are expressed under the control of the promoter at that locus. In addition, multiple genes are co-expressed using 2A peptides, enabling stable, high-level protein production.",
+        "Furthermore, the RMCE landing pad-based system of this invention enables efficient cassette exchange of genes of interest, making it easy to change the type of protein produced while maintaining the high protein productivity of the existing cell line. As a result, the invention can effectively reduce the time and cost involved in developing biopharmaceutical production cell lines, including for the development of hepatitis therapeutics."
+      ],
+      "figures": [
+        "Figure 4. Patent application for the development of an RMCE landing pad"
+      ]
+    },
+    {
+      "section": "Beyond Innovation in Disinfection Technology, Now Toward an Institutional Framework – National Assembly Forum",
+      "title": "Exploring Ways to Build a Prevention-Centered Disease-Control System in the Era of Infectious Diseases",
+      "paragraphs": [
+        "On March 13, Prof. Hyung Wook Kwon of Incheon National University attended the forum to give a presentation and take part in the discussion. The forum was co-hosted by the Korea Society of Quarantine and the Convergence Research Center for Insect Vectors at Incheon National University, and was organized to discuss establishing an institutional foundation and directions for policy improvement in the field of disinfection for infectious disease prevention and public safety. In the first session, Prof. Kwon presented on the topic \"The Role of Government and Universities in Ensuring Safety from the Climate Crisis and Infectious Disease Risks.\" The presentation emphasized that, amid the climate crisis and the repeated emergence of new infectious diseases, disease control can no longer remain limited to after-the-fact responses, and that a systematic, prevention-centered response and stronger cooperation between government and universities are needed."
+      ],
+      "figures": [
+        "Figure 5. Presentation at the National Assembly forum"
+      ]
+    },
+    {
+      "section": "1st Expert Seminar – Ju Hyeon Kim (Seoul National University)",
+      "title": "Spotlight on Public Health Pest Management and Molecular-Based Control Strategies",
+      "paragraphs": [
+        "On March 9, 2026, the Convergence Research Center for Insect Vectors held its first expert seminar in Room 109, Building 41, Incheon National University. In his presentation \"Insecticide Resistance in Medical Insects: Mechanisms and Public Health Implications,\" Prof. Ju Hyeon Kim pointed out that, given the limited range of arthropod control agents available in Korea, resistance in public health pests such as mosquitoes, bed bugs, cockroaches, scabies mites, and head lice is becoming increasingly severe. The presentation focused in particular on the molecular and physiological mechanisms of pyrethroid resistance, recent resistance patterns in Korean pest populations, alternative agents applicable to resistant populations, and the need for a proactive resistance management system."
+      ],
+      "figures": [
+        "Figure 6. Group photo from the 1st Expert Seminar"
+      ]
+    },
+    {
+      "section": "1st Expert Seminar – Keon Mook Seong (Chungnam National University)",
+      "title": "Spotlight on Public Health Pest Management and Molecular-Based Control Strategies",
+      "paragraphs": [
+        "In his presentation \"Small RNA-Based Strategies in Pest Control: Roles of microRNAs and siRNAs,\" Prof. Keon Mook Seong introduced the potential of precision pest control using small RNAs. Prof. Seong's research team has focused on the important roles of insect microRNAs in the development of insecticide resistance and in physiological regulation, and in a related review it showed that miRNAs are involved in regulating resistance in various insect species and could, in the long term, be extended into more sustainable pest management strategies. His laboratory is also conducting research applying RNAi technology to the control of the honey bee pest Varroa destructor, so the presentation led to a discussion of selective, gene regulation-based control strategies that go beyond conventional chemical control."
+      ],
+      "figures": [
+        "Figure 7. Scene from the 1st Expert Seminar"
+      ]
+    },
+    {
+      "section": "2nd Expert Seminar – Dr. Seungjae Lee",
+      "title": "Charting the Direction for Responding to Climate Change and Vector-Borne Diseases",
+      "paragraphs": [
+        "On March 20, 2026, the Convergence Research Center for Insect Vectors held an expert seminar in Room 109, Building 41, Incheon National University. At this seminar, Dr. Seungjae Lee of Seoul National University gave a presentation on \"The Increase in Vector-Borne Diseases in the Era of Climate Change and Response Strategies.\" The presentation focused on how rising temperatures and changing precipitation patterns affect the habitat range, activity periods, and density of disease vectors such as mosquitoes and ticks, and how the transmission risk of vector-borne diseases may change as a result. In particular, as climate change requires vector-borne disease management to take an integrated approach spanning ecology, the environment, and health, the seminar was a meaningful occasion to discuss possible links between related research and policy."
+      ],
+      "figures": [
+        "Figure 8. Scene from the 2nd Expert Seminar"
+      ]
+    }
+  ]
+}

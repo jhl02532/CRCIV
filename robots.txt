@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jhl02532.github.io/CRCIV/sitemap.xml

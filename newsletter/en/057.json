@@ -1,0 +1,147 @@
+{
+  "issue": 57,
+  "year": 2026,
+  "month": 8,
+  "topic_en": "A New Threat to Honey Bees: The Tropilaelaps Mite",
+  "sections_en": [
+    {
+      "title": "Vector-Borne Disease News",
+      "items": [
+        "A new threat to honey bees: the Tropilaelaps mite (Tropilaelaps mercedesae)"
+      ]
+    },
+    {
+      "title": "August Academic & Research Activities",
+      "items": [
+        "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+        "Keynote lecture at AMV 2026 (Pattaya, Thailand)",
+        "SCI paper published – Description of the new species Miltochrista marginipicta from Laos",
+        "Protein Engineering Team (Prof. Joon Tae Park)",
+        "SCI paper published – Mechanism by which KB3409 restores mitochondrial function",
+        "Metabolomics Team (Prof. Jae Kwang Kim)",
+        "SCI paper published – Metabolomics-based safety assessment of GM maize"
+      ]
+    },
+    {
+      "title": "International Exchange & External Events",
+      "items": [
+        "International joint research in Kazakhstan – technical exchange on Tropilaelaps mite response",
+        "Honey bee research exchange in Perm, Russia",
+        "42nd Summer Conference of the Apicultural Society of Korea and MOU signing ceremony"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "section": "Vector-Borne Disease News",
+      "title": "A New Threat to Honey Bees: The Tropilaelaps Mite",
+      "paragraphs": [
+        "The Tropilaelaps mite (Tropilaelaps mercedesae) was originally a parasite of the Asian giant honey bee (Apis dorsata), but having expanded its host range to the western honey bee, it is now causing severe damage to the beekeeping industry across Asia. It is smaller and faster-moving than the Varroa mite. Like the Varroa mite, it reproduces inside capped brood cells, but it cannot feed on the bodies of adult bees and therefore cannot survive long where there is no brood. Instead, its short reproductive cycle allows its population to increase very rapidly; it feeds on larvae and pupae, causing wing deformities, weight loss, and brood mortality, and it can also transmit deformed wing virus (DWV). With continuing reports that the Tropilaelaps mite is spreading westward beyond its previous range, field monitoring for early detection and accurate identification techniques are becoming increasingly important.",
+        "① Brood cell invasion – the mite enters brood cells just before capping; ② Rapid reproduction – the population surges with a short cycle; ③ Brood damage – feeding and DWV transmission; ④ Colony weakening – wing deformities and brood mortality. Early response: monitoring by sugar shake, sticky boards, and sugar dusting, together with accurate identification."
+      ],
+      "figures": [
+        "Figure 1. Process of damage caused by the Tropilaelaps mite within a colony"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: AMV 2026 Keynote Lecture",
+      "title": "AI-Based Mosquito Surveillance: From Detection to Evidence-Based Control",
+      "paragraphs": [
+        "On August 6, 2026, Prof. Hyung Wook Kwon delivered the first keynote lecture at the AMV 2026 international conference held in Pattaya, Thailand, speaking on \"AI-Powered Mosquito Surveillance: From Detection to Evidence-Based Vector Control.\" The lecture introduced surveillance technologies that use artificial intelligence to automatically detect and identify mosquitoes, and an evidence-based approach to vector management in which the data thus accumulated are used to decide the timing and location of control. It was a meaningful occasion to present the AI-based vector surveillance technologies developed by the institute on the international stage."
+      ],
+      "figures": [
+        "Photo 1. Keynote lecture at AMV 2026 (Prof. Hyung Wook Kwon)"
+      ]
+    },
+    {
+      "section": "Sensory Neurobiology Team: SCI Paper Published",
+      "title": "Description of the New Species Miltochrista marginipicta from Laos",
+      "paragraphs": [
+        "The genus Miltochrista is one of the largest and most diverse genera in the tribe Lithosiini of the subfamily Arctiinae, with 272 species currently distributed in Africa, the Oriental region, the eastern Palearctic, and the Australian region. Until recently, 37 species of this genus had been recorded from Laos.",
+        "A new species found among specimens held at Incheon National University",
+        "While examining Lithosiini specimens held at Incheon National University, Dr. Ulziijargal Bayarsaikhan's research team discovered an undescribed species collected in Laos and described it as the new species Miltochrista marginipicta sp. nov. The team presented the adult and genitalia morphology of the new species and clarified its differences through comparison with five morphologically similar species, including M. ziczac and M. wangmini. With the addition of this new species, the number of Miltochrista species known from Laos has risen to 38. This study was published in Zootaxa (IF 0.9)."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Protein Engineering Team: SCI Paper Published",
+      "title": "KB3409 Revives the Mitochondria of Senescent Cells",
+      "paragraphs": [
+        "Cellular senescence is characterized by the accumulation of reactive oxygen species (ROS) and declining mitochondrial function, and selectively reducing excess ROS is a major challenge in aging research. Through antioxidant screening, the Protein Engineering Team identified KB3409, a pyrazole-based small-molecule compound that effectively lowers ROS in senescent fibroblasts.",
+        "A dual mechanism of action via VCP and RCN2",
+        "Target protein analysis confirmed that KB3409 binds directly to VCP (valosin-containing protein) and RCN2 (reticulocalbin-2). KB3409 enhanced the ATPase activity of VCP to promote autophagy, thereby selectively removing damaged mitochondria and reducing the source of ROS production. At the same time, it regulated RCN2-dependent calcium homeostasis, suppressing mitochondrial calcium overload and opening of the mitochondrial permeability transition pore (mPTP). As a result, mitochondrial structure and oxidative phosphorylation efficiency were preserved, and the phenotype of senescent cells was functionally restored. This study was published in Antioxidants (IF 8.2)."
+      ],
+      "figures": []
+    },
+    {
+      "section": "Metabolomics Team: SCI Paper Published",
+      "title": "Safety of GM Maize Confirmed by Metabolomic Analysis",
+      "paragraphs": [
+        "The safety assessment of genetically modified (GM) crops is based on the concept of 'substantial equivalence', which verifies that there are no unintended differences between a GM crop and its parental line. Recently, untargeted metabolomics, which analyzes large numbers of metabolites simultaneously, has been used in the safety assessment of GM crops.",
+        "A stepwise metabolomic analysis workflow",
+        "The research team proposed a stepwise analytical workflow that combines UPLC-qTOFMS-based untargeted analysis and GC-TOFMS-based targeted analysis with multivariate statistics. Using this workflow, they identified 179 metabolites in maize (Zea mays), and principal component analysis showed no clear differences between the GM and parental lines, confirming metabolic equivalence. In addition, by applying three statistical criteria, they selected nine biomarkers associated with genetic background (seven fatty acids and two phenolic compounds) and validated them by correlation analysis and hierarchical cluster analysis. This study was published in Applied Biological Chemistry (IF 4.2)."
+      ],
+      "figures": []
+    },
+    {
+      "section": "International Joint Research in Kazakhstan – Tropilaelaps Mite Technical Exchange",
+      "title": "Acquiring Monitoring and Identification Techniques for the Tropilaelaps Mite",
+      "paragraphs": [
+        "From August 13 to 22, 2026, Dr. Hyunjee Kim and Dr. Olga Frunze visited the Kazakh Research Institute of Livestock and Fodder Production in Almaty, Kazakhstan, for international joint research and technical exchange. The team learned about the developmental stages and life cycle of the Tropilaelaps mite, its parasitic locations within the colony, and field identification methods, and practiced field monitoring procedures using sugar shake, sticky boards, and sugar dusting. They also observed samples collected from brood cells and adult bees under a stereomicroscope to confirm the morphological characteristics of the mite, and shared control experience with local experts, including researcher Anna Z. Brandorf of the Federal Agricultural Research Center of the North-East, Russia."
+      ],
+      "figures": [
+        "Photo 2. Visit to the Kazakh Research Institute of Livestock and Fodder Production (left) and sample observation (right)"
+      ]
+    },
+    {
+      "section": "International Joint Research in Kazakhstan – Joint Evaluation of a Pollen Substitute Diet",
+      "title": "Confirming the Local Applicability of a Newly Developed Pollen Substitute Diet",
+      "paragraphs": [
+        "Together with local researchers, the team compared honey bee diet preference and consumption between the newly developed pollen substitute diet and a commercial diet, and collected samples for cage-rearing experiments and immune-related gene expression analysis. In a preliminary comparison, the developed diet showed preference and consumption levels similar to those of the commercial control diet, confirming its potential for local application. Building on this exchange, the team plans to strengthen monitoring capacity in preparation for the spread of the Tropilaelaps mite and to expand joint research with research institutions in the Eurasian region."
+      ],
+      "figures": [
+        "Photo 3. Diet feeding within colonies (left) and cage experiment (right)"
+      ]
+    },
+    {
+      "section": "Honey Bee Research Exchange in Perm, Russia",
+      "title": "Research Exchange with the Northern Honey Bee A. m. mellifera",
+      "paragraphs": [
+        "From August 1 to 14, 2026, Dr. Olga Frunze visited Perm, Russia, for a research exchange on honey bee health and adaptation. At Perm State Humanitarian Pedagogical University, she applied the institute's 'immune-based honey bee biological age model' to local A. m. mellifera samples and provided training in insect gene expression analysis experiments. She also gained hands-on experience in honey harvesting and colony management at an A. m. mellifera apiary, where the bees face a long overwintering period of six to seven months and a short, intensive nectar flow, and gave a public lecture on honey and health and on honey authentication at a medical library in Perm."
+      ],
+      "figures": [
+        "Photo 4. Honey harvesting at an A. m. mellifera apiary (left) and public lecture on honey and health (right)"
+      ]
+    },
+    {
+      "section": "Honey Bee Research Exchange in Perm, Russia",
+      "title": "From Histology to Molecular Biology – A Conversation with a Local Researcher",
+      "paragraphs": [
+        "During her visit, Dr. Olga Frunze held a conversation with Associate Professor Alexey Yurievich Lavrsky of Perm State Humanitarian Pedagogical University on honey bee physiology and histology and the adaptation of local honey bees. Prof. Lavrsky explained that histology reveals cellular- and tissue-level changes that cannot be seen through external observation, and that the midgut, which is responsible for digestion and nutrient absorption, is particularly important for understanding honey bee health. He also emphasized that honey bees in the Perm region, adapted to long northern winters, are a good model for studying overwintering and seasonal adaptation, and that combining gene expression analysis with histology would allow a more comprehensive understanding of the physiological state of honey bees."
+      ],
+      "figures": [
+        "Photo 5. Training in gene expression analysis experiments at Perm Pedagogical University"
+      ]
+    },
+    {
+      "section": "42nd Summer Conference of the Apicultural Society of Korea",
+      "title": "Science-Based Innovation and Future Value Creation in the Beekeeping Industry",
+      "paragraphs": [
+        "The 42nd Summer Conference of the Apicultural Society of Korea in 2026 was held from August 27 to 28 in the main conference room on the 3rd floor of the Faculty Hall at Incheon National University. The conference was hosted by the Apicultural Society of Korea and jointly organized by the Apicultural Society of Korea, the Convergence Research Center for Insect Vectors at Incheon National University, and the National Institute of Agricultural Sciences. In the keynote session, Prof. Jeongbin Lim of Seoul National University presented \"Current Status and Development Strategies of the Beekeeping Industry,\" and Dr. Yunsang Cho of the Animal and Plant Quarantine Agency presented \"Honey Bee Disease Management: The Road to Success or the Road to Failure,\" followed by a special symposium on precision beekeeping technology, the promotion of honey consumption, and honey bee veterinary medicine."
+      ],
+      "figures": [
+        "Photo 6. Group photo of the 42nd Summer Conference of the Apicultural Society of Korea"
+      ]
+    },
+    {
+      "section": "42nd Summer Conference of the Apicultural Society of Korea",
+      "title": "MOU for Improving Honey Bee Health and Developing the Beekeeping Industry",
+      "paragraphs": [
+        "On August 27, the first day of the conference, the Apicultural Society of Korea and the Korean Bee Veterinary Association held a 'Memorandum of Understanding Signing Ceremony for Improving Honey Bee Health and Developing the Beekeeping Industry' at the Songdo Campus of Incheon National University. Through this agreement, the two organizations agreed to cooperate on honey bee disease management, honey bee health promotion, and the development of the beekeeping industry. A honey testing event was also held during the conference and drew the attention of participants."
+      ],
+      "figures": [
+        "Photo 7. MOU signing ceremony (left) and honey testing event (right)"
+      ]
+    }
+  ]
+}

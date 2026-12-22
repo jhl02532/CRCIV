@@ -35,7 +35,7 @@ const labInfo = {
             exploreBtn: "연구 탐색하기",
             researchAreas: "주요 연구 분야",
             researchSub: "CRCIV의 5대 핵심 연구 분야",
-            researchImpactTitle: "Research Impact",
+            researchImpactTitle: "연구의 사회적 기여",
             researchImpactDesc: "CRCIV의 연구는 기초과학의 발전뿐만 아니라, 곤충 매개 감염병 제어, 바이오센서 개발, 식품 안전성 향상 등 실질적인 사회 문제 해결에 기여하고 있습니다. 우리의 연구 결과는 다양한 국제 학술지에 발표되고 있으며, 높은 인용도를 기록하고 있습니다.",
             leadershipTitle: "연구소 리더십",
             repPublications: "대표 연구 실적",
@@ -80,7 +80,8 @@ const labInfo = {
             formSubject: "제목",
             formMessage: "메시지",
             formSubmit: "메일로 보내기",
-            ourLocationTitle: "연구소 위치"
+            ourLocationTitle: "연구소 위치",
+            loadError: "데이터를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요."
         }
     },
     en: {
@@ -103,8 +104,8 @@ const labInfo = {
             { name: "Contact", url: "contact.html" }
         ],
         piAffiliations: [
-            "Professor, Dept. of Life Sciences, Incheon National University / Director of CRCIV",
-            "Inaugural President, Korea Society of Quarantine / President, Korea Apiculture Society",
+            "Professor, Division of Life Sciences, Incheon National University / Director of CRCIV",
+            "Inaugural President, Korea Society of Quarantine / President, Apicultural Society of Korea",
             "CEO, Insensory Inc.",
             "Director, Climate Change Vector Surveillance Center, KDCA"
         ],
@@ -157,7 +158,8 @@ const labInfo = {
             formSubject: "Subject",
             formMessage: "Message",
             formSubmit: "Send via Email",
-            ourLocationTitle: "Our Location"
+            ourLocationTitle: "Our Location",
+            loadError: "Failed to load data. Please try again later."
         }
     },
     
@@ -177,8 +179,47 @@ const labInfo = {
     // Helper to get current data
     get: function() {
         return this[this.currentLang];
+    },
+
+    // 페이지별 번역을 추가합니다. 예: labInfo.addTranslations({ ko: { key: '...' }, en: { key: '...' } })
+    addTranslations: function(dict) {
+        ['ko', 'en'].forEach(lang => {
+            if (dict && dict[lang]) Object.assign(this[lang].translations, dict[lang]);
+        });
     }
 };
+
+// ---- 다국어 공용 도우미 ----
+// t('key'): 현재 언어의 번역 문자열(없으면 한국어, 그다음 fallback)
+function t(key, fallback) {
+    const cur = labInfo[labInfo.currentLang].translations;
+    if (cur[key] !== undefined) return cur[key];
+    if (labInfo.ko.translations[key] !== undefined) return labInfo.ko.translations[key];
+    return fallback !== undefined ? fallback : key;
+}
+
+// L(obj, 'title'): 영어 화면이면 obj.title_en, 한국어면 obj.title_ko → 없으면 obj.title
+function L(obj, field) {
+    if (!obj) return '';
+    const lang = labInfo.currentLang;
+    const v = obj[field + '_' + lang];
+    if (v !== undefined && v !== null && v !== '') return v;
+    const base = obj[field];
+    if (base !== undefined && base !== null && base !== '') return base;
+    return obj[field + '_' + (lang === 'en' ? 'ko' : 'en')] || '';
+}
+
+// 데이터 값을 HTML에 넣기 전에 반드시 거칩니다.
+function escapeHtml(value) {
+    return String(value === undefined || value === null ? '' : value).replace(/[&<>"']/g, c => (
+        { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
+    ));
+}
+
+// 논문 제목의 *학명* 표기만 기울임으로 바꿉니다(나머지는 이스케이프).
+function formatItalic(value) {
+    return escapeHtml(value).replace(/\*([^*]+)\*/g, '<em>$1</em>');
+}
 
 // Global language switcher function
 function switchLanguage() {

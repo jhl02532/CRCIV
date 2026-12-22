@@ -1,0 +1,108 @@
+{
+  "issue": 51,
+  "year": 2026,
+  "month": 2,
+  "topic_en": "The Crisis of the Native Korean Honey Bee",
+  "sections_en": [
+    {
+      "title": "Vector-Borne Disease News",
+      "items": [
+        "The Crisis of the Native Korean Honey Bee"
+      ]
+    },
+    {
+      "title": "February Academic & Research Activities",
+      "items": [
+        "Sensory Neurobiology Team (Prof. Hyung Wook Kwon)",
+        "Effects of auxin herbicide residues on honey bees (conference presentation)",
+        "Mathematical modeling of physiological aging in honey bees (conference presentation)",
+        "Protein Engineering Team (Prof. Joon Tae Park)",
+        "Development of an anti-aging composition"
+      ]
+    },
+    {
+      "title": "External Events",
+      "items": [
+        "Field survey for AI-based vector surveillance and data collection in Laos",
+        "Building a disease-control system without borders: joint cooperation between the Convergence Research Center for Insect Vectors and Kasetsart University, Thailand",
+        "AI-based vector control technology spreads worldwide through cooperation with Zambia"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "section": "Vector-Borne Disease News",
+      "title": "The Crisis of the Native Korean Honey Bee",
+      "paragraphs": [
+        "The native Korean honey bee (Apis cerana), a genetic resource unique to Korea, is smaller than the Western honey bee and is therefore optimally adapted to collecting nectar from Korea's native wildflowers and nectar plants. With its outstanding ability to survive severe winters in particular, it has played a key role in maintaining the diversity of Korea's ecosystems. However, the native honey bee is now facing a serious risk of extinction. During the 2009 pandemic of sacbrood disease (Sacbrood virus), more than 95% of Korea's native honey bees died. Afterward, unverified Asian honey bees were indiscriminately imported from abroad in an effort to rebuild the industry. As these indiscriminately introduced exotic bees hybridized with Korean native bees, serious genetic contamination (hybridization) occurred. This hybridization is erasing the native bee's distinctive traits, which are optimized for Korea's climate, and reducing its environmental adaptability, thereby accelerating its extinction. Therefore, to protect the native honey bee, efforts are under way to develop technologies for identifying pure native honey bee individuals, as well as artificial insemination and the management of invasive pests."
+      ],
+      "figures": [
+        "Figure 1. Morphological comparison of the native Korean honey bee and the Western honey bee"
+      ]
+    },
+    {
+      "section": "Poster Presentation at the 42nd Apicultural Society of Korea Meeting",
+      "title": "Effects of Auxin Herbicide Residues on Honey Bee Colonies",
+      "paragraphs": [
+        "Dr. Olga Frunze of the Convergence Research Center for Insect Vectors gave a poster presentation on the effects of auxin herbicide residues on honey bee colonies at the 42nd Apicultural Society of Korea meeting, held over two days from February 23 to 24. Auxin herbicides are widely used in agricultural and beekeeping environments. She reported that herbicide residues cause continuous low-level exposure in honey bees and that sensitivity to toxicity differed greatly depending on the developmental stage. In nurse bees in particular, the size of the hypopharyngeal gland, which is essential for food provisioning and larval care, was reduced and the expression of gustatory receptors was suppressed. She therefore emphasized the need for careful management of herbicide residues."
+      ],
+      "figures": [
+        "Figure 2. Poster presentation at the 42nd Apicultural Society of Korea meeting"
+      ]
+    },
+    {
+      "section": "Oral Presentation at the 42nd Apicultural Society of Korea Meeting",
+      "title": "Mathematical Modeling of Physiological Aging in Honey Bees",
+      "paragraphs": [
+        "Dr. Olga Frunze of the Convergence Research Center for Insect Vectors gave an oral presentation on mathematical modeling of physiological aging in honey bees. She analyzed how changes in temperature and humidity caused by climate change affect honey bee behavior and physiology. In particular, to characterize the aging patterns that appear over the worker bee's life cycle, she tracked the developmental state of the hypopharyngeal glands, fat body lipid mass, and the expression of six key aging-related genes. Five of these genes were identified as reliable markers for predicting the biological age of honey bees, and an age-prediction model was built using them. In validation, the biological age of overwintering bees was predicted to be 28.17 days, more than twice their actual age (14 days), mathematically demonstrating that environmental stress sharply accelerates aging in honey bees.",
+        "She therefore emphasized the need for a careful management system based on biological age models that can assess the actual health and resilience of honey bee colonies, going beyond simply counting the number of individuals."
+      ],
+      "figures": [
+        "Figure 3. Oral presentation at the 42nd Apicultural Society of Korea meeting"
+      ]
+    },
+    {
+      "section": "Protein Engineering Team: Development of an Anti-Aging Composition",
+      "title": "The Core of Aging: Mitochondrial Dysfunction",
+      "paragraphs": [
+        "One of the main causes of aging and degenerative diseases is dysfunction of the mitochondria, the cell's energy factories. New combination therapy strategies are currently needed to fundamentally treat the various diseases caused by declining mitochondrial function, as well as aging itself.",
+        "A new combination therapy: the LOC107987118 gene",
+        "The research team found that a substance that suppresses the expression of a specific gene, 'LOC107987118', acts effectively against aging. A composition containing this inhibitor as an active ingredient plays a key role in restoring impaired mitochondrial function.",
+        "This study offers the following possibilities: (1) the development of therapeutics and preventive methods for diseases caused by mitochondrial dysfunction (e.g., Alzheimer's disease, Parkinson's disease, diabetes, and obesity); and (2) cosmetic and biotechnological applications for skin aging caused by mitochondrial dysfunction and for promoting tissue regeneration."
+      ],
+      "figures": [
+        "Figure 4. Patent application for the anti-aging composition"
+      ]
+    },
+    {
+      "section": "Field Survey for AI-Based Vector Surveillance and Data Collection in Laos",
+      "title": "Field Survey in Laos for AI-Based Vector Surveillance Technology",
+      "paragraphs": [
+        "To build an efficient vector surveillance system for international cooperation, the team collected vector data and conducted a field survey in Laos. The survey aimed to determine the distribution of vector habitats in Laos's distinctive outdoor environments and to secure the baseline data needed to train the AI analysis system. The data obtained through this field survey in Laos are expected to become a key asset for building an integrated surveillance system covering infectious disease risk areas across East Asia, and to contribute to the further refinement of more precise AI identification algorithms."
+      ],
+      "figures": [
+        "Figure 5. Photos from the field site in Laos"
+      ]
+    },
+    {
+      "section": "Building a Disease-Control System Without Borders: Joint Cooperation Between the Convergence Research Center for Insect Vectors and Kasetsart University, Thailand",
+      "title": "A First Step Toward an Infectious Disease Surveillance Network in Southeast Asia",
+      "paragraphs": [
+        "The Convergence Research Center for Insect Vectors visited Kasetsart University in Thailand to build an efficient vector surveillance system in Thailand and to pursue technical cooperation. Prof. Daeyun Kim, Mr. Kong, and Mr. Pham took part in the visit, sharing their expertise, and a field-trip meeting was held for practical data collection. The meeting and field trip focused on precisely determining the distribution of vector habitats in Thailand's tropical environment and on sharing information about Thailand's local disease-control system. The insights gained through in-depth discussions with Prof. Kim and local experts will be a key asset in building an integrated infectious disease surveillance system across Southeast Asia. This cooperation is also expected to lead to further refinement of the AI identification algorithm."
+      ],
+      "figures": [
+        "Figure 6. Meeting at Kasetsart University, Thailand"
+      ]
+    },
+    {
+      "section": "AI-Based Vector Control Technology Spreads Worldwide Through Cooperation with Zambia",
+      "title": "Efforts to Train Young Beekeepers",
+      "paragraphs": [
+        "The Convergence Research Center for Insect Vectors has joined hands with the Embassy of Zambia to fight infectious diseases globally and is accelerating the spread of AI-based vector control technology. After the first trial operation, the Center earned strong trust and recognition from the Government of Zambia and the Embassy of Zambia in Korea. Building on this, the research team is collaborating with the University of Zambia to conduct a larger-scale pilot study and is proceeding with the establishment of a major AI vector control center. Through this cooperation, the Center will make a practical contribution to controlling mosquito populations and preventing the spread of malaria in Zambia and other developing countries."
+      ],
+      "figures": [
+        "Figure 7. Visit to the Embassy of Zambia"
+      ]
+    }
+  ]
+}
