@@ -6,6 +6,7 @@
     <title>Publications | CRCIV</title>
     <meta name="description" content="Publications of CRCIV - 곤충 미각, 후각, 벡터 제어 등 주요 연구 논문 및 출판물 목록.">
     <meta name="keywords" content="Publications, CRCIV, Research Papers, Hyung Wook Kwon, 권형욱, 논문">
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
     <style>
@@ -36,20 +37,20 @@
 
 
     <main>
-        <h1>Publications</h1>
+        <h1 data-translate="publicationsTitle">Publications</h1>
         
         <div class="stats">
             <div class="stat-item">
                 <h3 id="stat-total">0</h3>
-                <p>Total Publications</p>
+                <p data-translate="totalPublications">Total Publications</p>
             </div>
             <div class="stat-item">
-                <h3 id="stat-citations">4,287+</h3>
-                <p>Total Citations</p>
+                <h3 id="stat-citations" data-stat="citations">-</h3>
+                <p data-translate="totalCitations">Total Citations</p>
             </div>
             <div class="stat-item">
-                <h3 id="stat-years">21</h3>
-                <p>Research Years</p>
+                <h3 id="stat-years">-</h3>
+                <p data-translate="researchYears">Research Years</p>
             </div>
         </div>
 
@@ -65,12 +66,13 @@
 
         <!-- Category Filters -->
         <div class="filters" id="category-filters">
-            <button class="filter-btn active" data-filter="all">All Fields</button>
-            <button class="filter-btn" data-filter="Taste Receptors">Taste Receptors</button>
-            <button class="filter-btn" data-filter="Vector Control">Vector Control</button>
-            <button class="filter-btn" data-filter="Olfaction">Olfaction</button>
-            <button class="filter-btn" data-filter="Genomics">Genomics</button>
-            <button class="filter-btn" data-filter="Biosensors">Biosensors</button>
+            <button class="filter-btn active" data-filter="all" data-translate="allFields">All Fields</button>
+            <button class="filter-btn" data-filter="Sensory" data-translate="catSensory">Insect Sensory</button>
+            <button class="filter-btn" data-filter="Vector Control" data-translate="vectorControl">Vector Control</button>
+            <button class="filter-btn" data-filter="Genomics" data-translate="genomics">Genomics &amp; Microbiome</button>
+            <button class="filter-btn" data-filter="Biosensors" data-translate="biosensors">Biosensors &amp; AI</button>
+            <button class="filter-btn" data-filter="Ecology" data-translate="catEcology">Bee Health &amp; Climate</button>
+            <button class="filter-btn" data-filter="Collaborative" data-translate="catCollaborative">Other &amp; Interdisciplinary</button>
         </div>
 
         <div class="pub-list" id="pub-list">
@@ -96,6 +98,25 @@
             let currentLab = 'SNBL';
             let currentCat = 'all';
 
+            // 제목의 *학명* 표기를 이탤릭으로 바꾸고 HTML 특수문자는 이스케이프
+            const escapeHtml = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+            const formatTitle = s => escapeHtml(s).replace(/\*([^*]+)\*/g, '<em>$1</em>');
+
+            const catKeys = {
+                'Sensory': 'catSensory', 'Vector Control': 'vectorControl', 'Genomics': 'genomics',
+                'Biosensors': 'biosensors', 'Ecology': 'catEcology', 'Collaborative': 'catCollaborative'
+            };
+            const catLabel = cat => {
+                const t = (typeof labInfo !== 'undefined') ? labInfo.get().translations : {};
+                return (t && t[catKeys[cat]]) || cat || '';
+            };
+
+            // 연구 활동 년수: 가장 오래된 논문 연도부터 올해까지
+            if (typeof publicationsData !== 'undefined' && publicationsData.length) {
+                const firstYear = Math.min(...publicationsData.map(p => Number(p.year) || 9999));
+                document.getElementById('stat-years').innerText = new Date().getFullYear() - firstYear + 1;
+            }
+
             function renderPublications() {
                 if (typeof publicationsData === 'undefined') {
                     console.error('publicationsData is not defined');
@@ -116,7 +137,7 @@
                     try {
                         const item = document.createElement('div');
                         item.className = 'pub-item fade-up visible'; // Force visibility for now
-                        item.setAttribute('data-category', pub.category || 'General');
+                        item.setAttribute('data-category', pub.category || '');
                         item.setAttribute('data-year', pub.year || '');
                         
                         let badgesHtml = '';
@@ -132,12 +153,14 @@
 
                         item.innerHTML = `
                             ${badgesHtml}
-                            <h3><a href="${doiLink}" target="_blank" rel="noopener noreferrer">${pub.title} ${doi !== '#' ? '<i class="fas fa-external-link-alt"></i>' : ''}</a></h3>
-                            <div class="authors">${pub.authors || ''}</div>
-                            <div class="venue">${pub.venue || ''}, ${pub.year || ''}</div>
+                            <h3>${doi !== '#'
+                                ? `<a href="${doiLink}" target="_blank" rel="noopener noreferrer">${formatTitle(pub.title)} <i class="fas fa-external-link-alt"></i></a>`
+                                : formatTitle(pub.title)}</h3>
+                            ${pub.authors ? `<div class="authors">${escapeHtml(pub.authors)}</div>` : ''}
+                            <div class="venue">${escapeHtml([pub.venue, pub.year].filter(Boolean).join(', '))}</div>
                             <div class="tags">
                                 <span class="year">${pub.year || ''}</span>
-                                <span class="tag">${pub.category || 'General'}</span>
+                                <span class="tag">${escapeHtml(catLabel(pub.category))}</span>
                             </div>
                         `;
                         pubList.appendChild(item);
@@ -152,7 +175,17 @@
                     labBtns.forEach(b => b.classList.remove('active'));
                     btn.classList.add('active');
                     currentLab = btn.dataset.lab;
-                    labDesc.innerText = currentLab === 'SNBL' ? 'SNBL(Sensory Neurobiology Brain Laboratory)의 모든 연구 실적입니다.' : '매개곤충자원융복합연구센터(CRCIV) 주도의 중점연구소 사업 성과입니다.';
+                    
+                    const lang = (typeof labInfo !== 'undefined') ? labInfo.currentLang : 'ko';
+                    if (currentLab === 'SNBL') {
+                        labDesc.innerText = lang === 'en' 
+                            ? 'All research publications of SNBL (Sensory Neurobiology Brain Laboratory).' 
+                            : 'SNBL(Sensory Neurobiology Brain Laboratory)의 모든 연구 실적입니다.';
+                    } else {
+                        labDesc.innerText = lang === 'en' 
+                            ? 'Research achievements from the University Key Research Institute Program led by CRCIV.' 
+                            : '매개체감염병연구소(CRCIV) 주도의 대학중점연구소 사업 성과입니다.';
+                    }
                     renderPublications();
                 });
             });
@@ -165,6 +198,12 @@
                     renderPublications();
                 });
             });
+
+            // Initial render description
+            const lang = (typeof labInfo !== 'undefined') ? labInfo.currentLang : 'ko';
+            labDesc.innerText = lang === 'en' 
+                ? 'All research publications of SNBL (Sensory Neurobiology Brain Laboratory).' 
+                : 'SNBL(Sensory Neurobiology Brain Laboratory)의 모든 연구 실적입니다.';
 
             // Initial render
             renderPublications();

@@ -12,6 +12,7 @@
     <meta property="og:type" content="website">
 
     <!-- Styles -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -27,88 +28,56 @@
         </video>
         <div class="hero-overlay"></div>
         <div class="hero-content container">
-            <h1>Convergence Research Center<br>for Insect Vector</h1>
-            <p>곤충 매개 감염병의 근원적 해결을 위해 곤충 감각생리, 벡터 제어, 비교 게노믹스를<br>융합하는 차세대 연구 기관입니다.</p>
-            <a href="#research" class="btn btn-primary">Explore Our Research</a>
+            <h1 data-translate="heroTitle">Convergence Research Center<br>for Insect Vector</h1>
+            <p data-translate="heroSub">곤충 매개 감염병의 근원적 해결을 위해 곤충 감각생리, 벡터 제어, 비교 게노믹스를<br>융합하는 차세대 연구 기관입니다.</p>
+            <a href="#research" class="btn btn-primary" data-translate="exploreBtn">Explore Our Research</a>
         </div>
     </section>
 
     <!-- Research Section -->
     <section id="research" class="bg-gray">
-        <h2 class="section-title">Research Areas</h2>
+        <h2 class="section-title" data-translate="researchAreas">Research Areas</h2>
         <div class="grid-4" id="research-grid">
             <!-- Dynamic Content -->
         </div>
     </section>
 
-    <style>
-        .pi-brief-card {
-            background: var(--bg-light);
-            border-radius: 24px;
-            padding: 3.5rem;
-            border: 1px solid var(--border-color);
-            display: grid;
-            grid-template-columns: 1fr 1.5fr;
-            gap: 4rem;
-            align-items: center;
-            margin-bottom: 4rem;
-        }
-        .pi-brief-sidebar {
-            text-align: center;
-            border-right: 1px solid var(--border-color);
-            padding-right: 4rem;
-        }
-        @media (max-width: 992px) {
-            .pi-brief-card {
-                grid-template-columns: 1fr;
-                padding: 2rem;
-                gap: 2rem;
-            }
-            .pi-brief-sidebar {
-                border-right: none;
-                border-bottom: 1px solid var(--border-color);
-                padding-right: 0;
-                padding-bottom: 2rem;
-            }
-        }
-    </style>
-
-    <section id="members" class="container" style="padding-top: 6rem; padding-bottom: 6rem;">
-        <h2 class="section-title">Leadership</h2>
+    <section id="members" class="container section-padding">
+        <h2 class="section-title" data-translate="leadershipTitle">Leadership</h2>
         <div class="pi-brief-card">
             <div class="pi-brief-sidebar">
-                <div style="font-size: 6rem; color: var(--accent-color); margin-bottom: 1.5rem;"><i class="fas fa-user-tie"></i></div>
-                <h3 style="font-size: 1.8rem; margin-bottom: 0.5rem;">권형욱 (Hyung Wook Kwon)</h3>
-                <p style="color: var(--accent-color); font-weight: 700; margin-bottom: 2rem;">Principal Investigator / Professor</p>
-                <div style="display: flex; justify-content: center; gap: 1.5rem; font-size: 1.1rem;">
-                    <div style="text-align: center;">
-                        <span style="display: block; font-size: 1.6rem; font-weight: 800; color: var(--primary-color);">167+</span>
-                        <span style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase;">Papers</span>
+                <div class="pi-brief-avatar-icon"><i class="fas fa-user-tie"></i></div>
+                <h3 class="pi-brief-name" data-translate="piName">권형욱 (Hyung Wook Kwon)</h3>
+                <p class="pi-brief-role" data-translate="piTitle">Principal Investigator / Professor</p>
+                <div class="pi-brief-stats">
+                    <div class="pi-brief-stat-box">
+                        <span class="pi-brief-stat-val" data-stat="publications">-</span>
+                        <span class="pi-brief-stat-lbl" data-translate="papersLabel">Papers</span>
                     </div>
-                    <div style="text-align: center;">
-                        <span style="display: block; font-size: 1.6rem; font-weight: 800; color: var(--primary-color);">3,917+</span>
-                        <span style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase;">Citations</span>
+                    <div class="pi-brief-stat-box">
+                        <span class="pi-brief-stat-val" data-stat="citations">-</span>
+                        <span class="pi-brief-stat-lbl" data-translate="citationsLabel">Citations</span>
                     </div>
                 </div>
             </div>
             <div class="pi-brief-content">
-                <h4 style="margin-bottom: 1.2rem; color: var(--primary-color); display: flex; align-items: center; gap: 10px;"><i class="fas fa-university"></i> Current Affiliations</h4>
-                <ul style="list-style: none; padding: 0; margin-bottom: 2rem;">
-                    <li style="margin-bottom: 0.6rem; font-size: 0.95rem;">• 국립 인천대학교 생명과학부 정교수 / CRCIV 소장</li>
-                    <li style="margin-bottom: 0.6rem; font-size: 0.95rem;">• (사)한국방역학회 초대 학회장 / 한국양봉학회 학회장</li>
-                    <li style="margin-bottom: 0.6rem; font-size: 0.95rem;">• 주식회사 인센소리 (Insensory Inc.) 대표이사 (CEO)</li>
-                    <li style="margin-bottom: 0.6rem; font-size: 0.95rem;">• 질병관리청 기후변화 매개체 감시거점센터장</li>
+                <h4 data-translate="affiliationsTitle"><i class="fas fa-university"></i> Current Affiliations</h4>
+                <ul class="pi-brief-list" data-translate-list="piAffiliations">
+                    <li>• 국립 인천대학교 생명과학부 정교수 / CRCIV 소장</li>
+                    <li>• (사)한국방역학회 초대 학회장 / 한국양봉학회 학회장</li>
+                    <li>• 주식회사 인센소리 (Insensory Inc.) 대표이사 (CEO)</li>
+                    <li>• 질병관리청 기후변화 매개체 감시거점센터장</li>
                 </ul>
-                <h4 style="margin-bottom: 1.2rem; color: var(--primary-color); display: flex; align-items: center; gap: 10px;"><i class="fas fa-award"></i> Key Honors</h4>
-                <p style="font-size: 0.95rem; color: var(--text-main); margin-bottom: 1.5rem;">2023 보건복지부 장관상 수상 (기후변화 매개체감시 유공)</p>
-                <a href="team.html" class="btn btn-primary" style="padding: 0.6rem 1.5rem; font-size: 0.9rem;">View Full CV <i class="fas fa-arrow-right"></i></a>
+                <h4 data-translate="honorsTitle"><i class="fas fa-award"></i> Key Honors</h4>
+                <p class="pi-brief-honors" data-translate="piHonors">2023 보건복지부 장관상 수상 (기후변화 매개체감시 유공)</p>
+                <a href="team.html" class="btn btn-primary pi-brief-btn" data-translate="viewCvBtn">View Full CV <i class="fas fa-arrow-right"></i></a>
             </div>
         </div>
     </section>
 
     <!-- Publications Section -->
     <section id="publications" class="bg-gray">
-        <h2 class="section-title">Representative Publications</h2>
+        <h2 class="section-title" data-translate="repPublications">Representative Publications</h2>
         <div class="pub-list">
             <div class="pub-item fade-up">
                 <h4>Uncovering the novel characteristics of Asian honey bee, Apis cerana, by whole genome sequencing</h4>
@@ -141,21 +110,21 @@
                 </div>
             </div>
         </div>
-        <div style="text-align: center; margin-top: 3rem;">
-            <a href="publications.html" class="btn btn-primary">View All Publications</a>
+        <div class="center-btn-container" style="text-align: center; margin-top: 3rem;">
+            <a href="publications.html" class="btn btn-primary" data-translate="viewAllPubs">View All Publications</a>
         </div>
     </section>
 
     <!-- News Section -->
     <section id="news" class="bg-white">
-        <h2 class="section-title">Latest News</h2>
-        <p style="text-align:center; color: var(--text-muted); margin-bottom: 2.5rem; margin-top: -2rem;">연구소 관련 최신 언론 보도 및 소식</p>
+        <h2 class="section-title" data-translate="latestNews">Latest News</h2>
+        <p class="news-subtitle" style="text-align:center; color: var(--text-muted); margin-bottom: 2.5rem; margin-top: -2rem;" data-translate="newsSub">연구소 관련 최신 언론 보도 및 소식</p>
         <div class="news-container">
             <div class="news-grid" id="news-container">
                 <!-- News cards will be injected here -->
             </div>
-            <div style="text-align: center; margin-top: 2.5rem;">
-                <button id="news-more-btn" class="btn btn-primary" style="background: var(--primary-color);">더 보기 <i class="fas fa-chevron-down"></i></button>
+            <div class="center-btn-container" style="text-align: center; margin-top: 2.5rem;">
+                <button id="news-more-btn" class="btn btn-primary" style="background: var(--primary-color);" data-translate="moreBtn">더 보기 <i class="fas fa-chevron-down"></i></button>
             </div>
         </div>
     </section>
@@ -166,6 +135,7 @@
     <!-- Scripts -->
     <script src="assets/js/lab_info.js"></script>
     <script src="assets/js/research_data.js"></script>
+    <script src="assets/js/publications_data.js"></script>
     <script src="assets/js/layout.js"></script>
     <script src="assets/js/main.js"></script>
     

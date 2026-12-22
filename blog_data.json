@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "id": 9,
+      "slug": "review_paper09_BioelectronicNose2026",
+      "title": "꿀벌의 코를 칩에 담다: 탄소 원자 하나 차이를 구별하는 바이오전자 코",
+      "date": "2026-05-01",
+      "category": "Bioelectronics / AI",
+      "tags": [
+        "AmOr13a",
+        "Bioelectronic_Nose",
+        "Chalkbrood_Disease",
+        "CNT-FET"
+      ],
+      "summary": "꿀벌의 후각 수용체 AmOr13a를 탄소나노튜브 트랜지스터(CNT-FET)에 성공적으로 이식하여 단일 탄소 원자 해상도로 초크브루드 감염을 현장에서 직접 진단하는 바이오전자 코 기술 개발 연구 리뷰입니다.",
+      "image": "assets/img/bioelectronic_nose_2026.png",
+      "readTime": "10 min read",
+      "link": "post.html?id=review_paper09_BioelectronicNose2026"
+    },
+    {
+      "id": 8,
+      "slug": "review_paper08_AmericanFoulbrood",
+      "title": "벌집이 썩는 냄새를 맡는다: 미국부저병 유충의 휘발성 질병 마커 발견",
+      "date": "2020-04-15",
+      "category": "Chemical Ecology",
+      "tags": [
+        "Apis_mellifera",
+        "American_Foulbrood",
+        "GC-MS",
+        "EAG"
+      ],
+      "summary": "미국부저병(AFB)에 감염된 꿀벌 유충이 방출하는 특이 휘발성 질병 마커(VDM)를 GC-MS 및 EAG로 규명하여 꿀벌 위생 행동의 화학생리학적 기반을 밝힌 연구 리뷰입니다.",
+      "image": "assets/img/foulbrood_2020.png",
+      "readTime": "9 min read",
+      "link": "post.html?id=review_paper08_AmericanFoulbrood"
+    },
+    {
       "id": 7,
       "slug": "review_paper07_Peptides2014",
       "title": "아미노산 하나의 차이가 독의 세기를 바꾼다: 꿀벌 멜리틴 이소폼 기능 비교",

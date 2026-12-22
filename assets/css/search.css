@@ -118,3 +118,29 @@
     background: var(--border-color);
     border-radius: 10px;
 }
+
+/* Category grouping styles */
+.search-section {
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.5rem;
+}
+.search-section:last-child {
+    border-bottom: none;
+}
+.search-section-title {
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: var(--accent-color);
+    text-transform: uppercase;
+    padding: 0.8rem 2.5rem 0.4rem;
+    letter-spacing: 0.05em;
+    background: var(--bg-gray);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-top: 1px solid var(--border-color);
+}
+.search-section:first-child .search-section-title {
+    border-top: none;
+}
+

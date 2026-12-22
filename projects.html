@@ -12,6 +12,7 @@
     <meta property="og:type" content="website">
 
     <!-- Styles -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -20,39 +21,39 @@
 
 
     <div class="projects-hero">
-        <h1>Research Projects</h1>
-        <p class="subtitle">매개체감염병연구소(CRCIV)에서 수행 중이거나 완료된 핵심 연구 과제들입니다.</p>
+        <h1 data-translate="projectsTitle">Research Projects</h1>
+        <p class="subtitle" data-translate="projectsSub">매개체감염병연구소(CRCIV)에서 수행 중이거나 완료된 핵심 연구 과제들입니다.</p>
     </div>
 
     <div class="projects-stats-grid">
         <div class="stat-card">
             <h3 id="stat-total">0</h3>
-            <p>Total Projects</p>
+            <p data-translate="totalProjects">Total Projects</p>
         </div>
         <div class="stat-card">
             <h3 id="stat-ongoing">0</h3>
-            <p>Active</p>
+            <p data-translate="projectsActive">Active</p>
         </div>
         <div class="stat-card">
             <h3 id="stat-agencies">0</h3>
-            <p>Agencies</p>
+            <p data-translate="projectsAgencies">Agencies</p>
         </div>
         <div class="stat-card">
             <h3 id="stat-years">0</h3>
-            <p>Total Years</p>
+            <p data-translate="projectsTotalYears">Total Years</p>
         </div>
     </div>
 
     <div class="projects-container">
         <div class="filter-tabs">
             <button class="filter-tab active" data-filter="all">
-                All Projects <span class="count" id="count-all">0</span>
+                <span data-translate="projectsAllTab">All Projects</span> <span class="count" id="count-all">0</span>
             </button>
             <button class="filter-tab" data-filter="ongoing">
-                Active <span class="count" id="count-ongoing">0</span>
+                <span data-translate="projectsActiveTab">Active</span> <span class="count" id="count-ongoing">0</span>
             </button>
             <button class="filter-tab" data-filter="completed">
-                Completed <span class="count" id="count-completed">0</span>
+                <span data-translate="projectsCompletedTab">Completed</span> <span class="count" id="count-completed">0</span>
             </button>
         </div>
 
@@ -141,40 +142,130 @@
                 renderGrid();
             }
 
-            function getProjectSummary(title) {
-                // Category: Mosquito / Vector Surveillance
-                if (title.includes('감시 거점센터')) return '질병관리청 주관으로 기후 변화에 따른 감염병 매개체 발생을 실시간으로 모니터링하고 국가 방역망을 강화하는 핵심 거점 연구입니다.';
-                if (title.includes('말라리아') || title.includes('Anopheles')) return '국내외 말라리아 매개 모기의 분류, 분포 및 감염병 전파 능력을 형태학적·분자생물학적 기법으로 정밀 분석합니다.';
-                if (title.includes('마이크로바이옴')) return '모기 및 곤충 장내 미생물 군집(Microbiome) 분석을 통해 병원체 전파 효율과 매개 곤충의 생리적 특성 간의 상관관계를 규명합니다.';
-                if (title.includes('웨스트나일열')) return '웨스트나일 바이러스를 매개하는 특정 모기 종의 마이크로바이옴 DB 구축을 통해 질병 유입 차단 및 역학 분석 모델을 수립합니다.';
-                
-                // Category: Honeybee / Apiculture
-                if (title.includes('토종벌') || title.includes('재래꿀벌') || title.includes('Apis cerana')) return '한국 토종꿀벌의 고유 혈통 보호와 유전적 우수성 발굴을 위해 전장 유전체 해독 및 비교 게놈 연구를 수행합니다.';
-                if (title.includes('꿀벌') && (title.includes('영양') || title.includes('사료'))) return '기후 변화로 인한 밀원 부족에 대응하여 꿀벌의 생리적 요구도에 최적화된 유전체 기반 대체 사료 및 영양 보급 기술을 개발합니다.';
-                if (title.includes('꿀벌') && title.includes('비적응')) return '이상 기온 등 급격한 환경 변화에 따른 꿀벌의 행동 이상과 군집 붕괴 현상을 과학적으로 진단하고 대응 마커를 발굴합니다.';
-                if (title.includes('화분매개')) return '화분매개 곤충의 생태적 가치를 보존하고, 농작물 생산성 향상을 위한 효율적인 화분 매개 시스템 및 관리 플랫폼을 구축합니다.';
-                
-                // Category: Climate Change / Ecology
-                if (title.includes('기후변화') && title.includes('디커플링')) return '온난화에 따른 식물의 개화 시기와 곤충의 활동 시기 간 불일치(Decoupling) 현상을 조사하여 생태계 변화를 예측합니다.';
-                if (title.includes('이상기온') || title.includes('이상기상')) return '급격한 기상 이변에 대응하여 곤충 군집의 안정성을 평가하고 스마트 기술을 활용한 실시간 경보 및 관리 시스템을 구축합니다.';
-                
-                // Category: Control Technology / Repellent
-                if (title.includes('기피제') || title.includes('살충')) return '천연물 유래 성분이나 신소재를 활용하여 인체 무해하면서도 효과적인 절지동물 매개 감염병 차단용 방제 기술을 개발하고 검증합니다.';
-                if (title.includes('유인제') || title.includes('독일바퀴')) return '해충의 먹이 습성과 화학 감각 기전을 분석하여 특정 해충만을 효과적으로 제어하는 표적형 방제 솔루션을 연구합니다.';
-                if (title.includes('Behavior') || title.includes('퇴치')) return '첨단 센서 및 모니터링 장비를 활용하여 실내외 유해 곤충의 행동 패턴을 분석하고 지능형 퇴치 솔루션의 효능을 검증합니다.';
-                
-                // Category: Global / Planning
-                if (title.includes('KOICA') || title.includes('국제협력')) return '개발도상국의 감염병 매개체 관리 역량 강화를 위해 현지 실태 조사 및 맞춤형 방제 기술 전수를 위한 국제 협력 네트워크를 구축합니다.';
-                if (title.includes('공동기획')) return '다부처 협력을 통해 감염병 안전망 구축을 위한 중장기 연구 전략을 수립하고 차세대 융복합 기반 기술 로드맵을 기획합니다.';
-                
-                // Default fallback based on generic keywords
-                if (title.includes('꿀벌')) return '양봉 산업의 지속가능성과 꿀벌 생태계 보호를 위한 다각도적 유전·생리 연구를 수행합니다.';
-                if (title.includes('모기')) return '감염병 매개 모기의 생태적 특성 규명을 통한 효과적인 국가 방역 전략 수립 연구입니다.';
-                return '융복합 기반 기술을 활용하여 매개곤충 제어 및 감염병 예방을 위한 혁신적인 연구 플랫폼을 구축합니다.';
+            function getProjectSummary(title, lang) {
+                if (lang === 'en') {
+                    if (title.includes('감시 거점센터')) return 'Led by the KDCA, this key research project monitors vector occurrence under climate change in real time to strengthen the national quarantine network.';
+                    if (title.includes('말라리아') || title.includes('Anopheles')) return 'Conducts morphometrical and molecular biological profiling of malaria vector mosquitoes and their transmission competency.';
+                    if (title.includes('마이크로바이옴')) return 'Investigates relationships between vector competency and gut microbiomes to identify disease transmission risk factors.';
+                    if (title.includes('웨스트나일열')) return 'Establishes a microbiome database of West Nile virus vector mosquitoes to model epidemiologic risk and intercept viral entry.';
+                    if (title.includes('토종벌') || title.includes('재래꿀벌') || title.includes('Apis cerana')) return 'Decrypts genome assemblies of native Korean honey bees (Apis cerana) for genetic resource protection and conservation.';
+                    if (title.includes('꿀벌') && (title.includes('영양') || title.includes('사료'))) return 'Formulates genome-optimized pollen substitutes and nutrition solutions to support colonies against climate change stress.';
+                    if (title.includes('꿀벌') && title.includes('비적응')) return 'Diagnoses behavioral anomalies and colony collapses in bees under sudden thermal stress, seeking biomarker signals.';
+                    if (title.includes('화분매개')) return 'Protects ecological values of pollinators and establishes management platforms to support crop yield stability.';
+                    if (title.includes('기후변화') && title.includes('디커플링')) return 'Investigates ecological mismatching between plant flowering times and pollinator activities under climate warming.';
+                    if (title.includes('이상기온') || title.includes('이상기상')) return 'Evaluates insect population stabilities under weather anomalies and designs AI-based real-time warning modules.';
+                    if (title.includes('기피제') || title.includes('살충')) return 'Synthesizes and evaluates non-toxic bio-based repellents and pesticides to block vector-borne pathogens.';
+                    if (title.includes('유인제') || title.includes('독일바퀴')) return 'Studies chemosensory mechanisms and feeding behaviors of pests to deploy targeted attractant traps.';
+                    if (title.includes('Behavior') || title.includes('퇴치')) return 'Deploys advanced sensors to analyze behavior dynamics of urban pests and validates intelligent abatement systems.';
+                    if (title.includes('KOICA') || title.includes('국제협력')) return 'Builds international cooperation networks to transfer vector control expertise and conduct local field surveys in developing countries.';
+                    if (title.includes('공동기획')) return 'Establishes inter-agency medium-and-long term research roadmaps to coordinate cross-departmental quarantine nets.';
+                    if (title.includes('꿀벌')) return 'Performs molecular and physiological studies to sustain the apiculture industry and secure bee ecosystem safety.';
+                    if (title.includes('모기')) return 'Investigates ecological features of vector mosquitoes to outline efficient national pest control guidelines.';
+                    return 'Establishes innovative research platforms using convergence technologies to control vectors and prevent disease.';
+                } else {
+                    if (title.includes('감시 거점센터')) return '질병관리청 주관으로 기후 변화에 따른 감염병 매개체 발생을 실시간으로 모니터링하고 국가 방역망을 강화하는 핵심 거점 연구입니다.';
+                    if (title.includes('말라리아') || title.includes('Anopheles')) return '국내외 말라리아 매개 모기의 분류, 분포 및 감염병 전파 능력을 형태학적·분자생물학적 기법으로 정밀 분석합니다.';
+                    if (title.includes('마이크로바이옴')) return '모기 및 곤충 장내 미생물 군집(Microbiome) 분석을 통해 병원체 전파 효율하고 매개 곤충의 생리적 특성 간의 상관관계를 규명합니다.';
+                    if (title.includes('웨스트나일열')) return '웨스트나일 바이러스를 매개하는 특정 모기 종의 마이크로바이옴 DB 구축을 통해 질병 유입 차단 및 역학 분석 모델을 수립합니다.';
+                    if (title.includes('토종벌') || title.includes('재래꿀벌') || title.includes('Apis cerana')) return '한국 토종꿀벌의 고유 혈통 보호와 유전적 우수성 발굴을 위해 전장 유전체 해독 및 비교 게놈 연구를 수행합니다.';
+                    if (title.includes('꿀벌') && (title.includes('영양') || title.includes('사료'))) return '기후 변화로 인한 밀원 부족에 대응하여 꿀벌의 생리적 요구도에 최적화된 유전체 기반 대체 사료 및 영양 보급 기술을 개발합니다.';
+                    if (title.includes('꿀벌') && title.includes('비적응')) return '이상 기온 등 급격한 환경 변화에 따른 꿀벌의 행동 이상과 군집 붕괴 현상을 과학적으로 진단하고 대응 마커를 발굴합니다.';
+                    if (title.includes('화분매개')) return '화분매개 곤충의 생태적 가치를 보존하고, 농작물 생산성 향상을 위한 효율적인 화분 매개 시스템 및 관리 플랫폼을 구축합니다.';
+                    if (title.includes('기후변화') && title.includes('디커플링')) return '온난화에 따른 식물의 개화 시기와 곤충의 활동 시기 간 불일치(Decoupling) 현상을 조사하여 생태계 변화를 예측합니다.';
+                    if (title.includes('이상기온') || title.includes('이상기상')) return '급격한 기상 이변에 대응하여 곤충 군집의 안정성을 평가하고 스마트 기술을 활용한 실시간 경보 및 관리 시스템을 구축합니다.';
+                    if (title.includes('기피제') || title.includes('살충')) return '천연물 유래 성분이나 신소재를 활용하여 인체 무해하면서도 효과적인 절지동물 매개 감염병 차단용 방제 기술을 개발하고 검증합니다.';
+                    if (title.includes('유인제') || title.includes('독일바퀴')) return '해충의 먹이 습성과 화학 감각 기전을 분석하여 특정 해충만을 효과적으로 제어하는 표적형 방제 솔루션을 연구합니다.';
+                    if (title.includes('Behavior') || title.includes('퇴치')) return '첨단 센서 및 모니터링 장비를 활용하여 실내외 유해 곤충의 행동 패턴을 분석하고 지능형 퇴치 솔루션의 효능을 검증합니다.';
+                    if (title.includes('KOICA') || title.includes('국제협력')) return '개발도상국의 감염병 매개체 관리 역량 강화를 위해 현지 실태 조사 및 맞춤형 방제 기술 전수를 위한 국제 협력 네트워크를 구축합니다.';
+                    if (title.includes('공동기획')) return '다부처 협력을 통해 감염병 안전망 구축을 위한 중장기 연구 전략을 수립하고 차세대 융복합 기반 기술 로드맵을 기획합니다.';
+                    if (title.includes('꿀벌')) return '양봉 산업의 지속가능성과 꿀벌 생태계 보호를 위한 다각도적 유전·생리 연구를 수행합니다.';
+                    if (title.includes('모기')) return '감염병 매개 모기의 생태적 특성 규명을 통한 효과적인 국가 방역 전략 수립 연구입니다.';
+                    return '융복합 기반 기술을 활용하여 매개곤충 제어 및 감염병 예방을 위한 혁신적인 연구 플랫폼을 구축합니다.';
+                }
+            }
+
+            function getTranslatedAgency(agency, lang) {
+                if (lang !== 'en') return agency;
+                const mapping = {
+                    '질병관리본부': 'KCDC (Korea Centers for Disease Control and Prevention)',
+                    '질병관리청': 'KDCA (Korea Disease Control and Prevention Agency)',
+                    '국립농업과학원': 'NAS (National Academy of Agricultural Science)',
+                    '농촌진흥청': 'RDA (Rural Development Administration)',
+                    '한국연구재단': 'NRF (National Research Foundation of Korea)',
+                    '(주)LG전자': 'LG Electronics Inc.',
+                    'LG전자(주)': 'LG Electronics Inc.',
+                    '강원지방기상청': 'Gangwon Regional Meteorological Administration',
+                    '주식회사 우정비에스씨': 'Woojung BSC Inc.',
+                    '성균관대학교산학협력단': 'SKKU Industry-Academic Cooperation Foundation',
+                    '에스텍시스템(주)': 'S-Tec System Co., Ltd.',
+                    '(재)한국여성과학기술인지원센터': 'WISET',
+                    '한국여성과학기술인육성재단': 'WISET',
+                    '인천과학예술영재학교': 'Incheon Academy of Science and Arts',
+                    '인천대학교': 'Incheon National University',
+                    '주식회사 팜클': 'Pharmcle Co., Ltd.',
+                    '국제개발협력학회': 'KAIDEC',
+                    '서울특별시 미래한강본부': 'Hangang River Headquarters, Seoul'
+                };
+                return mapping[agency] || agency;
+            }
+
+            function getTranslatedPI(pi, lang) {
+                if (lang !== 'en') return pi;
+                const mapping = {
+                    '권형욱': 'Prof. Hyung Wook Kwon',
+                    '이명렬': 'Dr. Myung-Lyeol Lee',
+                    '배양섭': 'Prof. Yang-Seop Bae',
+                    '최병조': 'Dr. Byung-Cho Choi',
+                    '김현지': 'Dr. Hyun-Jee Kim'
+                };
+                return mapping[pi] || pi;
+            }
+
+            function getTranslatedTitle(title, lang) {
+                if (lang !== 'en') return title;
+                const mapping = {
+                    '권역별 기후변화 매개체 감시 거점센터': 'Regional Climate Change Vector Surveillance Center',
+                    '기후변화에 따른 식생과 주요 화분매개곤충의 디커플링 실태조사': 'Investigation on Decoupling of Vegetation and Key Pollinator Insects under Climate Change',
+                    '질병저항성 꿀벌 계통의 저항성 유전체 발굴 및 발현 메커니즘 분석': 'Discovery of Resistance Genomes and Expression Mechanisms in Disease-Resistant Honeybee Lines',
+                    '꿀벌의 새로운 nutrient sensor 기능분석 및 화학감각기능과 계급분화 조절 상관 메커니즘 연구': 'Functional Analysis of Novel Nutrient Sensors in Honeybees and Correlation with Chemosensory and Caste Differentiation',
+                    '한국 서식 모기 퇴치 기술 개발': 'Development of Vector Mosquito Abatement Technologies in Korea',
+                    '양봉산업 지원을 위한 생물기상정보 개발II 연구용역': 'Biometeorological Information Development for Apiculture Support II',
+                    '식물유래복합성분을 이용한 절지동물 매개 감염병 예방용 기피제 개발': 'Development of Essential Oil-Based Repellents for Arthropod-Borne Disease Prevention',
+                    '생태별 모기 발생패턴 분석 및 온도와 모기 생리 파라메터 연구를 통한 감염병 예측모델 적용': 'Infectious Disease Prediction Modeling via Ecological Mosquito Occurrence and Temperature-Dependent Physiological Parameters',
+                    '꿀벌의 기후변화 비적응과 관련한 분자신경 마커 분석 및 반응 예측 모델 개발': 'Molecular Neural Markers and Prediction Models of Honeybee Non-Adaptation under Climate Change',
+                    '이상기상 대응 꿀벌의 비적응 경보시스템 구축': 'Establishment of Non-Adaptation Warning Systems for Honeybees under Weather Anomalies',
+                    '융복합기반기술을 이용한 감염병 매개곤충 제어 플랫폼 구축': 'Establishment of Vector Insect Control Platform using Convergence Technologies',
+                    '꿀벌 분자유전육종 기반조성 및 유전체 기반 대체사료 개발': 'Molecular Genetic Breeding Foundations and Genome-Based Pollen Substitute Development in Honeybees',
+                    '국내주요얼룩날개모기종의 마이크로바이옴DB구축을 통한 말라리아 매개모기의 역학 분석': 'Epidemiologic Analysis of Malaria Vectors via Microbiome Database construction of Korean Anopheles species',
+                    '독일바퀴 먹이습성을 이용한 유인제 및 기피제 개발': 'Development of Attractants and Repellents based on German Cockroach Feeding Habits',
+                    '긴털가루진드기 생태 및 살비 메커니즘 규명': 'Ecology and Acaricidal Mechanisms of Tyrophagus putrescentiae',
+                    '꿀벌 화분 대체사료 개발 및 안전성 평가 기술 개발': 'Development and Safety Evaluation of Pollen Substitutes for Honeybees',
+                    '융복합 기반기술 기반 감염병-매개체 상호연구를 통한 지속가능한 감염병 안전망 구축 공동기획연구': 'Joint Planning Research for Sustainable Infectious Disease Safety Nets through Pathogen-Vector Interactions',
+                    '작은빨간집모기와 동양집모기의 마이크로바이옴 데이터베이스 구축': 'Establishment of Microbiome Database for Culex tritaeniorhynchus and Culex pipiens pallens',
+                    '국내 서식 말라리라 매개 모기(Anopheles) 형태 및 분자생물학적 분류 연구': 'Morphological and Molecular Classification of Malaria Vectors (Anopheles) in Korea',
+                    '화분매개벌을 이용한 과수 화상병 방제기술 개발': 'Development of Fire Blight Abatement Technology using Pollinating Bees',
+                    '꿀벌 화분 대체사료 개발 및 유전자의 발현과 건강 상호 연관성 평가': 'Pollen Substitute Development and Health-Gene Expression Interrelations in Honeybees',
+                    '틔운미니에서 발생하는 곤충 Behavior 평가를 통한 벌레 저감 검증': 'Insect Behavior Evaluation for Bug Reduction Efficacy in Indoor Gardening Appliance',
+                    '웨스트나일열 매개모기 마이크로바이옴 분석': 'Microbiome Analysis of West Nile Fever Vector Mosquitoes',
+                    '잡스뉴올킬스마트유제(델타메트린)제품의 살충효과 평가': 'Insecticidal Efficacy Evaluation of Jabs New All-Kill Smart Emulsion',
+                    '내츄라지과립(스피노사드)제품의 살충효과 평가': 'Insecticidal Efficacy Evaluation of Natura G Granules',
+                    '[일반연구]웨스트나일열 매개모기인 금빛숲모기의 마이크로바이옴 분석': 'Microbiome Profiling of West Nile Vector Ochlerotatus ochlerotatus',
+                    '건강한 봉군 유지를 위한 꿀벌의 최적 영양 분석 및 생리적 대응 기작 구명': 'Optimal Nutrition Analysis and Physiological Response Mechanisms for Healthy Honeybee Colonies',
+                    '밀원/재래꿀벌 양봉산물 특성 및 효용 가치 증진기술 개발': 'Enhancing the Value and Profiling of Native and Western Honeybee Beehive Products',
+                    '2022 KOICA 민관협력 인큐베이팅 프로그램 현지 지역조사(방글라데시 라즈샤히시)': 'KOICA Civil-Private Partnership Incubating Program Local Survey (Rajshahi, Bangladesh)',
+                    '기후변화 요인별 꿀벌 비적응시 발생하는 이상 요인 탐색': 'Investigation of Anomalous Stress Factors under Climate-induced Honeybee Non-Adaptation',
+                    '기후변화에 따른 꿀벌 이상현상 조사 및 꿀벌 비적응 요인 연구(2단계)': 'Survey on Honeybee Abnormalities and Non-Adaptation Factors under Climate Change (Phase 2)',
+                    '이상기온 대응 꿀벌 스마트 관리 기술 개발': 'Development of Smart Management Technologies for Honeybees under Weather Anomalies',
+                    '한강 야생벌 살리기 기본구상 용역': 'Basic Master Plan for Wild Bee Conservation along the Hangang River',
+                    '이상기온 대응 꿀벌 육종 유전자원 플랫폼 개발': 'Development of Honeybee Breeding Genetic Resource Platforms under Weather Anomalies'
+                };
+                return mapping[title] || title;
             }
 
             function renderGrid() {
                 grid.innerHTML = '';
+                const lang = (typeof labInfo !== 'undefined') ? labInfo.currentLang : 'ko';
+                
                 const filtered = projectsData.filter(p => {
                     if (currentFilter === 'all') return true;
                     return currentFilter === 'ongoing' ? isOngoing(p.period) : !isOngoing(p.period);
@@ -184,14 +275,19 @@
                     const ongoing = isOngoing(p.period);
                     const card = document.createElement('div');
                     card.className = 'project-card';
+                    
+                    const title = getTranslatedTitle(p.title, lang);
+                    const agency = getTranslatedAgency(p.agency, lang);
+                    const pi = getTranslatedPI(p.pi, lang);
+                    
                     card.innerHTML = `
                         <div class="status-badge ${ongoing ? 'status-active' : 'status-completed'}">
                             <i class="fas ${ongoing ? 'fa-sync-alt fa-spin' : 'fa-check-circle'}"></i>
-                            ${ongoing ? 'ACTIVE' : 'COMPLETED'}
+                            ${ongoing ? (lang === 'en' ? 'ACTIVE' : '수행중') : (lang === 'en' ? 'COMPLETED' : '완료')}
                         </div>
-                        <h3>${p.title}</h3>
+                        <h3>${title}</h3>
                         <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.5; border-left: 3px solid var(--accent-color); padding-left: 10px;">
-                            ${getProjectSummary(p.title)}
+                            ${getProjectSummary(p.title, lang)}
                         </p>
                         <div class="project-info">
                             <div class="info-item">

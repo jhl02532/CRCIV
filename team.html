@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Team | CRCIV</title>
     <!-- Styles -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
     <style>
@@ -232,6 +233,7 @@
 
     <!-- Scripts -->
     <script src="assets/js/lab_info.js"></script>
+    <script src="assets/js/publications_data.js"></script>
     <script src="assets/js/layout.js"></script>
     <script src="assets/js/main.js"></script>
     
@@ -244,6 +246,7 @@
                 .then(data => {
                     teamData = data;
                     renderTeam();
+                    if (typeof fillStats === 'function') fillStats();
                     if (typeof initScrollAnimations === 'function') {
                         initScrollAnimations();
                     }
@@ -259,6 +262,32 @@
 
             // Render PI (Detailed)
             const pi = teamData.pi;
+            const lang = labInfo.currentLang;
+            
+            const name = pi[`name_${lang}`] || pi.name;
+            const role = pi[`role_${lang}`] || pi.role;
+            
+            let affiliations = pi.affiliations;
+            let awards = pi.awards;
+            if (lang === 'en') {
+                affiliations = [
+                    "Professor, School of Biological Sciences, Incheon National University",
+                    "Director, Convergence Research Center for Insect Vector (CRCIV)",
+                    "Advising Professor, Sensory Neurobiology Brain Laboratory (SNBL)",
+                    "Director, Climate Change Vector Surveillance Center (Capital Region 1), KDCA",
+                    "Inaugural President, Korea Society of Quarantine / President, Korea Apiculture Society",
+                    "CEO, Insensory Inc."
+                ];
+                awards = [
+                    "Ministerial Commendation, Ministry of Health and Welfare (Dec 7, 2023) - Excellent Merit in Disease Surveillance Project"
+                ];
+            }
+
+            const affiliationsTitle = lang === 'en' ? 'Current Affiliations' : '현재 소속 및 약력';
+            const educationTitle = lang === 'en' ? 'Education' : '학력';
+            const interestsTitle = lang === 'en' ? 'Research Interests' : '관심 연구 분야';
+            const awardsTitle = lang === 'en' ? 'Awards & Highlights' : '수상 및 핵심 성과';
+
             piContainer.innerHTML = `
                 <div class="pi-card-detailed fade-up">
                     <div class="pi-sidebar">
@@ -272,45 +301,45 @@
                         </div>
                         <div class="pi-stat-grid">
                             <div class="pi-stat-item">
-                                <span class="pi-stat-val">${pi.stats.publications}</span>
-                                <span class="pi-stat-label">Publications</span>
+                                <span class="pi-stat-val" data-stat="publications">${pi.stats.publications}</span>
+                                <span class="pi-stat-label" data-translate="papersLabel">Publications</span>
                             </div>
                             <div class="pi-stat-item">
-                                <span class="pi-stat-val">${pi.stats.citations}</span>
-                                <span class="pi-stat-label">Citations</span>
+                                <span class="pi-stat-val" data-stat="citations">${pi.stats.citations}</span>
+                                <span class="pi-stat-label" data-translate="citationsLabel">Citations</span>
                             </div>
                         </div>
                     </div>
                     <div class="pi-content">
                         <div class="pi-header">
-                            <span class="role-badge">Principal Investigator</span>
-                            <h2>${pi.name}</h2>
-                            <p style="font-size: 1.1rem; color: var(--text-muted);">${pi.role}</p>
+                            <span class="role-badge" data-translate="piTitleBadge">Principal Investigator</span>
+                            <h2>${name}</h2>
+                            <p style="font-size: 1.1rem; color: var(--text-muted);">${role}</p>
                         </div>
 
                         <div class="info-grid">
                             <div class="info-section">
-                                <h3><i class="fas fa-university"></i> Current Affiliations</h3>
+                                <h3><i class="fas fa-university"></i> ${affiliationsTitle}</h3>
                                 <ul class="info-list">
-                                    ${pi.affiliations.map(a => `<li>${a}</li>`).join('')}
+                                    ${affiliations.map(a => `<li>${a}</li>`).join('')}
                                 </ul>
                             </div>
                             <div class="info-section">
-                                <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                                <h3><i class="fas fa-graduation-cap"></i> ${educationTitle}</h3>
                                 <ul class="info-list">
                                     ${pi.education.map(e => `<li>${e}</li>`).join('')}
                                 </ul>
                             </div>
                             <div class="info-section">
-                                <h3><i class="fas fa-microscope"></i> Research Interests</h3>
+                                <h3><i class="fas fa-microscope"></i> ${interestsTitle}</h3>
                                 <ul class="info-list">
                                     ${pi.interests.map(i => `<li>${i}</li>`).join('')}
                                 </ul>
                             </div>
                             <div class="info-section">
-                                <h3><i class="fas fa-award"></i> Awards & Highlights</h3>
+                                <h3><i class="fas fa-award"></i> ${awardsTitle}</h3>
                                 <ul class="info-list">
-                                    ${pi.awards.map(a => `<li>${a}</li>`).join('')}
+                                    ${awards.map(a => `<li>${a}</li>`).join('')}
                                     ${pi.stats.highlights.map(h => `<li>${h}</li>`).join('')}
                                 </ul>
                             </div>
@@ -333,27 +362,38 @@
                 if (!members || members.length === 0) return;
 
                 const section = document.createElement('section');
+                const lang = labInfo.currentLang;
+                const catTitle = lang === 'en' ? cat.title : (cat.title === 'Post-Doctoral Researchers' ? '박사후 연구원' : 
+                                  cat.title === 'Ph.D. Students' ? '박사과정' : 
+                                  cat.title === "Master's Students" ? '석사과정' : 
+                                  cat.title === 'Researchers' ? '연구원' : '학부 연구생');
+                
                 section.innerHTML = `
-                    <h2 class="category-title">${cat.title}</h2>
+                    <h2 class="category-title">${catTitle}</h2>
                     <div class="member-grid-full">
-                        ${members.map(m => `
-                            <div class="member-card-new fade-up">
-                                <div class="member-icon-new">
-                                    <i class="fas fa-user-graduate"></i>
-                                </div>
-                                <div class="member-name-new">${m.name}</div>
-                                <div class="member-role-new">${m.title}</div>
-                                <p class="member-bio-new" style="margin-bottom: 1.5rem;">${m.bio}</p>
-                                ${m.papers ? `
-                                    <div style="text-align: left; background: var(--bg-gray); padding: 1rem; border-radius: 12px;">
-                                        <div style="font-size: 0.75rem; font-weight: 800; color: var(--accent-color); text-transform: uppercase; margin-bottom: 0.5rem;">Representative Papers</div>
-                                        <ul style="list-style: none; padding: 0; font-size: 0.8rem; line-height: 1.4;">
-                                            ${m.papers.map(p => `<li style="margin-bottom: 0.4rem; padding-left: 10px; border-left: 2px solid var(--border-color);">${p}</li>`).join('')}
-                                        </ul>
+                        ${members.map(m => {
+                            const name = m[`name_${lang}`] || m.name;
+                            const title = m[`title_${lang}`] || m.title;
+                            const bio = m[`bio_${lang}`] || m.bio;
+                            return `
+                                <div class="member-card-new fade-up">
+                                    <div class="member-icon-new">
+                                        <i class="fas fa-user-graduate"></i>
                                     </div>
-                                ` : ''}
-                            </div>
-                        `).join('')}
+                                    <div class="member-name-new">${name}</div>
+                                    <div class="member-role-new">${title}</div>
+                                    <p class="member-bio-new">${bio}</p>
+                                    ${m.papers ? `
+                                        <div class="member-papers-box">
+                                            <div class="member-papers-title" data-translate="repPapersLabel">Representative Papers</div>
+                                            <ul class="member-papers-list">
+                                                ${m.papers.map(p => `<li>${p}</li>`).join('')}
+                                            </ul>
+                                        </div>
+                                    ` : ''}
+                                </div>
+                            `;
+                        }).join('')}
                     </div>
                 `;
                 sectionsContainer.appendChild(section);

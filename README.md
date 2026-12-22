@@ -4,7 +4,7 @@
 
 **소속:** 인천대학교 (Incheon National University)  
 **연구소장:** 권형욱 (Prof. Hyung Wook Kwon)  
-**주소:** Academy-ro 119, Yeonsu-gu, Incheon 22012, Republic of Korea
+**주소:** 인천광역시 연수구 하모니로 265 인천대학교 41호관(바이오컴플렉스) 501호
 
 ---
 
@@ -50,9 +50,8 @@ CRCIV의 공식 홈페이지입니다. 곤충 감각생리, 질병 매개체 제
 
 ## 📊 주요 성과
 
-- **50+** 국제 학술지 논문
-- **4,000+** 총 인용 수
-- **1183** 최고 인용 논문 (BMC Genomics, 2015)
+- 논문 수는 `assets/js/publications_data.js` 목록에서 자동 계산됩니다.
+- 인용 수는 `assets/js/lab_info.js`의 `stats.citations` 한 곳에서 관리합니다 (Google Scholar 기준으로 갱신).
 
 ---
 
@@ -67,15 +66,19 @@ CRCIV의 공식 홈페이지입니다. 곤충 감각생리, 질병 매개체 제
 
 ## 📝 논문 데이터 출처
 
-논문 목록은 `combined_kwon_insect_research.csv` 파일에서 추출되었습니다.
+논문 목록은 `assets/js/publications_data.js`에 있습니다.
+
+- `labs`: `SNBL`(연구실 논문), `CRCIV`(연구소 대학중점연구소 실적). 연구소 참여 연구자의 논문은 `CRCIV`만 붙입니다.
+- `category`: `Sensory`, `Vector Control`, `Genomics`, `Biosensors`, `Ecology`, `Collaborative` 중 하나.
+- 연구소 실적 엑셀(`연구논문_*.xlsx`)에 새 논문을 넣고 `update_data.command`를 실행하면 Crossref에서 서지정보를 찾아 `CRCIV` 탭에 추가합니다. 연구실 논문이면 `SNBL`과 분류를 직접 고쳐 주세요.
 
 ---
 
 ## 📧 연락처
 
-**Email:** kwon@inu.ac.kr  
-**Phone:** +82-32-835-XXXX  
-**Address:** Incheon National University, Academy-ro 119, Yeonsu-gu, Incheon 22012, Korea
+**Email:** hwkwon@inu.ac.kr  
+**Phone:** +82-32-835-4428  
+**Address:** Room 501, Biocomplex (Bldg 41), Incheon National University, 265 Harmony-ro, Yeonsu-gu, Incheon, Korea
 
 ---
 
@@ -87,5 +90,5 @@ CRCIV의 공식 홈페이지입니다. 곤충 감각생리, 질병 매개체 제
 
 ## 최종 업데이트
 
-- **날짜:** May 5, 2026
+- **날짜:** December 22, 2026
 - **상태:** Active

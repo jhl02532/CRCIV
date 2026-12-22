@@ -15,6 +15,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initMobileMenu();
     handleScrollHeader();
     initTheme();
+    applyLanguageTranslations();
 });
 
 function injectSearchCSS(prefix) {
@@ -73,19 +74,65 @@ function injectHeader(prefix) {
     document.getElementById('search-toggle').addEventListener('click', openSearch);
 }
 
+let searchCache = {
+    blog: null,
+    publications: null,
+    projects: null,
+    team: null
+};
+
+function loadSearchData(prefix) {
+    // 1. Load Blog Data
+    if (!searchCache.blog && typeof blogData !== 'undefined') {
+        searchCache.blog = blogData;
+    } else if (!searchCache.blog) {
+        fetch(prefix + 'blog_data.json')
+            .then(res => res.json())
+            .then(data => { searchCache.blog = data.items || data; })
+            .catch(err => console.error("Error caching blog search data:", err));
+    }
+
+    // 2. Load Publications Data
+    if (!searchCache.publications && typeof publicationsData !== 'undefined') {
+        searchCache.publications = publicationsData;
+    }
+
+    // 3. Load Projects Data
+    if (!searchCache.projects) {
+        fetch(prefix + 'projects_data.json')
+            .then(res => res.json())
+            .then(data => { searchCache.projects = data.items || data; })
+            .catch(err => console.error("Error caching projects search data:", err));
+    }
+
+    // 4. Load Team Data
+    if (!searchCache.team) {
+        fetch(prefix + 'team_data.json')
+            .then(res => res.json())
+            .then(data => { searchCache.team = data; })
+            .catch(err => console.error("Error caching team search data:", err));
+    }
+}
+
 function injectSearchOverlay(prefix) {
     const overlay = document.createElement('div');
     overlay.id = 'search-overlay';
     overlay.className = 'search-overlay';
+    
+    const isEn = labInfo.currentLang === 'en';
+    const searchPlaceholder = isEn ? 'Search posts, research, papers...' : '논문, 연구원, 과제, 포스트 검색...';
+    const typePlaceholder = isEn ? 'Type to search...' : '검색어를 입력해 주세요...';
+    const noResultsText = isEn ? 'No results found.' : '검색 결과가 없습니다.';
+    
     overlay.innerHTML = `
         <div class="search-modal">
             <div class="search-header">
                 <i class="fas fa-search"></i>
-                <input type="text" id="search-input" placeholder="Search posts, research, etc..." autocomplete="off">
+                <input type="text" id="search-input" placeholder="${searchPlaceholder}" autocomplete="off">
                 <button id="search-close"><i class="fas fa-times"></i></button>
             </div>
             <div id="search-results" class="search-results">
-                <div class="search-placeholder">Type to search for posts...</div>
+                <div class="search-placeholder">${typePlaceholder}</div>
             </div>
         </div>
     `;
@@ -98,31 +145,138 @@ function injectSearchOverlay(prefix) {
     close.addEventListener('click', closeSearch);
     overlay.addEventListener('click', (e) => { if(e.target === overlay) closeSearch(); });
     
+    // Proactively pre-load search datasets
+    loadSearchData(prefix);
+    
     input.addEventListener('input', (e) => {
-        const query = e.target.value.toLowerCase();
+        const query = e.target.value.toLowerCase().trim();
         if (!query) {
-            results.innerHTML = '<div class="search-placeholder">Type to search for posts...</div>';
+            results.innerHTML = `<div class="search-placeholder">${typePlaceholder}</div>`;
             return;
         }
 
-        if (typeof blogData === 'undefined') return;
+        // Keep cache populated
+        loadSearchData(prefix);
 
-        const filtered = blogData.filter(post => 
-            post.title.toLowerCase().includes(query) || 
-            post.summary.toLowerCase().includes(query) ||
-            post.tags.some(t => t.toLowerCase().includes(query))
+        const lang = labInfo.currentLang;
+
+        // 1. Search Blog
+        const blogMatches = (searchCache.blog || []).filter(item => 
+            (item.title && item.title.toLowerCase().includes(query)) || 
+            (item.summary && item.summary.toLowerCase().includes(query)) ||
+            (item.tags && item.tags.some(t => t.toLowerCase().includes(query)))
         );
 
-        if (filtered.length > 0) {
-            results.innerHTML = filtered.map(post => `
-                <a href="${prefix}${post.link}" class="search-result-item">
-                    <div class="res-title">${post.title}</div>
-                    <div class="res-meta">${post.date} • ${post.category}</div>
-                </a>
-            `).join('');
-        } else {
-            results.innerHTML = '<div class="search-placeholder">No results found.</div>';
+        // 2. Search Publications
+        const pubMatches = (searchCache.publications || []).filter(item => 
+            (item.title && item.title.toLowerCase().includes(query)) || 
+            (item.authors && item.authors.toLowerCase().includes(query)) ||
+            (item.venue && item.venue.toLowerCase().includes(query))
+        );
+
+        // 3. Search Projects
+        const projMatches = (searchCache.projects || []).filter(item => 
+            (item.title && item.title.toLowerCase().includes(query)) || 
+            (item.agency && item.agency.toLowerCase().includes(query)) ||
+            (item.pi && item.pi.toLowerCase().includes(query))
+        );
+
+        // 4. Search Team
+        let teamMatches = [];
+        if (searchCache.team) {
+            const allMembers = [
+                ...(searchCache.team.pi ? [searchCache.team.pi] : []),
+                ...(searchCache.team.postdocs || []),
+                ...(searchCache.team.phd || []),
+                ...(searchCache.team.masters || []),
+                ...(searchCache.team.researchers || []),
+                ...(searchCache.team.undergrads || [])
+            ];
+            teamMatches = allMembers.filter(item => 
+                (item.name && item.name.toLowerCase().includes(query)) ||
+                (item.name_ko && item.name_ko.toLowerCase().includes(query)) ||
+                (item.name_en && item.name_en.toLowerCase().includes(query)) ||
+                (item.bio && item.bio.toLowerCase().includes(query)) ||
+                (item.bio_ko && item.bio_ko.toLowerCase().includes(query)) ||
+                (item.bio_en && item.bio_en.toLowerCase().includes(query))
+            );
         }
+
+        const hasResults = blogMatches.length > 0 || pubMatches.length > 0 || projMatches.length > 0 || teamMatches.length > 0;
+
+        if (!hasResults) {
+            results.innerHTML = `<div class="search-placeholder">${noResultsText}</div>`;
+            return;
+        }
+
+        let html = '';
+
+        if (blogMatches.length > 0) {
+            html += `
+                <div class="search-section">
+                    <div class="search-section-title"><i class="fas fa-blog"></i> Blog (${blogMatches.length})</div>
+                    ${blogMatches.map(item => `
+                        <a href="${prefix}${item.link}" class="search-result-item">
+                            <div class="res-title">${item.title}</div>
+                            <div class="res-meta">${item.date} • ${item.category}</div>
+                        </a>
+                    `).join('')}
+                </div>
+            `;
+        }
+
+        if (pubMatches.length > 0) {
+            html += `
+                <div class="search-section">
+                    <div class="search-section-title"><i class="fas fa-file-alt"></i> Publications (${pubMatches.length})</div>
+                    ${pubMatches.map(item => {
+                        const doi = item.doi || '#';
+                        const doiLink = doi !== '#' ? (doi.startsWith('http') ? doi : 'https://doi.org/' + doi) : '#';
+                        return `
+                            <a href="${prefix}publications.html" class="search-result-item">
+                                <div class="res-title">${item.title}</div>
+                                <div class="res-meta">${item.authors || ''} • ${item.venue || ''} (${item.year || ''})</div>
+                            </a>
+                        `;
+                    }).join('')}
+                </div>
+            `;
+        }
+
+        if (projMatches.length > 0) {
+            html += `
+                <div class="search-section">
+                    <div class="search-section-title"><i class="fas fa-tasks"></i> Projects (${projMatches.length})</div>
+                    ${projMatches.map(item => `
+                        <a href="${prefix}projects.html" class="search-result-item">
+                            <div class="res-title">${item.title}</div>
+                            <div class="res-meta">PI: ${item.pi} • Agency: ${item.agency} • ${item.period}</div>
+                        </a>
+                    `).join('')}
+                </div>
+            `;
+        }
+
+        if (teamMatches.length > 0) {
+            html += `
+                <div class="search-section">
+                    <div class="search-section-title"><i class="fas fa-user-friends"></i> Team Members (${teamMatches.length})</div>
+                    ${teamMatches.map(item => {
+                        const name = item[`name_${lang}`] || item.name;
+                        const role = item[`title_${lang}`] || item.title || 'Member';
+                        const bio = item[`bio_${lang}`] || item.bio || '';
+                        return `
+                            <a href="${prefix}team.html" class="search-result-item">
+                                <div class="res-title">${name}</div>
+                                <div class="res-meta">${role} • ${bio.length > 60 ? bio.substring(0, 60) + '...' : bio}</div>
+                            </a>
+                        `;
+                    }).join('')}
+                </div>
+            `;
+        }
+
+        results.innerHTML = html;
     });
 }
 
@@ -228,3 +382,52 @@ function handleScrollHeader() {
         }
     });
 }
+
+function applyLanguageTranslations() {
+    // Check if labInfo is loaded
+    if (typeof labInfo === 'undefined') return;
+    
+    const info = labInfo.get();
+    if (!info || !info.translations) return;
+    
+    // 1. Translate elements with data-translate attribute
+    document.querySelectorAll('[data-translate]').forEach(el => {
+        const key = el.getAttribute('data-translate');
+        if (info.translations[key]) {
+            const translation = info.translations[key];
+            if (translation.includes('<br>') || translation.includes('<i>') || translation.includes('<b>')) {
+                el.innerHTML = translation;
+            } else {
+                el.textContent = translation;
+            }
+        }
+    });
+
+    // 2. Translate elements with data-translate-list attribute
+    document.querySelectorAll('[data-translate-list]').forEach(el => {
+        const key = el.getAttribute('data-translate-list');
+        const listData = info[key];
+        if (listData && Array.isArray(listData)) {
+            el.innerHTML = listData.map(item => `<li>${item}</li>`).join('');
+        }
+    });
+
+    fillStats();
+}
+
+// 논문 수·인용 수를 lab_info.js(stats)와 publications_data.js 한 곳에서 채웁니다.
+function fillStats() {
+    if (typeof labInfo === 'undefined') return;
+    const stats = labInfo.stats || {};
+    const values = { citations: stats.citations };
+    if (typeof publicationsData !== 'undefined') {
+        // 권형욱 교수 논문 수: 연구실(SNBL) 논문 + 저자 목록에 교수님(Kwon, H.)이 있는 연구소 논문
+        const isPI = p => (p.labs || []).includes('SNBL') || /Kwon, H\.(?!-I)/.test(p.authors || '');
+        values.publications = publicationsData.filter(isPI).length + '+';
+    }
+    document.querySelectorAll('[data-stat]').forEach(el => {
+        const v = values[el.getAttribute('data-stat')];
+        if (v) el.textContent = v;
+    });
+}
+

@@ -1113,3 +1113,147 @@ color: var(--white);
 .bg-white {
     background-color: var(--white);
 }
+
+/* ----------------------------------
+   Leadership (PI Brief Card)
+---------------------------------- */
+.pi-brief-card {
+    background: var(--white);
+    border-radius: 24px;
+    padding: 3.5rem;
+    border: 1px solid var(--border-color);
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 4rem;
+    align-items: center;
+    margin-bottom: 4rem;
+    box-shadow: var(--shadow-md);
+}
+
+.pi-brief-sidebar {
+    text-align: center;
+    border-right: 1px solid var(--border-color);
+    padding-right: 4rem;
+}
+
+.pi-brief-avatar-icon {
+    font-size: 6rem;
+    color: var(--accent-color);
+    margin-bottom: 1.5rem;
+}
+
+.pi-brief-name {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.pi-brief-role {
+    color: var(--accent-color);
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+
+.pi-brief-stats {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    font-size: 1.1rem;
+}
+
+.pi-brief-stat-box {
+    text-align: center;
+}
+
+.pi-brief-stat-val {
+    display: block;
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--primary-color);
+}
+
+.pi-brief-stat-lbl {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+
+.pi-brief-content h4 {
+    margin-bottom: 1.2rem;
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pi-brief-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 2rem;
+}
+
+.pi-brief-list li {
+    margin-bottom: 0.6rem;
+    font-size: 0.95rem;
+}
+
+.pi-brief-honors {
+    font-size: 0.95rem;
+    color: var(--text-main);
+    margin-bottom: 1.5rem;
+}
+
+.pi-brief-btn {
+    padding: 0.6rem 1.5rem;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 992px) {
+    .pi-brief-card {
+        grid-template-columns: 1fr;
+        padding: 2rem;
+        gap: 2rem;
+    }
+    .pi-brief-sidebar {
+        border-right: none;
+        border-bottom: 1px solid var(--border-color);
+        padding-right: 0;
+        padding-bottom: 2rem;
+    }
+}
+
+/* ----------------------------------
+   Team Page Components
+---------------------------------- */
+.member-bio-new {
+    margin-bottom: 1.5rem;
+}
+
+.member-papers-box {
+    text-align: left;
+    background: var(--bg-gray);
+    padding: 1rem;
+    border-radius: 12px;
+}
+
+.member-papers-title {
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: var(--accent-color);
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+.member-papers-list {
+    list-style: none;
+    padding: 0;
+    font-size: 0.8rem;
+    line-height: 1.4;
+}
+
+.member-papers-list li {
+    margin-bottom: 0.4rem;
+    padding-left: 10px;
+    border-left: 2px solid var(--border-color);
+}
+
+
