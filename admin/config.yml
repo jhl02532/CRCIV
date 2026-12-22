@@ -63,7 +63,6 @@ collections:
               - {label: "과제 구분", name: "category", widget: "string"}
               - {label: "과제명", name: "title", widget: "string"}
               - {label: "수행 기간 (예: 2024-01-01~2024-12-31)", name: "period", widget: "string"}
-              - {label: "연구비", name: "funding", widget: "string", required: false}
 
   - name: "team_data"
     label: "연구팀 소개 (Team)"

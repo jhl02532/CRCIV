@@ -182,7 +182,6 @@ def process_projects():
         category = row.get('D')
         title = row.get('F')
         period = row.get('G')
-        funding = row.get('H')
         
         # Validation checks
         if not title or title == "과제명" or title.startswith("[연구"):
@@ -201,11 +200,13 @@ def process_projects():
             "category": str(category or "기타 R&D").strip(),
             "title": str(title).strip(),
             "period": str(period or "").strip(),
-            "funding": str(funding or "0").strip()
         }
+        # 과제별 금액(엑셀 H열)은 공개 사이트에 싣지 않는다
         prev = existing.get((item["title"], item["period"]))
         if prev:
             for k, v in prev.items():
+                if k == 'funding':
+                    continue
                 item.setdefault(k, v)  # 번역 등 수작업 필드 유지
         projects.append(item)
         
