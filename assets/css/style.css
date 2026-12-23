@@ -120,8 +120,37 @@ header.scrolled {
     color: var(--primary-color);
 }
 
-.logo span {
+.logo-mark span {
     color: var(--accent-color);
+}
+
+/* 로고 옆 연구실 이름(감각인지뇌과학연구실 SNBL). 좁은 화면에서는 약칭만 */
+.logo { gap: 0.85rem; }
+.logo-lab {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 175px;
+    padding-left: 0.85rem;
+    border-left: 1px solid var(--border-color);
+    line-height: 1.2;
+    text-decoration: none;
+    color: var(--text-muted);
+}
+.logo-lab-name { font-size: 0.74rem; font-weight: 600; white-space: normal; }
+.logo-lab-abbr { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; color: var(--accent-color); }
+.logo-lab:hover .logo-lab-name { color: var(--text-main); }
+@media (max-width: 1280px) {
+    .logo-lab-name { display: none; }
+    .logo-lab-abbr { font-size: 0.78rem; }
+}
+@media (max-width: 768px) {
+    .logo { gap: 0.55rem; margin-right: 0.75rem; }
+    .logo-lab { padding-left: 0.55rem; }
+    .logo-lab-abbr { font-size: 0.7rem; }
+}
+@media (max-width: 340px) {
+    .logo-lab { display: none; }
 }
 
 #main-nav {

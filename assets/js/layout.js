@@ -57,7 +57,8 @@ function injectHeader(prefix) {
 
     header.innerHTML = `
         <div class="logo">
-            <a href="${prefix}index.html" aria-label="${escapeHtml(info.abbreviation)} ${isEn() ? 'home' : '홈'}">${info.abbreviation.replace(/IV$/, '')}<span>IV</span></a>
+            <a href="${prefix}index.html" class="logo-mark" aria-label="${escapeHtml(info.abbreviation)} ${isEn() ? 'home' : '홈'}">${info.abbreviation.replace(/IV$/, '')}<span>IV</span></a>
+            ${info.lab ? `<a href="${prefix}team.html" class="logo-lab" title="${escapeHtml(info.lab.name)} (${escapeHtml(info.lab.abbr)})"><span class="logo-lab-name">${escapeHtml(info.lab.name)}</span><span class="logo-lab-abbr">${escapeHtml(info.lab.abbr)}</span></a>` : ''}
         </div>
         
         <nav id="main-nav">

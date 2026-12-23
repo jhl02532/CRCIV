@@ -21,6 +21,7 @@ const labInfo = {
         name: "Convergence Research Center for Insect Vector",
         abbreviation: "CRCIV",
         koreanName: "매개체감염병연구소",
+        lab: { abbr: "SNBL", name: "감각인지뇌과학연구실" },
         university: "인천대학교",
         director: "권형욱 교수",
         address: "인천광역시 연수구 하모니로 265 인천대학교 41호관(바이오컴플렉스) 501호",
@@ -98,6 +99,7 @@ const labInfo = {
     en: {
         name: "Convergence Research Center for Insect Vector",
         abbreviation: "CRCIV",
+        lab: { abbr: "SNBL", name: "Sensory Neurobiology Brain Laboratory" },
         koreanName: "CRCIV",
         university: "Incheon National University",
         director: "Prof. Hyung Wook Kwon",
