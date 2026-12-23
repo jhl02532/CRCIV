@@ -553,7 +553,7 @@ footer .social-links a:hover {
 .hero-content {
     position: relative;
     z-index: 10;
-    padding: 0 2rem;
+    padding: 80px 2rem 0; /* 고정 머리글(80px) 아래에서 가운데 정렬 */
 }
 
 
@@ -564,6 +564,28 @@ footer .social-links a:hover {
     letter-spacing: -1px; 
     color: var(--white);
     animation: fadeDown 1s ease-out;
+}
+
+.hero-badge {
+    display: inline-block;
+    margin-bottom: 1.25rem;
+    padding: 0.4rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #e2e8f0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    animation: fadeDown 1s ease-out;
+}
+
+.hero-lab {
+    margin: -0.5rem 0 1.5rem;
+    color: #e2e8f0;
+    font-size: 1.15rem;
+    font-weight: 600;
+    animation: fadeDown 1s ease-out 0.15s backwards;
 }
 
 .hero p { 
@@ -1303,6 +1325,9 @@ body.no-scroll { overflow: hidden; }
     .projects-stats-grid { grid-template-columns: repeat(2, 1fr); padding: 0 1rem; margin-top: -2rem; gap: 1rem; }
     .hero-content { padding-top: 80px; }
     .hero p { font-size: 1.05rem; }
+    .hero-badge { font-size: 0.78rem; padding: 0.35rem 0.8rem; }
+    .hero-lab { font-size: 0.98rem; }
+    .hero p br { display: none; }
 }
 [data-theme="dark"] .btn-primary, [data-theme="dark"] .submit-btn { color: #0f172a; }
 /* English: hide Korean source text until translations are applied (failsafe in <head> script) */
