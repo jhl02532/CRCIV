@@ -695,6 +695,7 @@ color: var(--white);
 }
 
 .projects-hero h1 {
+    color: #fff; /* 공통 제목색(남색)이 어두운 배경 위에서 흐리게 보이지 않도록 */
     font-size: 4rem;
     font-weight: 800;
     margin-bottom: 1.5rem;
@@ -703,6 +704,7 @@ color: var(--white);
 }
 
 .projects-hero .subtitle {
+    color: #fff;
     font-size: 1.4rem;
     opacity: 1;
     max-width: 900px;

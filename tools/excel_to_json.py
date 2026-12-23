@@ -160,6 +160,9 @@ def fetch_paper_metadata(title):
 # - 제목 앞의 관리용 꼬리표([e-나라도움], [연구,072], [일반연구])와 끝의 (AROMI)는 화면에 싣지 않는다
 PROJECT_EXCLUDE = re.compile(r'_연구소지원사업$|^국가연구개발사업-')
 
+PI_FIX = {'김현지': '권형욱'}
+PI_EN = {'권형욱': 'Hyung Wook Kwon', '이명렬': 'Myung-Lyeol Lee', '배양섭': 'Yang-Seop Bae', '최병조': 'Byung-Cho Choi'}
+
 def _project_key(title):
     t = re.sub(r'^\s*(\[[^\]]*\]\s*)+', '', str(title or ''))
     t = re.sub(r'\s*\(AROMI\)\s*$', '', t)
@@ -175,7 +178,12 @@ def merge_projects(items):
     for key, rows in groups.items():
         rows.sort(key=lambda r: r.get('period', ''))
         base = dict(rows[0])  # 첫 연차의 기관·사업 구분을 대표로 쓴다
-        base['title'] = key
+        # 연구책임자: 엑셀 A열에는 실무 담당자가 적힌 연차가 섞여 있다.
+        # 한 연차라도 권형욱이면 권형욱, 김현지(박사후 연구원) 이름은 권형욱 과제로 본다(사용자 확인, 2026-12-23)
+        pis = [PI_FIX.get(r.get('pi'), r.get('pi')) for r in rows]
+        base['pi'] = '권형욱' if '권형욱' in pis else pis[0]
+        base['pi_en'] = PI_EN.get(base['pi'], base.get('pi_en'))
+        base['title'] = key.replace('말라리라', '말라리아')  # 엑셀 원본 오타
         starts = [r['period'].split('~')[0].strip() for r in rows if '~' in r.get('period', '')]
         ends = [r['period'].split('~')[1].strip() for r in rows if '~' in r.get('period', '')]
         if starts and ends:

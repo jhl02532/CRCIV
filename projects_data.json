@@ -72,7 +72,7 @@
       "pi": "이명렬",
       "agency": "국립농업과학원",
       "category": "핵심전략융복합 현안 및 미래 신산업 기술 개발",
-      "title": "국내 서식 말라리라 매개 모기(Anopheles) 형태 및 분자생물학적 분류 연구",
+      "title": "국내 서식 말라리아 매개 모기(Anopheles) 형태 및 분자생물학적 분류 연구",
       "period": "2021-03-02~2021-12-31",
       "title_en": "Morphological and Molecular Classification of Malaria Vector Mosquitoes (Anopheles) in Korea",
       "agency_en": "National Institute of Agricultural Sciences (NAS)",
@@ -137,7 +137,7 @@
       "pi_en": "Hyung Wook Kwon"
     },
     {
-      "pi": "김현지",
+      "pi": "권형욱",
       "agency": "(재)한국여성과학기술인지원센터",
       "category": "여성과학기술인R&D경력복귀지원사업",
       "title": "꿀벌 분자유전육종 기반조성 및 유전체 기반 대체사료 개발",
@@ -145,7 +145,7 @@
       "title_en": "Foundations for Molecular Genetic Breeding of Honey Bees and Development of Genome-Informed Substitute Diets",
       "agency_en": "Korea Center for Women in Science, Engineering and Technology (WISET)",
       "category_en": "R&D Career Return Program for Women in Science and Technology",
-      "pi_en": "Hyunjee Kim",
+      "pi_en": "Hyung Wook Kwon",
       "years": 3
     },
     {
@@ -171,7 +171,7 @@
       "pi_en": "Hyung Wook Kwon"
     },
     {
-      "pi": "이명렬",
+      "pi": "권형욱",
       "agency": "국립농업과학원",
       "category": "핵심전략융복합 현안 및 미래 신산업 기술 개발",
       "title": "꿀벌의 기후변화 비적응과 관련한 분자신경 마커 분석 및 반응 예측 모델 개발",
@@ -179,7 +179,7 @@
       "title_en": "Molecular Neural Markers of Honey Bee Maladaptation to Climate Change and Development of Response Prediction Models",
       "agency_en": "National Institute of Agricultural Sciences (NAS)",
       "category_en": "Core Strategic Convergence Technology Development for Current Issues and Future New Industries",
-      "pi_en": "Myung-Lyeol Lee",
+      "pi_en": "Hyung Wook Kwon",
       "years": 3
     },
     {
@@ -206,7 +206,7 @@
       "pi_en": "Hyung Wook Kwon"
     },
     {
-      "pi": "김현지",
+      "pi": "권형욱",
       "agency": "인천대학교",
       "category": "특별과제",
       "title": "독일바퀴 먹이습성을 이용한 유인제 및 기피제 개발",
@@ -214,7 +214,7 @@
       "title_en": "Development of Attractants and Repellents Based on the Feeding Habits of the German Cockroach",
       "agency_en": "Incheon National University",
       "category_en": "Special Project",
-      "pi_en": "Hyunjee Kim"
+      "pi_en": "Hyung Wook Kwon"
     },
     {
       "pi": "권형욱",
@@ -229,7 +229,7 @@
       "years": 4
     },
     {
-      "pi": "김현지",
+      "pi": "권형욱",
       "agency": "농촌진흥청",
       "category": "농업정책지원기술개발",
       "title": "생태별 모기 발생패턴 분석 및 온도와 모기 생리 파라메터 연구를 통한 감염병 예측모델 적용",
@@ -237,7 +237,7 @@
       "title_en": "Infectious Disease Prediction Modeling Based on Habitat-Specific Mosquito Occurrence Patterns and Temperature-Dependent Physiological Parameters",
       "agency_en": "Rural Development Administration (RDA)",
       "category_en": "Agricultural Policy Support Technology Development",
-      "pi_en": "Hyunjee Kim",
+      "pi_en": "Hyung Wook Kwon",
       "years": 2
     },
     {
@@ -286,7 +286,7 @@
       "pi_en": "Hyung Wook Kwon"
     },
     {
-      "pi": "배양섭",
+      "pi": "권형욱",
       "agency": "인천대학교 산학협력단",
       "category": "대학연구활동지원사업",
       "title": "융복합기반기술을 이용한 감염병 매개곤충 제어 플랫폼 구축",
@@ -294,11 +294,11 @@
       "title_en": "Establishment of a Disease Vector Insect Control Platform Using Convergence Technologies",
       "agency_en": "Incheon National University Industry-Academic Cooperation Foundation",
       "category_en": "University Research Activity Support Program",
-      "pi_en": "Yang-Seop Bae",
+      "pi_en": "Hyung Wook Kwon",
       "years": 7
     },
     {
-      "pi": "최병조",
+      "pi": "권형욱",
       "agency": "농촌진흥청",
       "category": "농업정책지원기술개발",
       "title": "이상기상 대응 꿀벌의 비적응 경보시스템 구축",
@@ -306,7 +306,7 @@
       "title_en": "Development of a Maladaptation Warning System for Honey Bees under Abnormal Weather",
       "agency_en": "Rural Development Administration (RDA)",
       "category_en": "Agricultural Policy Support Technology Development",
-      "pi_en": "Byung-Cho Choi",
+      "pi_en": "Hyung Wook Kwon",
       "years": 4
     },
     {
@@ -344,7 +344,7 @@
       "pi_en": "Hyung Wook Kwon"
     },
     {
-      "pi": "김현지",
+      "pi": "권형욱",
       "agency": "인천대학교 산학협력단",
       "category": "대학연구활동지원사업",
       "title": "잡스뉴올킬스마트유제(델타메트린)제품의 살충효과 평가",
@@ -352,10 +352,10 @@
       "title_en": "Evaluation of the Insecticidal Efficacy of Jabs New All-Kill Smart EC (Deltamethrin)",
       "agency_en": "Incheon National University Industry-Academic Cooperation Foundation",
       "category_en": "University Research Activity Support Program",
-      "pi_en": "Hyunjee Kim"
+      "pi_en": "Hyung Wook Kwon"
     },
     {
-      "pi": "김현지",
+      "pi": "권형욱",
       "agency": "농촌진흥청",
       "category": "농업정책지원기술개발",
       "title": "질병저항성 꿀벌 계통의 저항성 유전체 발굴 및 발현 메커니즘 분석",
@@ -363,7 +363,7 @@
       "title_en": "Discovery of Resistance Genes and Analysis of Their Expression Mechanisms in Disease-Resistant Honey Bee Lines",
       "agency_en": "Rural Development Administration (RDA)",
       "category_en": "Agricultural Policy Support Technology Development",
-      "pi_en": "Hyunjee Kim",
+      "pi_en": "Hyung Wook Kwon",
       "years": 2
     },
     {
@@ -389,7 +389,7 @@
       "pi_en": "Hyung Wook Kwon"
     },
     {
-      "pi": "김현지",
+      "pi": "권형욱",
       "agency": "농촌진흥청",
       "category": "농업정책지원기술개발",
       "title": "한강 야생벌 살리기 기본구상 용역",
@@ -397,7 +397,7 @@
       "title_en": "Basic Master Plan for Wild Bee Conservation along the Hangang River",
       "agency_en": "Rural Development Administration (RDA)",
       "category_en": "Agricultural Policy Support Technology Development",
-      "pi_en": "Hyunjee Kim"
+      "pi_en": "Hyung Wook Kwon"
     },
     {
       "pi": "권형욱",
