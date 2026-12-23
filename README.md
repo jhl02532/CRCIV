@@ -18,6 +18,8 @@ CRCIV의 공식 홈페이지입니다. 곤충 감각생리, 질병 매개체 제
 - **research.html** - 5대 연구 분야 상세 소개
 - **publications.html** - 논문 및 출판물 목록
 - **team.html** - 연구팀 소개
+  - 구성원은 `team_data.json`에서 고칩니다. 졸업생은 `"alumni"` 배열에 넣으면 팀원 페이지 맨 아래 **Alumni** 칸에 나타납니다(비어 있으면 숨김).
+    예: `{"name_ko": "홍길동", "name_en": "Gil-Dong Hong", "degree_ko": "박사 (2020)", "degree_en": "Ph.D. (2020)", "now_ko": "○○대학교 조교수", "now_en": "Assistant Professor, ○○ University"}`
 - **newsletter.html** - 연구소 소식지 CRCIV MAGAZINE (PDF)
 - **contact.html** - 연락처 및 문의
 

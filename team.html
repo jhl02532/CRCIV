@@ -226,6 +226,22 @@
             font-weight: bold;
         }
 
+        /* Alumni: 사진 없이 이름·학위(연도)·현재 소속만 짧게 */
+        .alumni-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 1rem;
+        }
+        .alumni-card {
+            padding: 1.1rem 1.25rem;
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            background: var(--bg-light);
+        }
+        .alumni-name { font-weight: 700; color: var(--text-main); }
+        .alumni-degree { margin-top: 0.2rem; font-size: 0.9rem; color: var(--accent-color); font-weight: 600; }
+        .alumni-now { margin-top: 0.4rem; font-size: 0.9rem; color: var(--text-muted); }
+
         .member-grid-full {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -347,6 +363,8 @@
                 teamMasters: "석사과정",
                 teamResearchers: "연구원",
                 teamUndergrads: "학부 연구생",
+                teamAlumni: "Alumni (졸업생)",
+                alumniNow: "현재",
                 linkEmailLabel: "이메일",
                 linkScholarLabel: "Google Scholar",
                 linkResearchGateLabel: "ResearchGate"
@@ -366,6 +384,8 @@
                 teamMasters: "Master's Students",
                 teamResearchers: "Researchers",
                 teamUndergrads: "Undergraduate Researchers",
+                teamAlumni: "Alumni",
+                alumniNow: "Now",
                 linkEmailLabel: "Email",
                 linkScholarLabel: "Google Scholar",
                 linkResearchGateLabel: "ResearchGate"
@@ -507,6 +527,24 @@
                 `;
                 sectionsContainer.appendChild(section);
             });
+
+            // Alumni: team_data.json의 "alumni" 배열 (name_ko/name_en, degree_ko/degree_en, now_ko/now_en). 비어 있으면 숨김
+            const alumni = teamData.alumni;
+            if (Array.isArray(alumni) && alumni.length) {
+                const section = document.createElement('section');
+                section.setAttribute('aria-labelledby', 'team-alumni-title');
+                section.innerHTML = `
+                    <h2 class="category-title" id="team-alumni-title" data-translate="teamAlumni">${escapeHtml(t('teamAlumni'))}</h2>
+                    <div class="alumni-grid">${alumni.map(a => `
+                        <div class="alumni-card">
+                            <div class="alumni-name">${escapeHtml(L(a, 'name'))}</div>
+                            ${L(a, 'degree') ? `<div class="alumni-degree">${escapeHtml(L(a, 'degree'))}</div>` : ''}
+                            ${L(a, 'now') ? `<div class="alumni-now">${escapeHtml(t('alumniNow'))}: ${escapeHtml(L(a, 'now'))}</div>` : ''}
+                        </div>`).join('')}
+                    </div>
+                `;
+                sectionsContainer.appendChild(section);
+            }
         }
     </script>
 </body>
