@@ -124,6 +124,22 @@
         "BMC Genomics (2025): Transcriptome analysis of the hypopharyngeal gland of Apis mellifera",
         "Pathogens (2024): Gut microbiota of Apis mellifera at selected ontogenetic stages"
       ]
+    },
+    {
+      "name": "Ulziijargal Bayarsaikhan",
+      "name_ko": "울지자르갈 (Ulziijargal Bayarsaikhan)",
+      "name_en": "Ulziijargal Bayarsaikhan",
+      "title": "Postdoctoral Researcher",
+      "title_ko": "박사후 연구원",
+      "title_en": "Postdoctoral Researcher",
+      "bio": "박사, 곤충 분류학 및 형태학 전문가. 나방(불나방아과 등)의 분류와 신종 기재, 등에모기(Culicoides) 감각기관의 형태 연구를 수행합니다.",
+      "bio_ko": "박사, 곤충 분류학 및 형태학 전문가. 나방(불나방아과 등)의 분류와 신종 기재, 등에모기(Culicoides) 감각기관의 형태 연구를 수행합니다.",
+      "bio_en": "Ph.D., specialist in insect taxonomy and morphology. Works on the systematics and new-species descriptions of moths (e.g., Arctiinae) and on the sensory morphology of biting midges (Culicoides).",
+      "papers": [
+        "Journal of Medical Entomology (2026): Antennal and maxillary palp sensilla in three East Asian Culicoides",
+        "Journal of Asia-Pacific Biodiversity (2024): An annotated checklist of the Arctiinae of Korea",
+        "ZooKeys (2026): Tribe Artonini in Korea (Lepidoptera, Zygaenidae)"
+      ]
     }
   ],
   "phd": [
@@ -193,43 +209,61 @@
   ],
   "researchers": [
     {
-      "name": "이민혁 (Min-Hyuk Lee)",
-      "name_ko": "이민혁",
-      "name_en": "Min-Hyuk Lee",
+      "name": "김연주 (Yeon-Ju Kim)",
+      "name_ko": "김연주",
+      "name_en": "Yeon-Ju Kim",
       "title": "Researcher",
       "title_ko": "연구원",
       "title_en": "Researcher",
-      "bio": "연구원, 실험실 데이터 관리 및 연구 프로젝트 지원.",
-      "bio_ko": "연구원, 실험실 데이터 관리 및 연구 프로젝트 지원.",
-      "bio_en": "Researcher, supporting lab data management and research project operations.",
+      "bio": "연구원, 연구소 행정 및 교육 담당(세미나 개최, 학회 관리 등).",
+      "bio_ko": "연구원, 연구소 행정 및 교육 담당(세미나 개최, 학회 관리 등).",
+      "bio_en": "Researcher in charge of the center's administration and education programs, including organizing seminars and managing conferences.",
       "image": ""
     }
   ],
-  "undergrads": [
+  "undergrads": [],
+  "alumni": [
     {
-      "name": "김유진 (Yu-Jin Kim)",
-      "name_ko": "김유진",
-      "name_en": "Yu-Jin Kim",
-      "title": "Undergraduate Researcher",
-      "title_ko": "학부 연구생",
-      "title_en": "Undergraduate Researcher",
-      "bio": "학부연구생, 곤충 분자 생물학 기초 실험 지원.",
-      "bio_ko": "학부연구생, 곤충 분자 생물학 기초 실험 지원.",
-      "bio_en": "Undergraduate Researcher, supporting fundamental molecular biology assays.",
-      "image": ""
+      "name_ko": "임수호",
+      "name_en": "Sooho Lim",
+      "degree_ko": "석사 졸업",
+      "degree_en": "M.S."
     },
     {
-      "name": "정은찬 (Eun-Chan Jeong)",
-      "name_ko": "정은찬",
-      "name_en": "Eun-Chan Jeong",
-      "title": "Undergraduate Researcher",
-      "title_ko": "학부 연구생",
-      "title_en": "Undergraduate Researcher",
-      "bio": "학부연구생, 스마트 트랩 데이터 수집 및 분석 지원.",
-      "bio_ko": "학부연구생, 스마트 트랩 데이터 수집 및 분석 지원.",
-      "bio_en": "Undergraduate Researcher, assisting smart trap field data collection and analytics.",
-      "image": ""
+      "name_ko": "이수진",
+      "name_en": "Sujin Lee",
+      "degree_ko": "석사 졸업",
+      "degree_en": "M.S."
+    },
+    {
+      "name_ko": "한기윤",
+      "name_en": "Giyoun Han",
+      "degree_ko": "석사 졸업",
+      "degree_en": "M.S."
+    },
+    {
+      "name_ko": "윤유미",
+      "name_en": "Yumi Yun",
+      "degree_ko": "석사 졸업",
+      "degree_en": "M.S."
+    },
+    {
+      "name_ko": "이다인",
+      "name_en": "Dain Lee",
+      "degree_ko": "석사 졸업",
+      "degree_en": "M.S."
+    },
+    {
+      "name_ko": "이승하",
+      "name_en": "Seungha Lee",
+      "degree_ko": "석사 졸업",
+      "degree_en": "M.S."
+    },
+    {
+      "name_ko": "최윤성",
+      "name_en": "Yoonsung Choi",
+      "degree_ko": "석사 졸업",
+      "degree_en": "M.S."
     }
-  ],
-  "alumni": []
+  ]
 }
