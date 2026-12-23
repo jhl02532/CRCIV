@@ -229,7 +229,7 @@
         /* Alumni: 사진 없이 이름·학위(연도)·현재 소속만 짧게 */
         .alumni-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
             gap: 1rem;
         }
         .alumni-card {
@@ -240,6 +240,7 @@
         }
         .alumni-name { font-weight: 700; color: var(--text-main); }
         .alumni-degree { margin-top: 0.2rem; font-size: 0.9rem; color: var(--accent-color); font-weight: 600; }
+        .alumni-thesis { margin-top: 0.5rem; font-size: 0.86rem; line-height: 1.5; color: var(--text-muted); }
         .alumni-now { margin-top: 0.4rem; font-size: 0.9rem; color: var(--text-muted); }
 
         .member-grid-full {
@@ -539,6 +540,7 @@
                         <div class="alumni-card">
                             <div class="alumni-name">${escapeHtml(L(a, 'name'))}</div>
                             ${L(a, 'degree') ? `<div class="alumni-degree">${escapeHtml(L(a, 'degree'))}</div>` : ''}
+                            ${L(a, 'thesis') ? `<div class="alumni-thesis">${escapeHtml(L(a, 'thesis'))}</div>` : ''}
                             ${L(a, 'now') ? `<div class="alumni-now">${escapeHtml(t('alumniNow'))}: ${escapeHtml(L(a, 'now'))}</div>` : ''}
                         </div>`).join('')}
                     </div>

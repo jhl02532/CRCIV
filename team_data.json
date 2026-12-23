@@ -224,46 +224,66 @@
   "undergrads": [],
   "alumni": [
     {
-      "name_ko": "임수호",
-      "name_en": "Sooho Lim",
-      "degree_ko": "석사 졸업",
-      "degree_en": "M.S."
-    },
-    {
-      "name_ko": "이수진",
-      "name_en": "Sujin Lee",
-      "degree_ko": "석사 졸업",
-      "degree_en": "M.S."
-    },
-    {
-      "name_ko": "한기윤",
-      "name_en": "Giyoun Han",
-      "degree_ko": "석사 졸업",
-      "degree_en": "M.S."
+      "name_ko": "이다인",
+      "name_en": "Dain Lee",
+      "degree_ko": "석사 · 2025년 8월",
+      "degree_en": "M.S., August 2025",
+      "thesis": "Social communication in honey bees: mechanisms of queen pheromone perception by olfactory receptor",
+      "thesis_en": "Social communication in honey bees: mechanisms of queen pheromone perception by olfactory receptor"
     },
     {
       "name_ko": "윤유미",
       "name_en": "Yumi Yun",
-      "degree_ko": "석사 졸업",
-      "degree_en": "M.S."
-    },
-    {
-      "name_ko": "이다인",
-      "name_en": "Dain Lee",
-      "degree_ko": "석사 졸업",
-      "degree_en": "M.S."
-    },
-    {
-      "name_ko": "이승하",
-      "name_en": "Seungha Lee",
-      "degree_ko": "석사 졸업",
-      "degree_en": "M.S."
+      "degree_ko": "석사 · 2025년 2월",
+      "degree_en": "M.S., February 2025",
+      "thesis": "Development of a biomarker-based model for inferring biological age in honeybee workers (Apis mellifera)",
+      "thesis_en": "Development of a biomarker-based model for inferring biological age in honeybee workers (Apis mellifera)",
+      "thesis_ko": "생체표지자 기반의 양봉꿀벌(Apis mellifera) 일벌의 생리적 일령 추정 모델 개발"
     },
     {
       "name_ko": "최윤성",
       "name_en": "Yoonsung Choi",
-      "degree_ko": "석사 졸업",
-      "degree_en": "M.S."
+      "degree_ko": "석사 · 2025년 2월",
+      "degree_en": "M.S., February 2025",
+      "thesis": "Evaluation of Temperature, Humidity and Chemical Control for Establishing Integrated Pest Management (IPM) to Tyrophagus putrescentiae",
+      "thesis_en": "Evaluation of Temperature, Humidity and Chemical Control for Establishing Integrated Pest Management (IPM) to Tyrophagus putrescentiae",
+      "thesis_ko": "긴털가루진드기에 대한 통합적 방제전략 수립을 위한 물리적·화학적 방제방법 평가"
+    },
+    {
+      "name_ko": "이승하",
+      "name_en": "Seungha Lee",
+      "degree_ko": "석사 · 2023년 2월",
+      "degree_en": "M.S., February 2023",
+      "thesis": "Functional analysis of olfactory receptors that detects disease (chalkbrood) smell in honey bees, Apis mellifera L.",
+      "thesis_en": "Functional analysis of olfactory receptors that detects disease (chalkbrood) smell in honey bees, Apis mellifera L.",
+      "thesis_ko": "꿀벌의 질병(백묵병) 냄새를 감지하는 양봉꿀벌 후각 수용체의 기능 분석"
+    },
+    {
+      "name_ko": "이수진",
+      "name_en": "Sujin Lee",
+      "degree_ko": "석사 · 2021년",
+      "degree_en": "M.S., 2021",
+      "thesis": "The study on volatile organic compounds as hygienic and pollination cues in Apis mellifera L.",
+      "thesis_en": "The study on volatile organic compounds as hygienic and pollination cues in Apis mellifera L.",
+      "thesis_ko": "양봉꿀벌의 위생행동 및 화분매개 신호에 관련된 휘발성 유기 화합물 연구"
+    },
+    {
+      "name_ko": "한기윤",
+      "name_en": "Giyoun Han",
+      "degree_ko": "석사 · 2020년 8월",
+      "degree_en": "M.S., August 2020",
+      "thesis": "The effect of umami receptor (AmGr10) expression levels on growth and transcriptome in the hypopharyngeal glands of the western honey bees, Apis mellifera L.",
+      "thesis_en": "The effect of umami receptor (AmGr10) expression levels on growth and transcriptome in the hypopharyngeal glands of the western honey bees, Apis mellifera L.",
+      "thesis_ko": "양봉꿀벌의 감칠맛 수용체(AmGr10) 발현량이 하인두샘의 성장과 전사체에 미치는 영향"
+    },
+    {
+      "name_ko": "임수호",
+      "name_en": "Sooho Lim",
+      "degree_ko": "석사 · 2020년 2월",
+      "degree_en": "M.S., February 2020",
+      "thesis": "The negative effect of τ-fluvalinate contact on olfactory learning mechanism in foragers of the western honey bees, Apis mellifera L.",
+      "thesis_en": "The negative effect of τ-fluvalinate contact on olfactory learning mechanism in foragers of the western honey bees, Apis mellifera L.",
+      "thesis_ko": "양봉꿀벌 외역봉의 후각 학습 기작에 타우-플루발린에이트 접촉이 미치는 부정적인 영향"
     }
   ]
 }
