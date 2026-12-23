@@ -59,8 +59,15 @@ body {
     color: var(--text-main); 
     line-height: 1.6; 
     overflow-x: hidden;
+    /* 한글은 단어(어절) 단위로만 줄바꿈하고, 칸보다 긴 URL·DOI 같은 문자열만 예외로 끊는다 */
+    word-break: keep-all;
+    overflow-wrap: break-word;
     background-color: var(--bg-light);
 }
+
+/* 제목은 줄 길이를 고르게, 본문은 마지막 줄에 한 단어만 남지 않게 */
+h1, h2, h3, h4, .hero-lab, .hero-badge { text-wrap: balance; }
+p, li { text-wrap: pretty; }
 
 a { 
     text-decoration: none; 
@@ -173,6 +180,7 @@ header.scrolled {
     gap: 1rem;
 }
 
+.tool-btn { white-space: nowrap; }
 .tool-btn {
     background: none;
     border: none;
@@ -790,7 +798,7 @@ color: var(--white);
 
 .project-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(350px, 100%), 1fr));
     gap: 2rem;
 }
 
@@ -861,6 +869,16 @@ color: var(--white);
     font-weight: 600;
     min-width: 80px;
     color: #64748b;
+}
+/* 값 칸은 남은 폭만큼 줄어들 수 있어야 휴대폰에서 카드 밖으로 넘치지 않는다 */
+.project-info .info-item > span:last-child { flex: 1; min-width: 0; }
+@media (max-width: 480px) {
+    .project-card { padding: 1.5rem 1.25rem; }
+    /* 좁은 화면: 항목 이름 아래에 값을 한 줄 통째로 써서 사업명 같은 긴 단어가 중간에서 끊기지 않게 */
+    .project-info .info-item { display: grid; grid-template-columns: 1.25rem 1fr; column-gap: 0.75rem; row-gap: 0.15rem; align-items: start; }
+    .project-info .info-item .label { min-width: 0; grid-column: 2; }
+    .project-info .info-item > i { grid-row: 1 / span 2; margin-top: 0.15rem; }
+    .project-info .info-item > span:last-child { grid-column: 2; }
 }
 
 .pub-item {

@@ -229,7 +229,7 @@
         /* Alumni: 사진 없이 이름·학위(연도)·현재 소속만 짧게 */
         .alumni-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
             gap: 1rem;
         }
         .alumni-card {
@@ -245,7 +245,7 @@
 
         .member-grid-full {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
             gap: 3rem;
             margin-bottom: 6rem;
         }

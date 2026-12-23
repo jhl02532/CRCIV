@@ -154,6 +154,43 @@ def fetch_paper_metadata(title):
         print(f"Failed to fetch metadata for '{title[:40]}': {e}")
     return None
 
+# 과제 목록 정리 규칙
+# - 연구소 운영비 행(예: 국가_매개체감염병연구소_연구소지원사업, 국가연구개발사업-매개체감염병연구소)은 과제가 아니므로 뺀다
+# - 같은 과제가 연차별로 여러 행이면 한 건으로 합치고, 기간은 첫 연차 시작일~마지막 연차 종료일로 잇는다
+# - 제목 앞의 관리용 꼬리표([e-나라도움], [연구,072], [일반연구])와 끝의 (AROMI)는 화면에 싣지 않는다
+PROJECT_EXCLUDE = re.compile(r'_연구소지원사업$|^국가연구개발사업-')
+
+def _project_key(title):
+    t = re.sub(r'^\s*(\[[^\]]*\]\s*)+', '', str(title or ''))
+    t = re.sub(r'\s*\(AROMI\)\s*$', '', t)
+    return re.sub(r'\s+', ' ', t).strip()
+
+def merge_projects(items):
+    groups = {}
+    for it in items:
+        if PROJECT_EXCLUDE.search(it.get('title', '').strip()):
+            continue
+        groups.setdefault(_project_key(it['title']), []).append(it)
+    merged = []
+    for key, rows in groups.items():
+        rows.sort(key=lambda r: r.get('period', ''))
+        base = dict(rows[0])  # 첫 연차의 기관·사업 구분을 대표로 쓴다
+        base['title'] = key
+        starts = [r['period'].split('~')[0].strip() for r in rows if '~' in r.get('period', '')]
+        ends = [r['period'].split('~')[1].strip() for r in rows if '~' in r.get('period', '')]
+        if starts and ends:
+            base['period'] = f"{min(starts)}~{max(ends)}"
+        for r in rows:  # 번역은 어느 연차에 있든 가져온다
+            for k in ('title_en', 'agency_en', 'category_en', 'pi_en'):
+                if r.get(k) and not base.get(k):
+                    base[k] = r[k]
+        if base.get('title_en'):
+            base['title_en'] = _project_key(base['title_en'])
+        if len(rows) > 1:
+            base['years'] = len(rows)
+        merged.append(base)
+    return merged
+
 def process_projects():
     print("Processing Research Projects...")
     excel_file = "과제수행이력.xlsx"
@@ -173,6 +210,7 @@ def process_projects():
             with open(output_file, encoding='utf-8') as f:
                 for it in json.load(f).get('items', []):
                     existing[(it.get('title', '').strip(), it.get('period', '').strip())] = it
+                    existing.setdefault(_project_key(it.get('title', '')), it)
         except Exception as e:
             print("기존 projects_data.json을 읽지 못했습니다:", e)
     
@@ -202,13 +240,14 @@ def process_projects():
             "period": str(period or "").strip(),
         }
         # 과제별 금액(엑셀 H열)은 공개 사이트에 싣지 않는다
-        prev = existing.get((item["title"], item["period"]))
+        prev = existing.get((item["title"], item["period"])) or existing.get(_project_key(item["title"]))
         if prev:
             for k, v in prev.items():
-                if k == 'funding':
-                    continue
-                item.setdefault(k, v)  # 번역 등 수작업 필드 유지
+                if k in ('title_en', 'agency_en', 'category_en', 'pi_en'):
+                    item.setdefault(k, v)  # 번역 등 수작업 필드 유지
         projects.append(item)
+
+    projects = merge_projects(projects)
         
     # Write as JSON structure
     with open(output_file, 'w', encoding='utf-8') as f:

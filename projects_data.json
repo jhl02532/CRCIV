@@ -5,28 +5,30 @@
       "agency": "질병관리본부",
       "category": "민간경상보조사업",
       "title": "권역별 기후변화 매개체 감시 거점센터(수도2권)",
-      "period": "2017-02-17~2017-11-30",
+      "period": "2017-02-17~2020-12-31",
       "title_en": "Regional Climate Change Vector Surveillance Center (Capital Region 2)",
       "agency_en": "Korea Centers for Disease Control and Prevention (KCDC)",
       "category_en": "Private-Sector Operating Subsidy Program",
-      "pi_en": "Hyung Wook Kwon"
+      "pi_en": "Hyung Wook Kwon",
+      "years": 4
     },
     {
       "pi": "권형욱",
-      "agency": "국립농업과학원",
-      "category": "차세대바이오그린21사업",
-      "title": "[e-나라도움]권역별 기후변화 매개체 감시 거점센터(수도1권)",
-      "period": "2026-02-02~2026-12-31",
+      "agency": "인천대학교 산학협력단",
+      "category": "대학연구활동지원사업",
+      "title": "권역별 기후변화 매개체 감시 거점센터(수도1권)",
+      "period": "2021-02-25~2026-12-31",
       "title_en": "Regional Climate Change Vector Surveillance Center (Capital Region 1)",
-      "agency_en": "National Institute of Agricultural Sciences (NAS)",
-      "category_en": "Next-Generation BioGreen 21 Program",
-      "pi_en": "Hyung Wook Kwon"
+      "agency_en": "Incheon National University Industry-Academic Cooperation Foundation",
+      "category_en": "University Research Activity Support Program",
+      "pi_en": "Hyung Wook Kwon",
+      "years": 4
     },
     {
       "pi": "권형욱",
       "agency": "인천대학교 산학협력단",
       "category": "(구)연구소지원사업",
-      "title": "[연구,072] 인천권 감염병 매개체 발생감시",
+      "title": "인천권 감염병 매개체 발생감시",
       "period": "2024-03-11~2024-12-31",
       "title_en": "Surveillance of Infectious Disease Vector Occurrence in the Incheon Area",
       "agency_en": "Incheon National University Industry-Academic Cooperation Foundation",
@@ -37,7 +39,7 @@
       "pi": "권형욱",
       "agency": "한국연구재단",
       "category": "중견연구자지원사업",
-      "title": "[일반연구]웨스트나일열 매개모기인 금빛숲모기의 마이크로바이옴 분석",
+      "title": "웨스트나일열 매개모기인 금빛숲모기의 마이크로바이옴 분석",
       "period": "2023-05-22~2023-12-15",
       "title_en": "Microbiome Analysis of Aedes vexans, a West Nile Fever Vector Mosquito",
       "agency_en": "National Research Foundation of Korea (NRF)",
@@ -67,39 +69,6 @@
       "pi_en": "Myung-Lyeol Lee"
     },
     {
-      "pi": "권형욱",
-      "agency": "질병관리본부",
-      "category": "민간경상보조사업",
-      "title": "국가_매개체감염병연구소_연구소지원사업",
-      "period": "2026-03-01~2027-02-28",
-      "title_en": "Institute Support Program for CRCIV (National Funds)",
-      "agency_en": "Korea Centers for Disease Control and Prevention (KCDC)",
-      "category_en": "Private-Sector Operating Subsidy Program",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "배양섭",
-      "agency": "성균관대학교산학협력단",
-      "category": "감염병위기대응기술개발사업",
-      "title": "국가_매개체감염병연구소_연구소지원사업",
-      "period": "2025-07-01~2026-02-28",
-      "title_en": "Institute Support Program for CRCIV (National Funds)",
-      "agency_en": "Sungkyunkwan University Industry-Academic Cooperation Foundation",
-      "category_en": "Infectious Disease Crisis Response Technology Development Program",
-      "pi_en": "Yang-Seop Bae"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "국립농업과학원",
-      "category": "핵심전략융복합 현안 및 미래 신산업 기술 개발",
-      "title": "국가연구개발사업-매개체감염병연구소",
-      "period": "2017-01-01~2099-12-31",
-      "title_en": "National R&D Program – CRCIV",
-      "agency_en": "National Institute of Agricultural Sciences (NAS)",
-      "category_en": "Core Strategic Convergence Technology Development for Current Issues and Future New Industries",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
       "pi": "이명렬",
       "agency": "국립농업과학원",
       "category": "핵심전략융복합 현안 및 미래 신산업 기술 개발",
@@ -123,94 +92,6 @@
     },
     {
       "pi": "권형욱",
-      "agency": "인천대학교 산학협력단",
-      "category": "대학연구활동지원사업",
-      "title": "권역별 기후변화 매개체 감시 거점센터(수도1권)",
-      "period": "2021-02-25~2021-12-31",
-      "title_en": "Regional Climate Change Vector Surveillance Center (Capital Region 1)",
-      "agency_en": "Incheon National University Industry-Academic Cooperation Foundation",
-      "category_en": "University Research Activity Support Program",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "한국연구재단",
-      "category": "중견연구자지원사업",
-      "title": "권역별 기후변화 매개체 감시 거점센터(수도1권)",
-      "period": "2022-02-25~2022-12-31",
-      "title_en": "Regional Climate Change Vector Surveillance Center (Capital Region 1)",
-      "agency_en": "National Research Foundation of Korea (NRF)",
-      "category_en": "Mid-Career Researcher Program",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "한국연구재단",
-      "category": "대학중점연구소지원사업",
-      "title": "권역별 기후변화 매개체 감시 거점센터(수도1권)",
-      "period": "2023-02-01~2023-12-31",
-      "title_en": "Regional Climate Change Vector Surveillance Center (Capital Region 1)",
-      "agency_en": "National Research Foundation of Korea (NRF)",
-      "category_en": "University Key Research Institute Support Program",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "인천대학교 산학협력단",
-      "category": "(구)연구소지원사업",
-      "title": "권역별 기후변화 매개체 감시 거점센터(수도2권)",
-      "period": "2019-02-01~2019-12-31",
-      "title_en": "Regional Climate Change Vector Surveillance Center (Capital Region 2)",
-      "agency_en": "Incheon National University Industry-Academic Cooperation Foundation",
-      "category_en": "Institute Support Program (former)",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "질병관리본부",
-      "category": "민간경상보조사업",
-      "title": "권역별 기후변화 매개체 감시 거점센터(수도2권)",
-      "period": "2018-02-19~2018-11-30",
-      "title_en": "Regional Climate Change Vector Surveillance Center (Capital Region 2)",
-      "agency_en": "Korea Centers for Disease Control and Prevention (KCDC)",
-      "category_en": "Private-Sector Operating Subsidy Program",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "배양섭",
-      "agency": "성균관대학교산학협력단",
-      "category": "감염병위기대응기술개발사업",
-      "title": "권역별 기후변화 매개체 감시 거점센터(수도2권)",
-      "period": "2020-02-01~2020-12-31",
-      "title_en": "Regional Climate Change Vector Surveillance Center (Capital Region 2)",
-      "agency_en": "Sungkyunkwan University Industry-Academic Cooperation Foundation",
-      "category_en": "Infectious Disease Crisis Response Technology Development Program",
-      "pi_en": "Yang-Seop Bae"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "국립농업과학원",
-      "category": "핵심전략융복합 현안 및 미래 신산업 기술 개발",
-      "title": "기타_매개체감염병연구소_연구소지원사업",
-      "period": "2026-03-01~2027-02-28",
-      "title_en": "Institute Support Program for CRCIV (Other Funds)",
-      "agency_en": "National Institute of Agricultural Sciences (NAS)",
-      "category_en": "Core Strategic Convergence Technology Development for Current Issues and Future New Industries",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "이명렬",
-      "agency": "국립농업과학원",
-      "category": "핵심전략융복합 현안 및 미래 신산업 기술 개발",
-      "title": "기타_매개체감염병연구소_연구소지원사업",
-      "period": "2025-07-01~2026-02-28",
-      "title_en": "Institute Support Program for CRCIV (Other Funds)",
-      "agency_en": "National Institute of Agricultural Sciences (NAS)",
-      "category_en": "Core Strategic Convergence Technology Development for Current Issues and Future New Industries",
-      "pi_en": "Myung-Lyeol Lee"
-    },
-    {
-      "pi": "권형욱",
       "agency": "농촌진흥청",
       "category": "농업정책지원기술개발",
       "title": "기후변화 요인별 꿀벌 비적응시 발생하는 이상 요인 탐색",
@@ -222,80 +103,27 @@
     },
     {
       "pi": "권형욱",
-      "agency": "질병관리청",
-      "category": "학술연구용역",
-      "title": "기후변화에 따른 꿀벌 이상현상 조사 및 꿀벌 비적응 요인 연구(2단계)",
-      "period": "2025-01-01~2025-12-31",
-      "title_en": "Survey of Honey Bee Abnormalities and Study of Maladaptation Factors under Climate Change (Phase 2)",
-      "agency_en": "Korea Disease Control and Prevention Agency (KDCA)",
-      "category_en": "Academic Research Contract",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "권형욱",
       "agency": "한국연구재단",
       "category": "대학중점연구소지원사업",
       "title": "기후변화에 따른 꿀벌 이상현상 조사 및 꿀벌 비적응 요인 연구(2단계)",
-      "period": "2024-04-01~2024-12-31",
+      "period": "2024-04-01~2026-12-31",
       "title_en": "Survey of Honey Bee Abnormalities and Study of Maladaptation Factors under Climate Change (Phase 2)",
       "agency_en": "National Research Foundation of Korea (NRF)",
       "category_en": "University Key Research Institute Support Program",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "이명렬",
-      "agency": "인천대학교",
-      "category": "기타 R&D",
-      "title": "기후변화에 따른 꿀벌 이상현상 조사 및 꿀벌 비적응 요인 연구(2단계)",
-      "period": "2026-01-01~2026-12-31",
-      "title_en": "Survey of Honey Bee Abnormalities and Study of Maladaptation Factors under Climate Change (Phase 2)",
-      "agency_en": "Incheon National University",
-      "category_en": "Other R&D",
-      "pi_en": "Myung-Lyeol Lee"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "국립농업과학원",
-      "category": "핵심전략융복합 현안 및 미래 신산업 기술 개발",
-      "title": "기후변화에 따른 식생과 주요 화분매개곤충의 디커플링 실태조사",
-      "period": "2017-01-01~2017-12-31",
-      "title_en": "Survey of Decoupling between Vegetation and Major Pollinating Insects under Climate Change",
-      "agency_en": "National Institute of Agricultural Sciences (NAS)",
-      "category_en": "Core Strategic Convergence Technology Development for Current Issues and Future New Industries",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "이명렬",
-      "agency": "국립농업과학원",
-      "category": "핵심전략융복합 현안 및 미래 신산업 기술 개발",
-      "title": "기후변화에 따른 식생과 주요 화분매개곤충의 디커플링 실태조사",
-      "period": "2019-01-01~2019-12-31",
-      "title_en": "Survey of Decoupling between Vegetation and Major Pollinating Insects under Climate Change",
-      "agency_en": "National Institute of Agricultural Sciences (NAS)",
-      "category_en": "Core Strategic Convergence Technology Development for Current Issues and Future New Industries",
-      "pi_en": "Myung-Lyeol Lee"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "농촌진흥청",
-      "category": "농업정책지원기술개발",
-      "title": "기후변화에 따른 식생과 주요 화분매개곤충의 디커플링 실태조사",
-      "period": "2018-01-01~2018-12-31",
-      "title_en": "Survey of Decoupling between Vegetation and Major Pollinating Insects under Climate Change",
-      "agency_en": "Rural Development Administration (RDA)",
-      "category_en": "Agricultural Policy Support Technology Development",
-      "pi_en": "Hyung Wook Kwon"
+      "pi_en": "Hyung Wook Kwon",
+      "years": 3
     },
     {
       "pi": "권형욱",
       "agency": "에스텍시스템(주)",
       "category": "산학협동연구",
-      "title": "기후변화에 따른 식생과 주요 화분매개곤충의 디커플링 실태조사(AROMI)",
-      "period": "2016-03-01~2016-12-31",
-      "title_en": "Survey of Decoupling between Vegetation and Major Pollinating Insects under Climate Change (AROMI)",
+      "title": "기후변화에 따른 식생과 주요 화분매개곤충의 디커플링 실태조사",
+      "period": "2016-03-01~2019-12-31",
+      "title_en": "Survey of Decoupling between Vegetation and Major Pollinating Insects under Climate Change",
       "agency_en": "S-Tec System Co., Ltd.",
       "category_en": "Industry–Academia Collaborative Research",
-      "pi_en": "Hyung Wook Kwon"
+      "pi_en": "Hyung Wook Kwon",
+      "years": 4
     },
     {
       "pi": "권형욱",
@@ -313,33 +141,12 @@
       "agency": "(재)한국여성과학기술인지원센터",
       "category": "여성과학기술인R&D경력복귀지원사업",
       "title": "꿀벌 분자유전육종 기반조성 및 유전체 기반 대체사료 개발",
-      "period": "2021-01-01~2021-12-31",
+      "period": "2021-01-01~2023-12-31",
       "title_en": "Foundations for Molecular Genetic Breeding of Honey Bees and Development of Genome-Informed Substitute Diets",
       "agency_en": "Korea Center for Women in Science, Engineering and Technology (WISET)",
       "category_en": "R&D Career Return Program for Women in Science and Technology",
-      "pi_en": "Hyunjee Kim"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "한국과학기술기획평가원",
-      "category": "다부처공동기획사업",
-      "title": "꿀벌 분자유전육종 기반조성 및 유전체 기반 대체사료 개발",
-      "period": "2022-01-01~2022-12-31",
-      "title_en": "Foundations for Molecular Genetic Breeding of Honey Bees and Development of Genome-Informed Substitute Diets",
-      "agency_en": "Korea Institute of S&T Evaluation and Planning (KISTEP)",
-      "category_en": "Multi-Ministry Joint Planning Program",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "질병관리청",
-      "category": "학술연구용역",
-      "title": "꿀벌 분자유전육종 기반조성 및 유전체 기반 대체사료 개발",
-      "period": "2023-01-01~2023-12-31",
-      "title_en": "Foundations for Molecular Genetic Breeding of Honey Bees and Development of Genome-Informed Substitute Diets",
-      "agency_en": "Korea Disease Control and Prevention Agency (KDCA)",
-      "category_en": "Academic Research Contract",
-      "pi_en": "Hyung Wook Kwon"
+      "pi_en": "Hyunjee Kim",
+      "years": 3
     },
     {
       "pi": "권형욱",
@@ -368,99 +175,24 @@
       "agency": "국립농업과학원",
       "category": "핵심전략융복합 현안 및 미래 신산업 기술 개발",
       "title": "꿀벌의 기후변화 비적응과 관련한 분자신경 마커 분석 및 반응 예측 모델 개발",
-      "period": "2020-01-01~2020-12-31",
+      "period": "2020-01-01~2022-12-31",
       "title_en": "Molecular Neural Markers of Honey Bee Maladaptation to Climate Change and Development of Response Prediction Models",
       "agency_en": "National Institute of Agricultural Sciences (NAS)",
       "category_en": "Core Strategic Convergence Technology Development for Current Issues and Future New Industries",
-      "pi_en": "Myung-Lyeol Lee"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "농촌진흥청",
-      "category": "농업정책지원기술개발",
-      "title": "꿀벌의 기후변화 비적응과 관련한 분자신경 마커 분석 및 반응 예측 모델 개발",
-      "period": "2021-01-01~2021-12-31",
-      "title_en": "Molecular Neural Markers of Honey Bee Maladaptation to Climate Change and Development of Response Prediction Models",
-      "agency_en": "Rural Development Administration (RDA)",
-      "category_en": "Agricultural Policy Support Technology Development",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "이명렬",
-      "agency": "농촌진흥청",
-      "category": "과수화상병 등 현안 문제 병해충 피해 경감 기술 개발",
-      "title": "꿀벌의 기후변화 비적응과 관련한 분자신경 마커 분석 및 반응 예측 모델 개발",
-      "period": "2022-01-01~2022-12-31",
-      "title_en": "Molecular Neural Markers of Honey Bee Maladaptation to Climate Change and Development of Response Prediction Models",
-      "agency_en": "Rural Development Administration (RDA)",
-      "category_en": "Technology Development for Reducing Damage from Pressing Pests and Diseases, Including Fire Blight",
-      "pi_en": "Myung-Lyeol Lee"
+      "pi_en": "Myung-Lyeol Lee",
+      "years": 3
     },
     {
       "pi": "권형욱",
       "agency": "국립대학법인 인천대학교",
       "category": "우수연구소집단연구지원사업",
       "title": "꿀벌의 새로운 nutrient sensor 기능분석 및 화학감각기능과 계급분화 조절 상관 메커니즘 연구",
-      "period": "2016-06-01~2017-05-31",
+      "period": "2016-06-01~2021-05-31",
       "title_en": "Functional Analysis of Novel Nutrient Sensors in Honey Bees and Mechanisms Linking Chemosensation to Caste Differentiation",
       "agency_en": "Incheon National University",
       "category_en": "Excellent Research Institute Group Research Support Program",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "김현지",
-      "agency": "한국여성과학기술인육성재단",
-      "category": "여성과학기술인R&D경력복귀지원사업",
-      "title": "꿀벌의 새로운 nutrient sensor 기능분석 및 화학감각기능과 계급분화 조절 상관 메커니즘 연구",
-      "period": "2018-04-01~2019-02-28",
-      "title_en": "Functional Analysis of Novel Nutrient Sensors in Honey Bees and Mechanisms Linking Chemosensation to Caste Differentiation",
-      "agency_en": "Korea Foundation for Women in Science, Engineering and Technology (WISET)",
-      "category_en": "R&D Career Return Program for Women in Science and Technology",
-      "pi_en": "Hyunjee Kim"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "LG전자(주)",
-      "category": "시료분석사업",
-      "title": "꿀벌의 새로운 nutrient sensor 기능분석 및 화학감각기능과 계급분화 조절 상관 메커니즘 연구",
-      "period": "2017-06-01~2018-03-31",
-      "title_en": "Functional Analysis of Novel Nutrient Sensors in Honey Bees and Mechanisms Linking Chemosensation to Caste Differentiation",
-      "agency_en": "LG Electronics Inc.",
-      "category_en": "Sample Analysis Service",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "질병관리청",
-      "category": "학술연구용역",
-      "title": "꿀벌의 새로운 nutrient sensor 기능분석 및 화학감각기능과 계급분화 조절 상관 메커니즘 연구",
-      "period": "2020-03-01~2021-02-28",
-      "title_en": "Functional Analysis of Novel Nutrient Sensors in Honey Bees and Mechanisms Linking Chemosensation to Caste Differentiation",
-      "agency_en": "Korea Disease Control and Prevention Agency (KDCA)",
-      "category_en": "Academic Research Contract",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "한국건강관리협회 부산광역시동부지부",
-      "category": "학술연구용역",
-      "title": "꿀벌의 새로운 nutrient sensor 기능분석 및 화학감각기능과 계급분화 조절 상관 메커니즘 연구",
-      "period": "2019-03-01~2020-02-29",
-      "title_en": "Functional Analysis of Novel Nutrient Sensors in Honey Bees and Mechanisms Linking Chemosensation to Caste Differentiation",
-      "agency_en": "Korea Association of Health Promotion, Busan East Branch",
-      "category_en": "Academic Research Contract",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "한국연구재단",
-      "category": "대학중점연구소지원사업",
-      "title": "꿀벌의 새로운 nutrient sensor 기능분석 및 화학감각기능과 계급분화 조절 상관 메커니즘 연구",
-      "period": "2021-03-01~2021-05-31",
-      "title_en": "Functional Analysis of Novel Nutrient Sensors in Honey Bees and Mechanisms Linking Chemosensation to Caste Differentiation",
-      "agency_en": "National Research Foundation of Korea (NRF)",
-      "category_en": "University Key Research Institute Support Program",
-      "pi_en": "Hyung Wook Kwon"
+      "pi_en": "Hyung Wook Kwon",
+      "years": 6
     },
     {
       "pi": "권형욱",
@@ -489,88 +221,36 @@
       "agency": "주식회사 팜클",
       "category": "연구용역",
       "title": "밀원/재래꿀벌 양봉산물 특성 및 효용 가치 증진기술 개발",
-      "period": "2023-04-01~2023-12-31",
+      "period": "2023-04-01~2026-12-31",
       "title_en": "Characterization of Nectar-Source and Native Honey Bee Hive Products and Technologies to Enhance Their Value",
       "agency_en": "Pharmcle Co., Ltd.",
       "category_en": "Contract Research",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "주식회사 팜클",
-      "category": "연구용역",
-      "title": "밀원/재래꿀벌 양봉산물 특성 및 효용 가치 증진기술 개발",
-      "period": "2024-01-01~2024-12-31",
-      "title_en": "Characterization of Nectar-Source and Native Honey Bee Hive Products and Technologies to Enhance Their Value",
-      "agency_en": "Pharmcle Co., Ltd.",
-      "category_en": "Contract Research",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "질병관리청",
-      "category": "학술연구용역",
-      "title": "밀원/재래꿀벌 양봉산물 특성 및 효용 가치 증진기술 개발",
-      "period": "2025-01-01~2025-12-31",
-      "title_en": "Characterization of Nectar-Source and Native Honey Bee Hive Products and Technologies to Enhance Their Value",
-      "agency_en": "Korea Disease Control and Prevention Agency (KDCA)",
-      "category_en": "Academic Research Contract",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "농촌진흥청",
-      "category": "농업정책지원기술개발",
-      "title": "밀원/재래꿀벌 양봉산물 특성 및 효용 가치 증진기술 개발",
-      "period": "2026-01-01~2026-12-31",
-      "title_en": "Characterization of Nectar-Source and Native Honey Bee Hive Products and Technologies to Enhance Their Value",
-      "agency_en": "Rural Development Administration (RDA)",
-      "category_en": "Agricultural Policy Support Technology Development",
-      "pi_en": "Hyung Wook Kwon"
+      "pi_en": "Hyung Wook Kwon",
+      "years": 4
     },
     {
       "pi": "김현지",
       "agency": "농촌진흥청",
       "category": "농업정책지원기술개발",
       "title": "생태별 모기 발생패턴 분석 및 온도와 모기 생리 파라메터 연구를 통한 감염병 예측모델 적용",
-      "period": "2020-01-01~2020-12-31",
+      "period": "2020-01-01~2021-12-31",
       "title_en": "Infectious Disease Prediction Modeling Based on Habitat-Specific Mosquito Occurrence Patterns and Temperature-Dependent Physiological Parameters",
       "agency_en": "Rural Development Administration (RDA)",
       "category_en": "Agricultural Policy Support Technology Development",
-      "pi_en": "Hyunjee Kim"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "국제개발협력학회",
-      "category": "민관협력 인큐베이팅",
-      "title": "생태별 모기 발생패턴 분석 및 온도와 모기 생리 파라메터 연구를 통한 감염병 예측모델 적용",
-      "period": "2021-01-01~2021-12-31",
-      "title_en": "Infectious Disease Prediction Modeling Based on Habitat-Specific Mosquito Occurrence Patterns and Temperature-Dependent Physiological Parameters",
-      "agency_en": "Korea Association of International Development and Cooperation (KAIDEC)",
-      "category_en": "Public–Private Partnership Incubating Program",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "한국연구재단",
-      "category": "대학중점연구소지원사업",
-      "title": "식물유래복합성분을 이용한 절지동물 매개 감염병 예방용 기피제 개발",
-      "period": "2018-01-01~2018-12-31",
-      "title_en": "Development of Plant-Derived Compound Repellents for the Prevention of Arthropod-Borne Diseases",
-      "agency_en": "National Research Foundation of Korea (NRF)",
-      "category_en": "University Key Research Institute Support Program",
-      "pi_en": "Hyung Wook Kwon"
+      "pi_en": "Hyunjee Kim",
+      "years": 2
     },
     {
       "pi": "권형욱",
       "agency": "질병관리본부",
       "category": "민간경상보조사업",
       "title": "식물유래복합성분을 이용한 절지동물 매개 감염병 예방용 기피제 개발",
-      "period": "2017-07-01~2017-12-31",
+      "period": "2017-07-01~2018-12-31",
       "title_en": "Development of Plant-Derived Compound Repellents for the Prevention of Arthropod-Borne Diseases",
       "agency_en": "Korea Centers for Disease Control and Prevention (KCDC)",
       "category_en": "Private-Sector Operating Subsidy Program",
-      "pi_en": "Hyung Wook Kwon"
+      "pi_en": "Hyung Wook Kwon",
+      "years": 2
     },
     {
       "pi": "권형욱",
@@ -606,125 +286,28 @@
       "pi_en": "Hyung Wook Kwon"
     },
     {
-      "pi": "권형욱",
-      "agency": "질병관리청",
-      "category": "학술연구용역",
-      "title": "융복합기반기술을 이용한 감염병 매개곤충 제어 플랫폼 구축",
-      "period": "2021-03-01~2022-02-28",
-      "title_en": "Establishment of a Disease Vector Insect Control Platform Using Convergence Technologies",
-      "agency_en": "Korea Disease Control and Prevention Agency (KDCA)",
-      "category_en": "Academic Research Contract",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
       "pi": "배양섭",
       "agency": "인천대학교 산학협력단",
       "category": "대학연구활동지원사업",
       "title": "융복합기반기술을 이용한 감염병 매개곤충 제어 플랫폼 구축",
-      "period": "2020-06-01~2021-02-28",
+      "period": "2020-06-01~2027-02-28",
       "title_en": "Establishment of a Disease Vector Insect Control Platform Using Convergence Technologies",
       "agency_en": "Incheon National University Industry-Academic Cooperation Foundation",
       "category_en": "University Research Activity Support Program",
-      "pi_en": "Yang-Seop Bae"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "한국연구재단",
-      "category": "대학중점연구소지원사업",
-      "title": "융복합기반기술을 이용한 감염병 매개곤충 제어 플랫폼 구축",
-      "period": "2022-03-01~2023-02-28",
-      "title_en": "Establishment of a Disease Vector Insect Control Platform Using Convergence Technologies",
-      "agency_en": "National Research Foundation of Korea (NRF)",
-      "category_en": "University Key Research Institute Support Program",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "이명렬",
-      "agency": "인천대학교 산학협력단",
-      "category": "대학연구활동지원사업",
-      "title": "융복합기반기술을 이용한 감염병 매개곤충 제어 플랫폼 구축",
-      "period": "2023-03-01~2024-02-29",
-      "title_en": "Establishment of a Disease Vector Insect Control Platform Using Convergence Technologies",
-      "agency_en": "Incheon National University Industry-Academic Cooperation Foundation",
-      "category_en": "University Research Activity Support Program",
-      "pi_en": "Myung-Lyeol Lee"
-    },
-    {
-      "pi": "이명렬",
-      "agency": "농촌진흥청",
-      "category": "과수화상병 등 현안 문제 병해충 피해 경감 기술 개발",
-      "title": "융복합기반기술을 이용한 감염병 매개곤충 제어 플랫폼 구축",
-      "period": "2024-03-01~2025-02-28",
-      "title_en": "Establishment of a Disease Vector Insect Control Platform Using Convergence Technologies",
-      "agency_en": "Rural Development Administration (RDA)",
-      "category_en": "Technology Development for Reducing Damage from Pressing Pests and Diseases, Including Fire Blight",
-      "pi_en": "Myung-Lyeol Lee"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "농촌진흥청",
-      "category": "농업정책지원기술개발",
-      "title": "융복합기반기술을 이용한 감염병 매개곤충 제어 플랫폼 구축",
-      "period": "2025-03-01~2026-02-28",
-      "title_en": "Establishment of a Disease Vector Insect Control Platform Using Convergence Technologies",
-      "agency_en": "Rural Development Administration (RDA)",
-      "category_en": "Agricultural Policy Support Technology Development",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "김현지",
-      "agency": "농촌진흥청",
-      "category": "농업정책지원기술개발",
-      "title": "융복합기반기술을 이용한 감염병 매개곤충 제어 플랫폼 구축",
-      "period": "2026-03-01~2027-02-28",
-      "title_en": "Establishment of a Disease Vector Insect Control Platform Using Convergence Technologies",
-      "agency_en": "Rural Development Administration (RDA)",
-      "category_en": "Agricultural Policy Support Technology Development",
-      "pi_en": "Hyunjee Kim"
+      "pi_en": "Yang-Seop Bae",
+      "years": 7
     },
     {
       "pi": "최병조",
       "agency": "농촌진흥청",
       "category": "농업정책지원기술개발",
       "title": "이상기상 대응 꿀벌의 비적응 경보시스템 구축",
-      "period": "2020-01-01~2020-12-31",
+      "period": "2020-01-01~2023-12-31",
       "title_en": "Development of a Maladaptation Warning System for Honey Bees under Abnormal Weather",
       "agency_en": "Rural Development Administration (RDA)",
       "category_en": "Agricultural Policy Support Technology Development",
-      "pi_en": "Byung-Cho Choi"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "서울특별시 미래한강본부",
-      "category": "연구용역",
-      "title": "이상기상 대응 꿀벌의 비적응 경보시스템 구축",
-      "period": "2021-01-01~2021-12-31",
-      "title_en": "Development of a Maladaptation Warning System for Honey Bees under Abnormal Weather",
-      "agency_en": "Seoul Metropolitan Government, Future Hangang Headquarters",
-      "category_en": "Contract Research",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "재단법인 서울연구원",
-      "category": "연구용역",
-      "title": "이상기상 대응 꿀벌의 비적응 경보시스템 구축",
-      "period": "2022-01-01~2022-12-31",
-      "title_en": "Development of a Maladaptation Warning System for Honey Bees under Abnormal Weather",
-      "agency_en": "The Seoul Institute",
-      "category_en": "Contract Research",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "농촌진흥청",
-      "category": "농업정책지원기술개발사업(R&D)",
-      "title": "이상기상 대응 꿀벌의 비적응 경보시스템 구축",
-      "period": "2023-01-01~2023-12-31",
-      "title_en": "Development of a Maladaptation Warning System for Honey Bees under Abnormal Weather",
-      "agency_en": "Rural Development Administration (RDA)",
-      "category_en": "Agricultural Policy Support Technology Development Program (R&D)",
-      "pi_en": "Hyung Wook Kwon"
+      "pi_en": "Byung-Cho Choi",
+      "years": 4
     },
     {
       "pi": "권형욱",
@@ -742,22 +325,12 @@
       "agency": "인천대학교 산학협력단",
       "category": "대학연구활동지원사업",
       "title": "이상기온 대응 꿀벌 육종 유전자원 플랫폼 개발",
-      "period": "2025-04-01~2025-12-31",
+      "period": "2025-04-01~2026-12-31",
       "title_en": "Development of a Honey Bee Breeding Genetic Resource Platform for Abnormal Temperatures",
       "agency_en": "Incheon National University Industry-Academic Cooperation Foundation",
       "category_en": "University Research Activity Support Program",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "한국연구재단",
-      "category": "대학중점연구소지원사업",
-      "title": "이상기온 대응 꿀벌 육종 유전자원 플랫폼 개발",
-      "period": "2026-01-01~2026-12-31",
-      "title_en": "Development of a Honey Bee Breeding Genetic Resource Platform for Abnormal Temperatures",
-      "agency_en": "National Research Foundation of Korea (NRF)",
-      "category_en": "University Key Research Institute Support Program",
-      "pi_en": "Hyung Wook Kwon"
+      "pi_en": "Hyung Wook Kwon",
+      "years": 2
     },
     {
       "pi": "권형욱",
@@ -782,26 +355,16 @@
       "pi_en": "Hyunjee Kim"
     },
     {
-      "pi": "권형욱",
-      "agency": "농촌진흥청",
-      "category": "농업정책지원기술개발",
-      "title": "질병저항성 꿀벌 계통의 저항성 유전체 발굴 및 발현 메커니즘 분석",
-      "period": "2017-01-01~2017-12-31",
-      "title_en": "Discovery of Resistance Genes and Analysis of Their Expression Mechanisms in Disease-Resistant Honey Bee Lines",
-      "agency_en": "Rural Development Administration (RDA)",
-      "category_en": "Agricultural Policy Support Technology Development",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
       "pi": "김현지",
       "agency": "농촌진흥청",
       "category": "농업정책지원기술개발",
-      "title": "질병저항성 꿀벌 계통의 저항성 유전체 발굴 및 발현 메커니즘 분석(AROMI)",
-      "period": "2016-02-29~2016-12-31",
-      "title_en": "Discovery of Resistance Genes and Analysis of Their Expression Mechanisms in Disease-Resistant Honey Bee Lines (AROMI)",
+      "title": "질병저항성 꿀벌 계통의 저항성 유전체 발굴 및 발현 메커니즘 분석",
+      "period": "2016-02-29~2017-12-31",
+      "title_en": "Discovery of Resistance Genes and Analysis of Their Expression Mechanisms in Disease-Resistant Honey Bee Lines",
       "agency_en": "Rural Development Administration (RDA)",
       "category_en": "Agricultural Policy Support Technology Development",
-      "pi_en": "Hyunjee Kim"
+      "pi_en": "Hyunjee Kim",
+      "years": 2
     },
     {
       "pi": "권형욱",
@@ -841,44 +404,24 @@
       "agency": "농촌진흥청",
       "category": "농업정책지원기술개발사업(R&D)",
       "title": "한국 서식 모기 퇴치 기술 개발",
-      "period": "2016-06-01~2017-05-31",
+      "period": "2016-06-01~2019-10-31",
       "title_en": "Development of Control Technologies for Mosquitoes in Korea",
       "agency_en": "Rural Development Administration (RDA)",
       "category_en": "Agricultural Policy Support Technology Development Program (R&D)",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "농촌진흥청",
-      "category": "신농업기후변화대응체계구축(R&D)사업",
-      "title": "한국 서식 모기 퇴치 기술 개발",
-      "period": "2019-08-01~2019-10-31",
-      "title_en": "Development of Control Technologies for Mosquitoes in Korea",
-      "agency_en": "Rural Development Administration (RDA)",
-      "category_en": "New Agricultural Climate Change Response System Program (R&D)",
-      "pi_en": "Hyung Wook Kwon"
+      "pi_en": "Hyung Wook Kwon",
+      "years": 2
     },
     {
       "pi": "권형욱",
       "agency": "인천대학교 산학협력단",
       "category": "연구소지원사업",
       "title": "화분매개벌을 이용한 과수 화상병 방제기술 개발",
-      "period": "2023-01-01~2023-12-31",
+      "period": "2023-01-01~2024-12-31",
       "title_en": "Development of Fire Blight Control Technology for Fruit Trees Using Pollinating Bees",
       "agency_en": "Incheon National University Industry-Academic Cooperation Foundation",
       "category_en": "Institute Support Program",
-      "pi_en": "Hyung Wook Kwon"
-    },
-    {
-      "pi": "권형욱",
-      "agency": "인천대학교 산학협력단",
-      "category": "연구소지원사업",
-      "title": "화분매개벌을 이용한 과수 화상병 방제기술 개발",
-      "period": "2024-01-01~2024-12-31",
-      "title_en": "Development of Fire Blight Control Technology for Fruit Trees Using Pollinating Bees",
-      "agency_en": "Incheon National University Industry-Academic Cooperation Foundation",
-      "category_en": "Institute Support Program",
-      "pi_en": "Hyung Wook Kwon"
+      "pi_en": "Hyung Wook Kwon",
+      "years": 2
     }
   ]
 }

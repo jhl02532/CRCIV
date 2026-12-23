@@ -67,7 +67,7 @@ const labInfo = {
             heroBadge: "2021 교육부 지정 대학중점연구소",
             heroTitle: "Convergence Research Center<br>for Insect Vector",
             heroLab: "인천대학교 감각인지뇌과학연구실 (SNBL)",
-            heroSub: "곤충 매개 감염병의 근원적 해결을 위해 곤충 감각생리, 벡터 제어, 비교 게노믹스를 <br>융합하는 차세대 연구 기관입니다.",
+            heroSub: "곤충 매개 감염병의 근원적 해결을 위해 곤충 감각생리, 벡터 제어, 비교유전체를 융합하는 차세대 연구 기관입니다.",
             totalPublications: "총 논문 수",
             totalCitations: "총 피인용 수",
             researchYears: "연구 활동 년수",
