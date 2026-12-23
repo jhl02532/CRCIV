@@ -48,7 +48,9 @@
     <!-- Hero Section -->
     <section id="home" class="hero">
         <!-- 영상(6 MB)은 넓은 화면에서만 스크립트로 붙입니다. 휴대폰·모션 줄이기 설정에서는 포스터만 보입니다 -->
-        <video muted loop playsinline preload="none" poster="assets/img/hero_poster.jpg" class="hero-video" id="hero-video" aria-hidden="true"></video>
+        <video autoplay muted loop playsinline preload="auto" poster="assets/img/hero_poster.jpg" class="hero-video" id="hero-video" aria-hidden="true">
+            <source src="assets/video/hero_bg.mp4" type="video/mp4">
+        </video>
         <div class="hero-overlay"></div>
         <div class="hero-content container">
             <h1 data-translate="heroTitle">Convergence Research Center<br>for Insect Vector</h1>
@@ -179,17 +181,11 @@
     <script src="assets/js/main.js"></script>
 
     <script>
-        // 히어로 영상: 넓은 화면이고 '동작 줄이기'를 켜지 않았을 때만 내려받아 재생합니다.
+        // 히어로 영상: 일부 브라우저가 자동재생을 늦게 시작하는 경우를 대비해 한 번 더 재생을 요청합니다.
         (function () {
             const video = document.getElementById('hero-video');
-            if (!video || !window.matchMedia) return;
-            if (!window.matchMedia('(min-width: 769px) and (prefers-reduced-motion: no-preference)').matches) return;
-            const source = document.createElement('source');
-            source.src = 'assets/video/hero_bg.mp4';
-            source.type = 'video/mp4';
-            video.appendChild(source);
-            video.autoplay = true;
-            video.load();
+            if (!video) return;
+            video.muted = true;
             const p = video.play();
             if (p && typeof p.catch === 'function') p.catch(() => {});
         })();
