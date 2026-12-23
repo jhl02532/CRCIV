@@ -213,7 +213,8 @@
                 postShareDone: '링크를 복사했습니다',
                 postShareFail: '복사하지 못했습니다. 주소창의 주소를 이용해 주세요.',
                 postNoteNewsletter: '이 글은 CRCIV MAGAZINE {issue}호에 실린 기사를 블로그용으로 옮긴 것입니다.',
-                postNoteNewsletterLink: '뉴스레터 원문 보기'
+                postNoteNewsletterLink: '뉴스레터 원문 보기',
+                postNoteExternal: '이 글은 CRCIV 연구팀이 관련 분야의 주요 논문을 골라 소개하는 리뷰입니다. 소개한 연구는 다른 연구진의 성과입니다.'
             },
             en: {
                 pageTitlePost: 'Blog Post | CRCIV',
@@ -240,7 +241,8 @@
                 postShareDone: 'Link copied',
                 postShareFail: 'Could not copy. Please use the address in the address bar.',
                 postNoteNewsletter: 'This post is adapted from an article in CRCIV MAGAZINE No. {issue}.',
-                postNoteNewsletterLink: 'Read the newsletter'
+                postNoteNewsletterLink: 'Read the newsletter',
+                postNoteExternal: 'In this post the CRCIV team introduces a notable paper in our field. The work reviewed here was done by another research group.'
             }
         });
 
@@ -348,6 +350,9 @@
                         const no = String(postMeta.newsletter_issue).replace(/\D/g, '');
                         const href = isEn ? `newsletter-issue.html?issue=${no}` : 'newsletter.html';
                         $('post-author-note').innerHTML = `${escapeHtml(t('postNoteNewsletter').replace('{issue}', no))} <a href="${href}">${escapeHtml(t('postNoteNewsletterLink'))}</a>`;
+                        $('post-author-note').removeAttribute('data-translate');
+                    } else if (postMeta.source === 'external') {
+                        $('post-author-note').textContent = t('postNoteExternal');
                         $('post-author-note').removeAttribute('data-translate');
                     }
 

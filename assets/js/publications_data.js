@@ -2235,7 +2235,7 @@ const publicationsData = [
     },
     {
         "title": "Behavioral and molecular responses of *Aedes aegypti* to ultrasound",
-        "authors": "Kim, D.-I., Ilyasov, R., Yunusbaeva, U., Lee, S.-H., & Kwon, H. W.",
+        "authors": "Kim, D.-I., Ilyasov, R., Yunusbaev, U., Lee, S.-H., & Kwon, H. W.",
         "year": 2021,
         "date": "2021-04",
         "venue": "Journal of Asia-Pacific Entomology",

@@ -9,7 +9,7 @@ _blog/drafts/ 에 써 둔 글을 게시 대기열(_blog/queue.json) 맨 뒤에 �
 필요한 파일: _blog/drafts/<slug>.md(한국어 본문), <slug>.json(메타데이터)
 선택: <slug>.en.md(영어 본문). 대표 이미지(<slug>.jpg)가 없으면 자동으로 만듭니다.
 메타데이터 필수 키: slug, title, title_en, summary, summary_en, category, category_ko, tags, source
-  source가 "paper"이면 doi, "newsletter"이면 newsletter_issue 도 넣습니다.
+  source가 "paper"(연구실 논문) 또는 "external"(다른 연구진의 동향·주요 논문)이면 doi, "newsletter"이면 newsletter_issue 도 넣습니다.
 """
 import json
 import os
@@ -21,7 +21,7 @@ QUEUE = os.path.join(ROOT, '_blog', 'queue.json')
 DRAFTS = os.path.join(ROOT, '_blog', 'drafts')
 REQUIRED = ['slug', 'title', 'title_en', 'summary', 'summary_en', 'category', 'category_ko', 'tags', 'source']
 CATEGORIES = {'모기·매개체': 'Mosquitoes & Vectors', '꿀벌': 'Honey Bees', 'AI·센서': 'AI & Sensors',
-              '감염병 칼럼': 'Disease Column', '연구소 소식': 'Center News'}
+              '감염병 칼럼': 'Disease Column', '연구소 소식': 'Center News', '연구 동향': 'Research Trends'}
 
 
 def load_queue():

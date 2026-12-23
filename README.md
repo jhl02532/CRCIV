@@ -85,13 +85,12 @@ CRCIV의 공식 홈페이지입니다. 곤충 감각생리, 질병 매개체 제
 - 데이터: 같은 항목에 `title_en`, `summary_en`, `agency_en`처럼 `_en` 필드를 두면 영어 모드에서 `L(obj, 'title')`가 자동으로 고릅니다. 동기화 스크립트는 기존 `_en` 필드를 지우지 않습니다.
 - 블로그 리뷰 본문(`assets/posts/*.md`)과 뉴스레터 PDF 원문은 한국어만 있습니다.
 
-## ✍️ 블로그 자동 게시
+## ✍️ 블로그 운영
 
-- **매주 월요일 09:00(KST)** GitHub Actions(`.github/workflows/blog-weekly.yml`)가 게시 대기열(`_blog/queue.json`)의 맨 위 글을 한 편 게시합니다. 글 본문을 `assets/posts/`로 옮기고 `blog_data.json`, `sitemap.xml`, `feed.xml`(RSS), 글별 공유 페이지(`p/`)를 갱신합니다. 대기 글이 3편 아래로 줄면 저장소에 알림 이슈가 열립니다.
-- **한 달에 한 번** 이 폴더에서 Claude Code로 `/blog-queue`를 실행하면 새 뉴스레터 기사와 아직 리뷰하지 않은 논문으로 한·영 글을 써서 대기열을 채웁니다(`.claude/skills/blog-queue/SKILL.md`).
-- 논문 리뷰는 `_blog/review_plan.json`(현재 연구 관심분야에 맞는 연구실 논문, 출판 순서) 위에서부터 차례로 씁니다. 목록 작성 이후 나온 연구실 논문은 먼저 씁니다. 순서를 바꾸거나 논문을 빼고 더하려면 이 파일을 고칩니다.
-- 글쓰기 규칙은 `_blog/guidelines.md`에 적습니다. 머리의 상태가 "작성 중"이면 새 글은 초안(draft)으로만 들어가고, "확정"이면 바로 게시 대기(queued)가 됩니다.
-- 자동 게시를 멈추려면 `_blog/queue.json`의 `"paused": true`. 초안 승인: `python3 tools/blog_queue_add.py --approve <slug>`.
+- **연구실 논문은 나오는 대로 바로 리뷰해서 게시합니다.** 이 폴더에서 Claude Code로 `/blog-queue`를 실행하면 리뷰하지 않은 연구실 논문의 한·영 리뷰를 써서 바로 게시합니다(`.claude/skills/blog-queue/SKILL.md`).
+- **새 연구실 논문이 없으면** `/blog-queue`가 관련 분야 동향 논문이나 Nature·Science·Cell급 주요 논문 후보를 골라 보여 주고, 고른 것만 리뷰합니다.
+- **매주 월요일 09:00(KST)** GitHub Actions(`.github/workflows/blog-weekly.yml`)가 Crossref에서 새 논문을 찾아 "새 논문 리뷰 필요" 이슈를, 새 논문도 게시 대기 글도 없으면 "블로그 글 상의" 이슈를 엽니다(GitHub가 이메일로 알려 줌). 대기열(`_blog/queue.json`)에 글이 있으면 그 주에 한 편 게시합니다.
+- 리뷰한 연구실 논문 목록은 `_blog/review_plan.json`(리뷰 대상 `papers`, 제외한 논문 `excluded`), 글쓰기 규칙은 `_blog/guidelines.md`에 있습니다.
 
 ## 🔧 데이터 갱신과 점검
 

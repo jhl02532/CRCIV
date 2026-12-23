@@ -207,6 +207,46 @@
             color: var(--text-muted);
         }
 
+        .blog-filters {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-top: 2rem;
+        }
+        .blog-filter {
+            border: 1px solid var(--border-color);
+            background: var(--white);
+            color: var(--text-main);
+            border-radius: 999px;
+            padding: 0.45rem 1rem;
+            font: inherit;
+            font-size: 0.92rem;
+            cursor: pointer;
+        }
+        .blog-filter:hover { border-color: var(--accent-color); }
+        .blog-filter[aria-pressed="true"] {
+            background: var(--accent-color);
+            border-color: var(--accent-color);
+            color: #fff;
+        }
+        .blog-filter .count { opacity: 0.7; margin-left: 0.25rem; }
+        .blog-more-wrap {
+            text-align: center;
+            margin: -3rem auto 6rem;
+        }
+        .blog-more {
+            border: 1px solid var(--border-color);
+            background: var(--white);
+            color: var(--text-main);
+            border-radius: 999px;
+            padding: 0.8rem 2rem;
+            font: inherit;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .blog-more:hover { border-color: var(--accent-color); color: var(--accent-color); }
+
         @media (max-width: 768px) {
             .blog-grid {
                 grid-template-columns: 1fr;
@@ -228,10 +268,14 @@
         <section class="blog-hero">
             <h1 data-translate="blogTitle">논문 리뷰 &amp; 소식</h1>
             <p class="subtitle" data-translate="blogSub">곤충 감각인지생리의 최신 연구 동향과 성과를 공유합니다.</p>
+            <div class="blog-filters" id="blog-filters" role="group" aria-label="분류별 보기"></div>
         </section>
 
         <div class="blog-grid" id="blog-container" aria-live="polite">
             <!-- Posts will be injected here -->
+        </div>
+        <div class="blog-more-wrap">
+            <button type="button" class="blog-more" id="blog-more" hidden></button>
         </div>
     </main>
 
@@ -252,6 +296,10 @@
                 blogReadReview: '리뷰 읽기',
                 readTimeFmt: '{n}분 분량',
                 blogEmpty: '등록된 글이 없습니다.',
+                blogAll: '전체',
+                blogMore: '더 보기 ({n}편 남음)',
+                blogPaperYear: '{y}년 논문',
+                blogFilterLabel: '분류별 보기',
                 koreanOnlyNote: ''
             },
             en: {
@@ -263,6 +311,10 @@
                 blogReadReview: 'Read Review',
                 readTimeFmt: '{n} min read',
                 blogEmpty: 'No posts yet.',
+                blogAll: 'All',
+                blogMore: 'Show more ({n} left)',
+                blogPaperYear: 'Paper from {y}',
+                blogFilterLabel: 'Filter by category',
                 koreanOnlyNote: 'In Korean'
             }
         });
@@ -287,9 +339,39 @@
                     return response.json();
                 })
                 .then(data => {
-                    const blogData = (data && data.items) || [];
-                    if (!blogData.length) { showStatus(t('blogEmpty')); return; }
-                    blogData.forEach(post => {
+                    const all = ((data && data.items) || []).slice()
+                        // 게시일 최신순, 같은 날 게시한 글은 논문 출판일 최신순
+                        .sort((a, b) => String(b.date).localeCompare(String(a.date))
+                            || String(b.paper_date || '').localeCompare(String(a.paper_date || '')));
+                    if (!all.length) { showStatus(t('blogEmpty')); return; }
+                    const PAGE = 12;
+                    let current = 'all', shown = PAGE;
+                    const moreBtn = document.getElementById('blog-more');
+                    const filters = document.getElementById('blog-filters');
+                    filters.setAttribute('aria-label', t('blogFilterLabel'));
+                    const cats = [];
+                    all.forEach(p => { if (p.category_ko && !cats.includes(p.category_ko)) cats.push(p.category_ko); });
+                    const catLabel = ko => { const p = all.find(x => x.category_ko === ko); return isEn ? (p.category || ko) : ko; };
+                    const chip = (key, label, n) => `<button type="button" class="blog-filter" data-cat="${escapeHtml(key)}" aria-pressed="${key === current}">${escapeHtml(label)}<span class="count">${n}</span></button>`;
+                    const drawFilters = () => {
+                        if (cats.length < 2) { filters.innerHTML = ''; return; }
+                        filters.innerHTML = chip('all', t('blogAll'), all.length)
+                            + cats.map(c => chip(c, catLabel(c), all.filter(p => p.category_ko === c).length)).join('');
+                    };
+                    filters.addEventListener('click', e => {
+                        const b = e.target.closest('.blog-filter');
+                        if (!b) return;
+                        current = b.dataset.cat; shown = PAGE;
+                        drawFilters(); render();
+                    });
+                    moreBtn.addEventListener('click', () => { shown += PAGE; render(); });
+                    const render = () => {
+                    const list = current === 'all' ? all : all.filter(p => p.category_ko === current);
+                    container.innerHTML = '';
+                    const left = list.length - shown;
+                    moreBtn.hidden = left <= 0;
+                    moreBtn.textContent = t('blogMore').replace('{n}', Math.max(left, 0));
+                    list.slice(0, shown).forEach(post => {
                         const link = safeLink(post.link);
                         const isExternal = link.startsWith('http');
                         const target = isExternal ? ' target="_blank" rel="noopener noreferrer"' : '';
@@ -317,6 +399,7 @@
                                 <div class="blog-meta">
                                     <span><i class="far fa-calendar" aria-hidden="true"></i> <time datetime="${escapeHtml(post.date)}">${escapeHtml(post.date)}</time></span>
                                     <span><i class="far fa-clock" aria-hidden="true"></i> ${readTime(post)}</span>
+                                    ${post.paper_date ? `<span><i class="far fa-file-lines" aria-hidden="true"></i> ${escapeHtml(t('blogPaperYear').replace('{y}', String(post.paper_date).slice(0, 4)))}</span>` : ''}
                                     ${koOnly}
                                 </div>
                                 <h3><a href="${escapeHtml(link)}"${target}>${formatItalic(title)}</a></h3>
@@ -333,6 +416,9 @@
                         `;
                         container.appendChild(card);
                     });
+                    };
+                    drawFilters();
+                    render();
                 })
                 .catch(error => {
                     console.error('Error fetching blog data:', error);

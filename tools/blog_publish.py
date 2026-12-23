@@ -34,7 +34,7 @@ KST = timezone(timedelta(hours=9))
 QUEUE = os.path.join(ROOT, '_blog', 'queue.json')
 DRAFTS = os.path.join(ROOT, '_blog', 'drafts')
 META_KEYS = ['title', 'title_en', 'summary', 'summary_en', 'category', 'category_ko', 'tags',
-             'source', 'doi', 'newsletter_issue', 'author', 'author_en']
+             'source', 'doi', 'paper_date', 'newsletter_issue', 'author', 'author_en']
 
 
 def load(path):
