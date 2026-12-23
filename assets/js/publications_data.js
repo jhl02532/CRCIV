@@ -2571,6 +2571,19 @@ const publicationsData = [
         "category": "Collaborative"
     },
     {
+        "title": "Structural and functional differences in the antennal olfactory system of worker honey bees of *Apis mellifera* and *Apis cerana*",
+        "authors": "Jung, J. W., Park, K. W., Oh, H.-W., & Kwon, H. W.",
+        "year": 2014,
+        "date": "2014-09",
+        "venue": "Journal of Asia-Pacific Entomology",
+        "doi": "10.1016/j.aspen.2014.01.012",
+        "labs": [
+            "SNBL",
+            "CRCIV"
+        ],
+        "category": "Sensory"
+    },
+    {
         "title": "Effects of curcuminoids identified in rhizomes of *Curcuma longa* on BACE-1 inhibitory and behavioral activity and lifespan of Alzheimer's disease *Drosophila* models",
         "authors": "Wang, X., Kim, J.-R., Lee, S.-B., Kim, Y.-J., Jung, M. Y., Kwon, H.-W., & Ahn, Y.-J.",
         "year": 2014,

@@ -1,0 +1,14 @@
+{
+  "slug": "review_2006_AnophelesProboscisOlfaction",
+  "doi": "10.1073/pnas.0601107103",
+  "paper_date": "2006-09-05",
+  "title": "주둥이로도 냄새를 맡는 모기: 말라리아 모기의 미각기관에서 찾은 후각 반응",
+  "title_en": "A Mosquito That Smells with Its Mouthparts: Olfactory Responses in a Gustatory Organ of the Malaria Mosquito",
+  "summary": "전기순판도·단일 감각모 기록, 신경 추적, 후각수용체 발현 분석으로 말라리아 모기 Anopheles gambiae의 구기 순판이 사람 관련 냄새 물질에 반응하고 그 신호 일부가 더듬이엽으로 전달됨을 보여, 구기를 보조 후각기관으로 제시한 PNAS(2006) 논문 리뷰입니다.",
+  "summary_en": "A review of a PNAS (2006) study that used electrolabellogram and single sensillum recordings, neuronal tracing and odorant receptor expression analysis to show that the proboscis labellum of the malaria mosquito Anopheles gambiae responds to human-related odorants and sends part of its signal to the antennal lobes, identifying the proboscis as an accessory olfactory organ.",
+  "category": "Mosquitoes & Vectors",
+  "category_ko": "모기·매개체",
+  "tags": ["Anopheles_gambiae", "Olfaction", "Odorant_Receptor", "Electrophysiology"],
+  "source": "paper",
+  "note": "PMC(PMC1569196) 전문 기준. 출판사(NAS) 저작권 논문으로 CC 라이선스가 없어 그림은 넣지 않고 원문 그림 링크로 대신함."
+}

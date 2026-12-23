@@ -1,0 +1,19 @@
+{
+  "slug": "review_2007_AnophelesMaxillaryPalp",
+  "doi": "10.1016/j.cub.2007.07.062",
+  "paper_date": "2007-09-01",
+  "title": "세 개의 뉴런이 짠 냄새 지도: 말라리아 모기 상악수염은 이산화탄소와 옥텐올을 어떻게 맡는가",
+  "title_en": "An Odor Map Drawn by Three Neurons: How the Malaria Mosquito's Maxillary Palp Smells Carbon Dioxide and Octenol",
+  "summary": "말라리아 모기 Anopheles gambiae 상악수염의 곤봉형 감각모 속 세 후각 뉴런이 각각 이산화탄소(AgGR22·23·24), 1-옥텐-3-올(AgOR8), 넓은 범위의 냄새(AgOR28)를 맡으며 늘 세 개 한 조로 배열됨을 밝힌 연구 리뷰입니다.",
+  "summary_en": "A review of a study showing that the three olfactory neurons in each capitate peg of the Anopheles gambiae maxillary palp detect carbon dioxide (AgGR22, AgGR23, AgGR24), 1-octen-3-ol (AgOR8) and a broad range of odors (AgOR28), respectively, and are always arranged as a stereotyped triad.",
+  "category": "Mosquitoes & Vectors",
+  "category_ko": "모기·매개체",
+  "tags": [
+    "Anopheles_gambiae",
+    "Maxillary_palp",
+    "Odorant_receptor",
+    "CO2_detection"
+  ],
+  "source": "paper",
+  "note": "PubMed Central의 저자 원고(PMC3113458) 전문을 바탕으로 썼습니다. Experimental Procedures는 보충자료에 있어 읽지 않았습니다. 라이선스는 Elsevier 저작권(open archive 이용 약관, CC 아님)이라 그림을 넣지 않고 원문 그림 3·7 링크를 두었습니다."
+}

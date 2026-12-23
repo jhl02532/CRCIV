@@ -1,6 +1,6 @@
 ---
 name: blog-queue
-description: CRCIV 홈페이지 블로그의 게시 대기열을 채웁니다. 새 뉴스레터 기사와 아직 리뷰하지 않은 연구실·중점연구소 논문으로 한국어·영어 글을 쓰고 _blog/queue.json에 넣은 뒤 커밋·푸시합니다. "블로그 대기열 채워줘", "/blog-queue", "블로그 글 만들어줘", 대기열 부족 알림을 받았을 때 사용합니다. 매주 월요일 09:00 GitHub Actions가 대기열에서 한 편씩 자동 게시합니다.
+description: CRCIV 홈페이지 블로그의 게시 대기열을 채웁니다. 연구실 논문 리뷰 목록(출판 순서)의 다음 논문, 새로 나온 연구실 논문, 새 뉴스레터 기사로 한국어·영어 글을 쓰고 _blog/queue.json에 넣은 뒤 커밋·푸시합니다. "블로그 대기열 채워줘", "/blog-queue", "블로그 글 만들어줘", 대기열 부족 알림을 받았을 때 사용합니다. 매주 월요일 09:00 GitHub Actions가 대기열에서 한 편씩 자동 게시합니다.
 ---
 
 # 블로그 대기열 채우기
@@ -13,30 +13,34 @@ description: CRCIV 홈페이지 블로그의 게시 대기열을 채웁니다. �
    - 지침 머리의 상태가 "작성 중"이면 새 글을 모두 `--draft`로 넣는다(자동 게시 안 됨). "확정"이면 `queued`로 넣는다.
    - 상태가 "확정"인데 `_blog/queue.json`의 `"paused"`가 `true`이면 `false`로 바꾼다.
 2. `git pull --ff-only git@github.com:jhl02532/CRCIV.git main` 으로 최신 상태를 받는다(Actions가 매주 커밋한다).
-3. 기존 글 2편을 문체 표본으로 읽는다: 최근 게시된 `assets/posts/review_paper1*.md` 중 하나와 칼럼이 있으면 칼럼 하나.
+3. 게시된 글 2편을 문체 표본으로 읽는다: `assets/posts/review_paper10_CulexWolbachia2026.md`(그림 포함 표본)와 최근 게시된 다른 리뷰 하나, 칼럼이 있으면 칼럼 하나.
 
 ## 1. 소재 고르기
 `python3 tools/blog_candidates.py` 로 후보를 본다.
 - **목표:** 게시 대기(queued+draft) 글이 8편이 되도록, 한 번에 최대 6편까지 쓴다.
-- **우선순위:** 지침 5절을 따른다. 기본값은 ① 연구실(SNBL) 구성원이 저자인 새 논문 ② 새 뉴스레터의 감염병 칼럼 ③ 새 뉴스레터의 연구소 소식 모음 ④ 중점연구소 사사 논문 중 다른 연구팀 논문.
-- 논문 후보 목록에는 동명이인 논문이 섞일 수 있다. 저자에 권형욱 교수(Hyung Wook Kwon, 인천대)가 있거나 과제번호 2020R1A6A1A03041954를 사사한 것만 쓴다. 의심되면 쓰지 않는다.
-- 같은 달 대기열에 같은 분류가 몰리지 않게 섞는다.
+- **우선순위:** 지침 5절을 따른다.
+  1. "리뷰 목록 밖의 새 논문" 중 **연구실(SNBL) 논문**(`assets/js/publications_data.js`에서 labs에 SNBL, 또는 권형욱 교수 교신·연구실 구성원 1저자). 쓰고 나면 `_blog/review_plan.json`의 `papers` 끝에 출판일과 함께 추가한다.
+  2. "리뷰 목록에서 아직 쓰지 않은 논문"을 **위에서부터 순서대로**(#번호 순). 건너뛰지 않는다. 전문도 초록도 읽을 수 없는 논문만 건너뛰고, 그 사유를 그 항목의 `skip`에 적는다.
+  3. 새 뉴스레터 기사는 한 번에 1~2편까지, 대기열에서 논문 리뷰 3~4편마다 한 편꼴로 끼워 넣는다.
+- 목록 밖 논문 중 연구소 다른 연구팀 논문, 동명이인 논문(다른 분야의 같은 이름), 목록의 `excluded` 논문은 쓰지 않는다.
 
 ## 2. 글 쓰기
 글마다 `_blog/drafts/`에 파일 세 개를 만든다. 여러 편이면 글마다 하위 에이전트를 하나씩 병렬로 띄워도 된다(각자 자기 파일만 쓰게 한다).
 
 - `<slug>.md` 한국어 본문, `<slug>.en.md` 영어 본문(같은 구성의 충실한 번역), `<slug>.json` 메타데이터
 - **slug 규칙**
-  - 논문 리뷰: `review_paperNN_짧은이름연도` (NN은 `assets/posts/`와 `_blog/drafts/`에 있는 가장 큰 번호 + 1)
+  - 논문 리뷰: `review_<출판연도>_<영문짧은이름>` (예: `review_2006_AnophelesProboscisOlfaction`)
   - 감염병 칼럼: `column_NNN_짧은이름` (NNN = 뉴스레터 호수)
   - 연구소 소식 모음: `news_NNN_YYYYMM`
 - **메타데이터 키:** slug, title, title_en, summary(한국어 1~2문장), summary_en, category_ko(모기·매개체 / 꿀벌 / AI·센서 / 감염병 칼럼 / 연구소 소식), category(영문, 자동으로 맞춰짐), tags(영문 4개, 밑줄 연결), source("paper" 또는 "newsletter"), 논문이면 doi·paper_date, 뉴스레터면 newsletter_issue, 초록만 읽었으면 note에 그 사실.
 
 ### 논문 리뷰
+- 하위 에이전트에게 맡길 때는 이 저장소의 `_blog/guidelines.md`, 승인된 문체 표본(게시된 `assets/posts/review_*` 두 편), 위 slug·메타데이터 규칙, 그림 규칙(지침 2-1)을 그대로 전달한다.
 - Crossref(`curl -A "crciv-homepage-sync/1.0" https://api.crossref.org/works/<DOI>`)로 저자·권·논문번호·날짜를 확인하고, 전문은 출판사 페이지나 Europe PMC에서 읽는다. 개인정보를 요청에 넣지 않는다.
 - **정확성:** 수치·종명·방법·결과는 논문에 있는 것만. 저자가 하지 않은 해석이나 "최초" 주장 금지. 저자가 밝힌 한계는 유지.
 - 전문을 못 읽으면 초록 범위로만 쓰고 `note`에 남긴다. 지침이 허용하지 않으면 그 논문은 건너뛴다.
 - 구성과 분량은 지침 2절.
+- **그림:** 지침 2-1에 따라 라이선스를 직접 확인한다. CC BY 계열이면 핵심 그림 1~2개를 `_blog/drafts/<slug>/figN.jpg`로 받아 넣고, 아니면 넣지 않고 원문 그림 링크를 둔다. 받은 그림은 열어서 맞는 그림인지 확인한다. 게시할 때 그림 폴더는 자동으로 `assets/img/blog/<slug>/`로 옮겨진다.
 
 ### 뉴스레터 기사
 - 한국어 원문: `python3 tools/newsletter_text.py <호수>`. 영어: `newsletter/en/<호수 3자리>.json`의 articles.

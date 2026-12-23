@@ -116,6 +116,10 @@ for x in blog.get('items', []):
     sl = x.get('slug')
     if sl and str(x.get('link', '')).startswith('post.html'):
         check_path(f'blog {sl}', f'assets/posts/{sl}.md')
+        for f in (f'assets/posts/{sl}.md', f'assets/posts/en/{sl}.md'):
+            if os.path.exists(f):
+                for src in re.findall(r'src="(assets/img/blog/[^"]+)"', open(f, encoding='utf-8').read()):
+                    check_path(f'blog {sl} 그림', src)
         if x.get('en'):
             check_path(f'blog {sl}', f'assets/posts/en/{sl}.md')
         if not DATE.match(str(x.get('date', ''))):
@@ -134,6 +138,10 @@ if queue is not None:
         if sl in slugs:
             err(f'_blog/queue.json {sl}: 이미 게시된 글')
         check_path(f'대기열 {sl}', f'_blog/drafts/{sl}.md')
+        for f in (f'_blog/drafts/{sl}.md', f'_blog/drafts/{sl}.en.md'):
+            if os.path.exists(f):
+                for src in re.findall(r'src="(assets/img/blog/[^"]+)"', open(f, encoding='utf-8').read()):
+                    check_path(f'대기열 {sl} 그림', src.replace(f'assets/img/blog/{sl}/', f'_blog/drafts/{sl}/'))
         for k in ('title', 'summary', 'category_ko'):
             if not x.get(k):
                 err(f'_blog/queue.json {sl}: {k} 없음')

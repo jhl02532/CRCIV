@@ -1,0 +1,559 @@
+{
+  "_설명": "현재 연구 관심분야(연구분야 페이지의 5개 분야)에 맞는 연구실(SNBL) 논문을 출판 순서대로 정리한 블로그 리뷰 목록입니다. /blog-queue가 위에서부터 아직 쓰지 않은 논문을 차례로 리뷰합니다. 순서를 바꾸거나 줄을 지우거나 추가해도 됩니다. 이 목록이 만들어진 뒤 새로 나온 연구실 논문은 목록과 별개로 먼저 리뷰합니다.",
+  "created": "2026-12-23",
+  "excluded": [
+    {
+      "title": "Neuroprotective properties of phytochemicals against paraquat-induced oxidative stress and neurotoxicity in Drosophila melanogaster",
+      "reason": "초파리 신경보호 물질(약리)",
+      "doi": "10.1016/j.pestbp.2012.07.006"
+    },
+    {
+      "title": "Anti-elastolytic activity of a honeybee (Apis cerana) chymotrypsin inhibitor",
+      "reason": "꿀벌 단백질 생화학(공동연구)",
+      "doi": "10.1016/j.bbrc.2012.11.056"
+    },
+    {
+      "title": "Antimicrobial activity of a honeybee (Apis cerana) venom Kazal-type serine protease inhibitor",
+      "reason": "봉독 단백질 생화학(공동연구)",
+      "doi": "10.1016/j.toxicon.2013.09.017"
+    },
+    {
+      "title": "Functional characterization of naturally occurring melittin peptide isoforms in two honey bee species, Apis mellifera and Apis cerana",
+      "reason": "봉독 펩타이드 생화학(공동연구)",
+      "doi": "10.1016/j.peptides.2014.01.026"
+    },
+    {
+      "title": "Effects of curcuminoids identified in rhizomes of Curcuma longa on BACE-1 inhibitory and behavioral activity and lifespan of Alzheimer's disease Drosophila models",
+      "reason": "약리(공동연구)",
+      "doi": "10.1186/1472-6882-14-88"
+    },
+    {
+      "title": "Dual function of a bee (Apis cerana) inhibitor cysteine knot peptide that acts as an antifungal peptide and insecticidal venom toxin",
+      "reason": "꿀벌 펩타이드 생화학(공동연구)",
+      "doi": "10.1016/j.dci.2014.08.001"
+    },
+    {
+      "title": "SEM observations of Korean haplotype Varroa destructor (Acari: Varroidae) collected from Apis mellifera colonies",
+      "reason": "DOI 없음",
+      "doi": "#"
+    },
+    {
+      "title": "Effects and possible mechanisms of action of acacetin on the behavior and eye morphology of Drosophila models of Alzheimer's disease",
+      "reason": "초파리 약리(공동연구)",
+      "doi": "10.1038/srep16127"
+    },
+    {
+      "title": "Relationship between total phenolic contents and biological properties of propolis from 20 different regions in South Korea",
+      "reason": "프로폴리스 성분(공동연구)",
+      "doi": "10.1186/s12906-016-1043-y"
+    },
+    {
+      "title": "Comparative analysis of mitochondrial genomes of the honey bee subspecies A. m. caucasica and A. m. carpathica and refinement of their evolutionary lineages",
+      "reason": "러시아 서양종 꿀벌 아종(공동연구)",
+      "doi": "10.1080/00218839.2019.1622320"
+    },
+    {
+      "title": "Estimation of C-derived introgression into A. m. mellifera colonies in the Russian Urals using microsatellite genotyping",
+      "reason": "러시아 서양종 꿀벌 아종(공동연구)",
+      "doi": "10.1007/s13258-020-00966-0"
+    },
+    {
+      "title": "Comparison of Biochemical Constituents and Contents in Floral Nectar of Castanea spp",
+      "reason": "밤꽃 꿀샘 성분",
+      "doi": "10.3390/molecules25184225"
+    },
+    {
+      "title": "A revision of subspecies structure of western honey bee Apis mellifera",
+      "reason": "서양종 꿀벌 아종 분류(공동연구)",
+      "doi": "10.1016/j.sjbs.2020.08.001"
+    },
+    {
+      "title": "Effect of miticides amitraz and fluvalinate on reproduction and productivity of honey bee Apis mellifera",
+      "reason": "러시아 응애약 현장시험(공동연구)",
+      "doi": "10.31467/uluaricilik.883775"
+    },
+    {
+      "title": "Conservation of Apis mellifera mellifera L. in the Middle Ural: A Review of Genetic Diversity, Ecological Adaptation, and Breeding Perspectives",
+      "reason": "러시아 꿀벌 보전 리뷰(공동연구)",
+      "doi": "10.3390/insects16050512"
+    }
+  ],
+  "papers": [
+    {
+      "date": "2006-09-05",
+      "doi": "10.1073/pnas.0601107103",
+      "title": "Olfactory responses in a gustatory organ of the malaria vector mosquito Anopheles gambiae",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "area": "곤충 감각인지"
+    },
+    {
+      "date": "2007-07-17",
+      "doi": "10.1111/j.1365-2583.2007.00748.x",
+      "title": "Molecular characterization of the Aedes aegypti odorant receptor gene family",
+      "venue": "Insect Molecular Biology",
+      "area": "곤충 감각인지"
+    },
+    {
+      "date": "2007-09",
+      "doi": "10.1016/j.cub.2007.07.062",
+      "title": "Odor coding in the maxillary palp of the malaria vector mosquito Anopheles gambiae",
+      "venue": "Current Biology",
+      "area": "곤충 감각인지"
+    },
+    {
+      "date": "2009-09-14",
+      "doi": "10.1111/j.1460-9568.2009.06901.x",
+      "title": "Anopheles gambiae TRPA1 is a heat-activated channel expressed in thermosensitive sensilla of female antennae",
+      "venue": "European Journal of Neuroscience",
+      "area": "곤충 감각인지"
+    },
+    {
+      "date": "2011-01-01",
+      "doi": "10.1603/me10042",
+      "title": "Enhanced repellency of binary mixtures of Zanthoxylum armatum seed oil, vanillin, and their aerosols to mosquitoes under laboratory and field conditions",
+      "venue": "Journal of Medical Entomology",
+      "area": "질병 매개체 제어"
+    },
+    {
+      "date": "2012-07-01",
+      "doi": "10.1603/me11127",
+      "title": "Toxicity and synergic repellency of plant essential oil mixtures with vanillin against Aedes aegypti (Diptera: Culicidae)",
+      "venue": "Journal of Medical Entomology",
+      "area": "질병 매개체 제어"
+    },
+    {
+      "date": "2012-11-07",
+      "doi": "10.1371/journal.pone.0048838",
+      "title": "Molecular and kinetic properties of two acetylcholinesterases from the western honey bee, Apis mellifera",
+      "venue": "PLoS ONE",
+      "area": "질병 매개체 제어"
+    },
+    {
+      "date": "2013-11-18",
+      "doi": "10.1371/journal.pone.0080226",
+      "title": "Novel histopathological and molecular effects of natural compound pellitorine on larval midgut epithelium and anal gills of Aedes aegypti",
+      "venue": "PLoS ONE",
+      "area": "질병 매개체 제어"
+    },
+    {
+      "date": "2014-09",
+      "doi": "10.1016/j.aspen.2014.01.012",
+      "title": "Structural and functional differences in the antennal olfactory system of worker honey bees of Apis mellifera and Apis cerana",
+      "venue": "Journal of Asia-Pacific Entomology",
+      "area": "곤충 감각인지"
+    },
+    {
+      "date": "2015-01-02",
+      "doi": "10.1186/1471-2164-16-1",
+      "title": "Uncovering the novel characteristics of Asian honey bee, Apis cerana, by whole genome sequencing",
+      "venue": "BMC Genomics",
+      "area": "비교 유전체학"
+    },
+    {
+      "date": "2015-03",
+      "doi": "10.1016/j.aspen.2014.10.011",
+      "title": "Functional characterization of sugar receptors in the western honeybee, Apis mellifera",
+      "venue": "Journal of Asia-Pacific Entomology",
+      "area": "곤충 감각인지"
+    },
+    {
+      "date": "2015-08-25",
+      "doi": "10.1007/s13592-015-0381-y",
+      "title": "Mitochondrial DNA variations in Korean Apis cerana (Hymenoptera: Apidae) and development of another potential marker",
+      "venue": "Apidologie",
+      "area": "비교 유전체학"
+    },
+    {
+      "date": "2015-08-26",
+      "doi": "10.1038/srep13444",
+      "title": "A novel olfactory pathway is essential for fast and efficient blood-feeding in mosquitoes",
+      "venue": "Scientific Reports",
+      "area": "곤충 감각인지"
+    },
+    {
+      "date": "2015-09-04",
+      "doi": "10.1186/s12864-015-1868-7",
+      "title": "Genome-wide characterization of long intergenic non-coding RNAs (lincRNAs) provides new insight into viral diseases in honey bees Apis cerana and Apis mellifera",
+      "venue": "BMC Genomics",
+      "area": "비교 유전체학"
+    },
+    {
+      "date": "2015-11-18",
+      "doi": "10.1021/acsnano.5b03031",
+      "title": "Discrimination of umami tastants using floating electrode-based bioelectronic tongue mimicking insect taste systems",
+      "venue": "ACS Nano",
+      "area": "바이오센서 & AI"
+    },
+    {
+      "date": "2016-09",
+      "doi": "10.1016/j.aspen.2016.06.009",
+      "title": "Identification and expression patterns of two TRPV channel genes in antennae and Johnston's organ of the dengue and Zika virus vector mosquito, Aedes aegypti",
+      "venue": "Journal of Asia-Pacific Entomology",
+      "area": "곤충 감각인지"
+    },
+    {
+      "date": "2017-07-17",
+      "doi": "10.3390/molecules22071196",
+      "title": "Larvicidal and Nematicidal Activities of 3-Acylbarbituric Acid Analogues against Asian Tiger Mosquito, Aedes albopictus, and Pine Wood Nematode, Bursaphelenchus xylophilus",
+      "venue": "Molecules",
+      "area": "질병 매개체 제어"
+    },
+    {
+      "date": "2018-09-20",
+      "doi": "10.3390/ijms19102855",
+      "title": "The effects of high fat diet-induced stress on olfactory sensitivity, behaviors, and transcriptional profiling in Drosophila melanogaster",
+      "venue": "International Journal of Molecular Sciences",
+      "area": "곤충 감각인지"
+    },
+    {
+      "date": "2018-12-01",
+      "doi": "10.2478/jas-2018-0018",
+      "title": "Phylogenetic uniqueness of honeybee Apis cerana from the Korean Peninsula inferred from the mitochondrial, nuclear, and morphological data",
+      "venue": "Journal of Apicultural Science",
+      "area": "비교 유전체학"
+    },
+    {
+      "date": "2019-06",
+      "doi": "10.1016/j.aspen.2018.12.024",
+      "title": "Spatial releasing properties and mosquito repellency of cellulose-based beads containing essential oils and vanillin",
+      "venue": "Journal of Asia-Pacific Entomology",
+      "area": "질병 매개체 제어"
+    },
+    {
+      "date": "2019-08-12",
+      "doi": "10.1038/s41598-019-46738-z",
+      "title": "Characterization and its implication of a novel taste receptor detecting nutrients in the honey bee, Apis mellifera",
+      "venue": "Scientific Reports",
+      "area": "곤충 감각인지"
+    },
+    {
+      "date": "2019-12-01",
+      "doi": "10.2478/jas-2019-0024",
+      "title": "Phylogenetic relationships of Russian Far-East Apis cerana with other North Asian populations",
+      "venue": "Journal of Apicultural Science",
+      "area": "비교 유전체학"
+    },
+    {
+      "date": "2020-01-23",
+      "doi": "10.1038/s41598-020-57875-1",
+      "title": "Classification and morphological analysis of vector mosquitoes using deep convolutional neural networks",
+      "venue": "Scientific Reports",
+      "area": "바이오센서 & AI"
+    },
+    {
+      "date": "2020-03",
+      "doi": "10.1016/j.pestbp.2020.02.005",
+      "title": "Abdominal contact of fluvalinate induces olfactory deficit in Apis mellifera",
+      "venue": "Pesticide Biochemistry and Physiology",
+      "area": "곤충 감각인지"
+    },
+    {
+      "date": "2020-04",
+      "doi": "10.1016/j.jinsphys.2020.104040",
+      "title": "Volatile disease markers of American foulbrood-infected larvae in Apis mellifera",
+      "venue": "Journal of Insect Physiology",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2021-04",
+      "doi": "10.1016/j.aspen.2020.12.016",
+      "title": "Behavioral and molecular responses of Aedes aegypti to ultrasound",
+      "venue": "Journal of Asia-Pacific Entomology",
+      "area": "질병 매개체 제어"
+    },
+    {
+      "date": "2021-07-08",
+      "doi": "10.1093/g3journal/jkab223",
+      "title": "Improved Apis mellifera reference genome based on the alternative long-read-based assemblies",
+      "venue": "G3: Genes|Genomes|Genetics",
+      "area": "비교 유전체학"
+    },
+    {
+      "date": "2022-11-15",
+      "doi": "10.3390/insects13111053",
+      "title": "Genetic Relationships and Signatures of Adaptation to the Climatic Conditions in Populations of Apis cerana Based on the Polymorphism of the Gene Vitellogenin",
+      "venue": "Insects",
+      "area": "비교 유전체학"
+    },
+    {
+      "date": "2022-12",
+      "doi": "10.1016/j.aspen.2022.101967",
+      "title": "Comparison of physicochemical properties of pollen substitute diet for honey bee (Apis mellifera)",
+      "venue": "Journal of Asia-Pacific Entomology",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2022-12-01",
+      "doi": "10.1021/acssensors.2c01254",
+      "title": "Bioelectronic tongues mimicking insect taste systems for real-time discrimination between natural and artificial sweeteners",
+      "venue": "ACS Sensors",
+      "area": "바이오센서 & AI"
+    },
+    {
+      "date": "2022-12-17",
+      "doi": "10.3390/insects13121174",
+      "title": "Genetic Structure of Apis cerana Populations from South Korea, Vietnam and the Russian Far East Based on Microsatellite and Mitochondrial DNA Polymorphism",
+      "venue": "Insects",
+      "area": "비교 유전체학"
+    },
+    {
+      "date": "2023-06-05",
+      "doi": "10.1038/s41598-023-35641-3",
+      "title": "The relationships between microbiome diversity and epidemiology in domestic species of malaria-mediated mosquitoes of Korea",
+      "venue": "Scientific Reports",
+      "area": "비교 유전체학"
+    },
+    {
+      "date": "2023-09-21",
+      "doi": "10.1007/s13592-023-01026-8",
+      "title": "Cognitive impairment caused by abdominal exposure with fluvalinate in the Western honey bee, Apis mellifera",
+      "venue": "Apidologie",
+      "area": "곤충 감각인지"
+    },
+    {
+      "date": "2023-12-17",
+      "doi": "10.1111/1748-5967.12693",
+      "title": "Spatio-temporal incidence of malaria patients in Incheon Metropolitan City",
+      "venue": "Entomological Research",
+      "area": "질병 매개체 제어"
+    },
+    {
+      "date": "2023-12-22",
+      "doi": "10.3390/biom14010019",
+      "title": "Monitoring immune modulation in season population: Identifying effects and markers related to Apis mellifera ligustica honey bee health",
+      "venue": "Biomolecules",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2024-01-28",
+      "doi": "10.3390/pathogens13020122",
+      "title": "Gut Microbiota of Apis mellifera at Selected Ontogenetic Stages and Their Immunogenic Potential during Summer",
+      "venue": "Pathogens",
+      "area": "비교 유전체학"
+    },
+    {
+      "date": "2024-02-01",
+      "doi": "10.3390/insects15020101",
+      "title": "Comparative Study of the Effect of Pollen Substitute Diets on Honey Bees during Early Spring",
+      "venue": "Insects",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2024-03-18",
+      "doi": "10.3390/insects15030201",
+      "title": "Geographical characteristics of Culex tritaeniorhynchus and Culex orientalis microbiomes in Korea",
+      "venue": "Insects",
+      "area": "비교 유전체학"
+    },
+    {
+      "date": "2024-04",
+      "doi": "10.1016/j.ibmb.2023.104069",
+      "title": "A single mutation in the mosquito (Aedes aegypti) olfactory receptor 8 causes loss of function to 1-octen-3-ol",
+      "venue": "Insect Biochemistry and Molecular Biology",
+      "area": "곤충 감각인지"
+    },
+    {
+      "date": "2024-04-12",
+      "doi": "10.3390/ijms25084271",
+      "title": "The Effects of Artificial Diets on the Expression of Molecular Marker Genes Related to Honey Bee Health",
+      "venue": "International Journal of Molecular Sciences",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2024-05-16",
+      "doi": "10.3390/insects15050361",
+      "title": "Enhancing Honey Bee Health: Evaluating Pollen Substitute Diets in Field and Cage Experiments",
+      "venue": "Insects",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2024-07-31",
+      "doi": "10.3390/microorganisms12081567",
+      "title": "The Improving Effects of Probiotic-Added Pollen Substitute Diets on the Gut Microbiota and Individual Health of Honey Bee (Apis mellifera L.)",
+      "venue": "Microorganisms",
+      "area": "비교 유전체학"
+    },
+    {
+      "date": "2024-12-09",
+      "doi": "10.1371/journal.pone.0315062",
+      "title": "The effect of seasonal temperatures on the physiology of the overwintered honey bee",
+      "venue": "PLOS ONE",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2025-02-17",
+      "doi": "10.1186/s12864-025-11322-5",
+      "title": "In the battle of survival: transcriptome analysis of hypopharyngeal gland of the Apis mellifera under temperature-stress",
+      "venue": "BMC Genomics",
+      "area": "비교 유전체학"
+    },
+    {
+      "date": "2025-03",
+      "doi": "10.1016/j.envpol.2025.125812",
+      "title": "Sub-lethal exposure to 2,4-Dichlorophenoxyacetic acid disrupts nursing and foraging behaviors in honey bees",
+      "venue": "Environmental Pollution",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2025-07-24",
+      "doi": "10.1038/s41598-025-12338-3",
+      "title": "Chromosome level de novo hybrid assembly of Asian honeybee, Apis cerana Koreana",
+      "venue": "Scientific Reports",
+      "area": "비교 유전체학"
+    },
+    {
+      "date": "2025-09",
+      "doi": "10.1016/j.jinsphys.2025.104857",
+      "title": "Modeling biological age to assess maturation and ageing (Apis mellifera)",
+      "venue": "Journal of Insect Physiology",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2026-02-24",
+      "doi": "10.1021/acsami.5c26088",
+      "title": "Direct diagnosis of chalkbrood disease by smelling infected honey bee larvae via bioelectronic noses with a single-carbon-atomic resolution",
+      "venue": "ACS Applied Materials & Interfaces",
+      "area": "바이오센서 & AI"
+    },
+    {
+      "date": "2026-03",
+      "doi": "10.1016/j.jinsphys.2026.104945",
+      "title": "Chronic heat stress disrupts foraging motivation in honey bees",
+      "venue": "Journal of Insect Physiology",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2026-04-30",
+      "doi": "10.17519/apiculture.2026.04.41.1.23",
+      "title": "Differential Metabolic and Immune Responses of Honey Bees to Honey- and Sugar Syrup-Based Diets under Heat Stress",
+      "venue": "Journal of Apiculture",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2026-05-01",
+      "doi": "10.1021/acsami.5c20450",
+      "title": "Functional Nanovesicle-Embedded Hydrogel Biosensors for the Real-Time Monitoring of Queen Mandibular Pheromone in Both Aqueous and Gaseous Environments",
+      "venue": "ACS Applied Materials & Interfaces",
+      "area": "바이오센서 & AI"
+    },
+    {
+      "date": "2026-05-05",
+      "doi": "10.1128/spectrum.02587-25",
+      "title": "Spatiotemporal variation in the microbiome of Aedes vexans from Korea reveals regional markers linked to environmental risk factors",
+      "venue": "Microbiology Spectrum",
+      "area": "비교 유전체학"
+    },
+    {
+      "date": "2026-06",
+      "doi": "10.1016/j.ecoinf.2026.103797",
+      "title": "Immune-derived biological age as a machine learning predictor of health in the honey bee model",
+      "venue": "Ecological Informatics",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2026-06-30",
+      "doi": "10.17519/apiculture.2026.06.41.2.131",
+      "title": "A Conserved Proteomic Module for Diet Evaluation in Honey Bees",
+      "venue": "Journal of Apiculture",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2026-07-01",
+      "doi": "10.1093/jme/tjag113",
+      "title": "Morphological characteristics of antennal and maxillary palp sensilla in three East Asian biting midges, Culicoides (Diptera: Ceratopogonidae)",
+      "venue": "Journal of Medical Entomology",
+      "area": "곤충 감각인지"
+    },
+    {
+      "date": "2026-07-28",
+      "doi": "10.3390/insects17080780",
+      "title": "Diet Quality Shapes Metabolic and Immune Transcriptional Responses of Honey Bees Under Acute Heat Stress",
+      "venue": "Insects",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2026-08",
+      "doi": "10.1016/j.ecoinf.2026.103911",
+      "title": "HIVE: Hierarchical identification in visual entomology for pest recognition",
+      "venue": "Ecological Informatics",
+      "area": "바이오센서 & AI"
+    },
+    {
+      "date": "2026-09-18",
+      "doi": "10.3390/insects17090964",
+      "title": "Persistence, Seasonal Dynamics, and Regional Differentiation of the Parasitic Mite Tropilaelaps mercedesae in Apis mellifera L. Colonies Under Non-Endemic Climatic Conditions",
+      "venue": "Insects",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2026-10-08",
+      "doi": "10.3390/ani16193147",
+      "title": "Integrated Assessment of Pollen Substitute Diets in Honey Bees Based on Transcriptional Responses, Immune-Derived Predicted Biological Age, and Survival",
+      "venue": "Animals",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2026-10-17",
+      "doi": "10.3390/ijms27209237",
+      "title": "Metabolomic Profiling Reveals Heat-Responsive Metabolic Markers in Honey Bee Workers Under Contrasting Diets",
+      "venue": "International Journal of Molecular Sciences",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2026-11-09",
+      "doi": "10.3390/cimb48111188",
+      "title": "Nutritional Imbalance Reshapes the Body Metabolome of Worker Honey Bees (Apis mellifera): Direction-Specific Changes in Amino-Acid and Lipid Metabolism",
+      "venue": "Current Issues in Molecular Biology",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2026-11-11",
+      "doi": "10.3390/insects17111174",
+      "title": "Effects of Pollen-Derived Nutrient Supplementation and Honey Type on Sucrose Responsiveness, Associative Learning, Memory, and Survival in Honey Bees",
+      "venue": "Insects",
+      "area": "곤충 감각인지"
+    },
+    {
+      "date": "2026-11-17",
+      "doi": "10.3390/agriculture16222526",
+      "title": "Molecular Responses of Honey Bees to Contrasting Sugar and Beebread Diets: Exploratory Proteomics and Targeted Gene Expression Analysis",
+      "venue": "Agriculture",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2026-11-18",
+      "doi": "10.3389/fmicb.2026.1984743",
+      "title": "Wolbachia dominance and host-form-consistent geographic structuring of the Culex pipiens complex microbiome across the Republic of Korea",
+      "venue": "Frontiers in Microbiology",
+      "area": "비교 유전체학"
+    },
+    {
+      "date": "2026-11-19",
+      "doi": "10.1007/s00248-026-02929-6",
+      "title": "Host Species Identity and Wolbachia Infection are the Dominant Correlates of Bacterial Community Structure in Co-occurring Mosquitoes from Two South Korean Wetlands",
+      "venue": "Microbial Ecology",
+      "area": "비교 유전체학"
+    },
+    {
+      "date": "2026-11-30",
+      "doi": "10.17519/apiculture.2026.11.41.4.407",
+      "title": "Genomic Position of Managed Korean Apis cerana Relative to Chinese and Japanese Lineages",
+      "venue": "Journal of Apiculture",
+      "area": "비교 유전체학"
+    },
+    {
+      "date": "2026-11-30",
+      "doi": "10.17519/apiculture.2026.11.41.4.481",
+      "title": "Diet and Heat Stress Reveal Molecular Responses Beyond a Four-Gene Immune-Age Index in Honey Bees",
+      "venue": "Journal of Apiculture",
+      "area": "기후변화 생태학 & 노화"
+    },
+    {
+      "date": "2026-12-09",
+      "doi": "10.3390/agriculture16242729",
+      "title": "Field Evaluation of Soybean-Based Pollen Substitute Diets: Honey Bee Colony Performance and Gene Expression",
+      "venue": "Agriculture",
+      "area": "기후변화 생태학 & 노화"
+    }
+  ]
+}

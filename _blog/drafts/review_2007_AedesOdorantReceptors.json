@@ -1,0 +1,19 @@
+{
+  "slug": "review_2007_AedesOdorantReceptors",
+  "doi": "10.1111/j.1365-2583.2007.00748.x",
+  "paper_date": "2007-07-17",
+  "title": "냄새로 사람을 찾는 모기의 유전자 목록: 이집트숲모기 냄새 수용체 131개의 정체와 분포",
+  "title_en": "The Gene List of a Mosquito That Hunts by Smell: The 131 Odorant Receptors of Aedes aegypti and Where They Are Expressed",
+  "summary": "이집트숲모기 유전체에서 냄새 수용체 후보 131개를 찾아 말라리아 모기 Anopheles gambiae와 비교하고, 성충의 더듬이·주둥이·소악수와 유충 더듬이에서 각 유전자의 발현을 RT–PCR로 조사한 Insect Molecular Biology(2007) 논문 리뷰입니다.",
+  "summary_en": "A review of an Insect Molecular Biology (2007) study that identified 131 candidate odorant receptors in the Aedes aegypti genome, compared them with those of the malaria mosquito Anopheles gambiae, and used RT–PCR to map their expression in adult antennae, proboscis and maxillary palps and in larval antennae.",
+  "category": "Mosquitoes & Vectors",
+  "category_ko": "모기·매개체",
+  "tags": [
+    "Aedes_aegypti",
+    "Odorant_Receptors",
+    "Olfaction",
+    "Comparative_Genomics"
+  ],
+  "source": "paper",
+  "note": "전문은 PubMed Central의 NIH 저자 원고(PMC3100214, NIHMS293649)로 읽음. Wiley 저작권(라이선스 표시 없음)이라 그림은 넣지 않고 원문 그림 2·4와 표 1로 링크함. 저자 원고 본문은 소악수 발현 유전자를 'AaOr9 and AaOr49'로 적었으나 표 1과 이어지는 문장에 따라 AaOr8·AaOr49로 썼다."
+}

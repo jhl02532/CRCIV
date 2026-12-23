@@ -6,78 +6,38 @@
   <atom:link href="https://jhl02532.github.io/CRCIV/feed.xml" rel="self" type="application/rss+xml"/>
   <description>인천대학교 매개체감염병연구소(CRCIV) 연구팀의 논문 리뷰와 연구 소식</description>
   <language>ko</language>
-  <lastBuildDate>Tue, 05 May 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0900</lastBuildDate>
   <item>
-    <title>아미노산 하나의 차이가 독의 세기를 바꾼다: 꿀벌 멜리틴 이소폼 기능 비교</title>
-    <link>https://jhl02532.github.io/CRCIV/post.html?id=review_paper07_Peptides2014</link>
-    <guid isPermaLink="true">https://jhl02532.github.io/CRCIV/post.html?id=review_paper07_Peptides2014</guid>
-    <pubDate>Tue, 05 May 2026 09:00:00 +0900</pubDate>
-    <category>생화학</category>
-    <description>서양꿀벌과 동양꿀벌의 멜리틴 이소폼 구조 차이가 세포막 파괴 활성과 항균 능력에 미치는 영향을 정밀 분석한 Peptides(2014) 논문 리뷰입니다.</description>
+    <title>볼바키아의 그늘 아래 숨은 지도: 제주와 내륙을 가르는 빨간집모기의 세균 군집</title>
+    <link>https://jhl02532.github.io/CRCIV/post.html?id=review_paper10_CulexWolbachia2026</link>
+    <guid isPermaLink="true">https://jhl02532.github.io/CRCIV/post.html?id=review_paper10_CulexWolbachia2026</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    <category>모기·매개체</category>
+    <description>전국 22개 권역의 빨간집모기 복합종 29개 풀을 16S rRNA로 분석해, 군집의 평균 45.1%를 차지하는 Wolbachia의 영향을 걷어내자 제주와 내륙의 세균 군집이 뚜렷이 갈리고 두 형(빨간집모기·지하집모기)의 군집은 비슷함을 밝힌 연구 리뷰입니다.</description>
   </item>
   <item>
-    <title>같은 꿀벌, 다른 코: Apis mellifera와 Apis cerana 더듬이 후각계 비교</title>
-    <link>https://jhl02532.github.io/CRCIV/post.html?id=review_paper06_AntennaOlfactory</link>
-    <guid isPermaLink="true">https://jhl02532.github.io/CRCIV/post.html?id=review_paper06_AntennaOlfactory</guid>
-    <pubDate>Tue, 05 May 2026 09:00:00 +0900</pubDate>
-    <category>신경과학</category>
-    <description>서양꿀벌과 동양꿀벌의 더듬이 후각 시스템을 구조·기능·분자 수준에서 입체적으로 비교하여 두 종의 생태적 차이의 근원을 밝힌 연구 리뷰입니다.</description>
+    <title>폭염이 꿀벌의 몸에 남긴 흔적: 대사체로 찾은 열 스트레스 지표와 먹이의 역할</title>
+    <link>https://jhl02532.github.io/CRCIV/post.html?id=review_paper12_HeatMetabolome2026</link>
+    <guid isPermaLink="true">https://jhl02532.github.io/CRCIV/post.html?id=review_paper12_HeatMetabolome2026</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    <category>꿀벌</category>
+    <description>꿀벌빵과 설탕물, 또는 설탕물만 먹인 일벌을 45 °C에 3시간 노출한 뒤 UPLC-QTOF/MS 대사체 분석으로 열 반응 대사물질을 찾고, 유리 아미노산 증가와 페닐알라닌 대사를 열 스트레스 지표 후보로 제시한 IJMS(2026) 논문 리뷰입니다.</description>
   </item>
   <item>
-    <title>아시아 꿀벌의 설계도를 처음으로 읽다: Apis cerana 전장 유전체 해독</title>
-    <link>https://jhl02532.github.io/CRCIV/post.html?id=review_paper05_BMCGenomics2015</link>
-    <guid isPermaLink="true">https://jhl02532.github.io/CRCIV/post.html?id=review_paper05_BMCGenomics2015</guid>
-    <pubDate>Tue, 05 May 2026 09:00:00 +0900</pubDate>
-    <category>유전체학</category>
-    <description>동양꿀벌(Apis cerana)의 전장 유전체를 세계 최초로 해독하여 서양꿀벌과의 유전적 차이와 고유한 생태적 특성을 규명한 BMC Genomics(2015) 논문 리뷰입니다.</description>
+    <title>210만 장의 곤충 사진으로 AI에게 분류학을 가르치다: 19단계 계층 해충 데이터셋 HIVE</title>
+    <link>https://jhl02532.github.io/CRCIV/post.html?id=review_paper13_HIVE2026</link>
+    <guid isPermaLink="true">https://jhl02532.github.io/CRCIV/post.html?id=review_paper13_HIVE2026</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    <category>AI·센서</category>
+    <description>13,434개 범주, 2,106,735장의 해충 이미지에 19단계 분류 계급 정보를 담은 대규모 벤치마크 데이터셋 HIVE를 구축하여, 여러 분류 계급에 걸친 해충 인식과 처음 보는 해충의 유사종 검색을 가능하게 한 Ecological Informatics(2026) 논문 리뷰입니다.</description>
   </item>
   <item>
-    <title>모기 몸속 세균이 말라리아 위험도를 알고 있다: 국내 Anopheles sinensis 마이크로바이옴 연구</title>
-    <link>https://jhl02532.github.io/CRCIV/post.html?id=review_paper04_ScientificReports2023</link>
-    <guid isPermaLink="true">https://jhl02532.github.io/CRCIV/post.html?id=review_paper04_ScientificReports2023</guid>
-    <pubDate>Tue, 05 May 2026 09:00:00 +0900</pubDate>
-    <category>마이크로바이옴</category>
-    <description>한국의 주요 말라리아 매개 모기인 얼룩날개모기의 장내 마이크로바이옴이 지역별 말라리아 발생률과 어떤 상관관계가 있는지 분석한 최신 연구 리뷰입니다.</description>
-  </item>
-  <item>
-    <title>딥러닝으로 모기를 구별하다: 종·성별·흡혈 여부를 한 번에 분류하는 CNN</title>
-    <link>https://jhl02532.github.io/CRCIV/post.html?id=review_paper03_ScientificReports2020</link>
-    <guid isPermaLink="true">https://jhl02532.github.io/CRCIV/post.html?id=review_paper03_ScientificReports2020</guid>
-    <pubDate>Tue, 05 May 2026 09:00:00 +0900</pubDate>
-    <category>AI / 딥러닝</category>
-    <description>합성곱 신경망(CNN)을 활용하여 모기의 이미지로부터 종, 성별, 흡혈 상태를 전문가 수준의 정확도로 자동 분류하는 시스템을 제안한 연구 리뷰입니다.</description>
-  </item>
-  <item>
-    <title>말라리아 모기의 후각 지도: 상악수염 세 뉴런이 숙주를 찾는 방법</title>
-    <link>https://jhl02532.github.io/CRCIV/post.html?id=review_paper02_CurrentBiology2007</link>
-    <guid isPermaLink="true">https://jhl02532.github.io/CRCIV/post.html?id=review_paper02_CurrentBiology2007</guid>
-    <pubDate>Tue, 05 May 2026 09:00:00 +0900</pubDate>
-    <category>논문 리뷰</category>
-    <description>말라리아 모기의 상악수염에 존재하는 세 개의 뉴런이 각각 어떻게 냄새를 맡고 뇌로 신호를 보내는지, 그 분자적·생리학적 지도를 완성한 Current Biology 논문(2007) 리뷰입니다.</description>
-  </item>
-  <item>
-    <title>모기 구기(口器)는 냄새도 맡는다: 말라리아 모기 후각 연구의 시작</title>
-    <link>https://jhl02532.github.io/CRCIV/post.html?id=review_paper01_PNAS2006</link>
-    <guid isPermaLink="true">https://jhl02532.github.io/CRCIV/post.html?id=review_paper01_PNAS2006</guid>
-    <pubDate>Tue, 05 May 2026 09:00:00 +0900</pubDate>
-    <category>논문 리뷰</category>
-    <description>모기 구기가 단순한 미각기관이 아닌 후각 기능을 겸비하고 있음을 세계 최초로 규명하여 학계의 통념을 뒤집은 PNAS 논문(2006) 리뷰입니다.</description>
-  </item>
-  <item>
-    <title>꿀벌의 코를 칩에 담다: 탄소 원자 하나 차이를 구별하는 바이오전자 코</title>
-    <link>https://jhl02532.github.io/CRCIV/post.html?id=review_paper09_BioelectronicNose2026</link>
-    <guid isPermaLink="true">https://jhl02532.github.io/CRCIV/post.html?id=review_paper09_BioelectronicNose2026</guid>
-    <pubDate>Fri, 01 May 2026 09:00:00 +0900</pubDate>
-    <category>바이오전자 / AI</category>
-    <description>꿀벌의 후각 수용체 AmOr13a를 탄소나노튜브 트랜지스터(CNT-FET)에 성공적으로 이식하여 단일 탄소 원자 해상도로 초크브루드 감염을 현장에서 직접 진단하는 바이오전자 코 기술 개발 연구 리뷰입니다.</description>
-  </item>
-  <item>
-    <title>벌집이 썩는 냄새를 맡는다: 미국부저병 유충의 휘발성 질병 마커 발견</title>
-    <link>https://jhl02532.github.io/CRCIV/post.html?id=review_paper08_AmericanFoulbrood</link>
-    <guid isPermaLink="true">https://jhl02532.github.io/CRCIV/post.html?id=review_paper08_AmericanFoulbrood</guid>
-    <pubDate>Wed, 15 Apr 2020 09:00:00 +0900</pubDate>
-    <category>화학생태학</category>
-    <description>미국부저병(AFB)에 감염된 꿀벌 유충이 방출하는 특이 휘발성 질병 마커(VDM)를 GC-MS 및 EAG로 규명하여 꿀벌 위생 행동의 화학생리학적 기반을 밝힌 연구 리뷰입니다.</description>
+    <title>조각 2,431개에서 염색체 16개로: 한국 토종벌 Apis cerana koreana의 염색체 수준 유전체</title>
+    <link>https://jhl02532.github.io/CRCIV/post.html?id=review_paper11_ApisCeranaGenome2025</link>
+    <guid isPermaLink="true">https://jhl02532.github.io/CRCIV/post.html?id=review_paper11_ApisCeranaGenome2025</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+    <category>꿀벌</category>
+    <description>나노포어 장리드와 일루미나 단리드를 결합한 하이브리드 조립으로 한국 토종벌(Apis cerana koreana)의 16개 염색체와 미토콘드리아 유전체를 복원하고, 센트로미어·텔로미어 반복 서열과 서양꿀벌과의 염색체 구조 차이를 밝힌 Scientific Reports(2025) 논문 리뷰입니다.</description>
   </item>
 </channel>
 </rss>

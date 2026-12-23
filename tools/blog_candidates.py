@@ -5,9 +5,12 @@
     python3 tools/blog_candidates.py          # 사람이 읽는 목록
     python3 tools/blog_candidates.py --json   # 기계용 JSON
 
-1) 뉴스레터: 영문 번역까지 끝난 호 중 아직 블로그 글로 만들지 않은 호
+1) 리뷰 목록(_blog/review_plan.json): 출판 순서대로 정리한 연구실 논문 중 아직 쓰지 않은 것(위에서부터)
 2) 새 논문: 중점연구소 과제번호를 사사한 논문 + 권형욱 교수 논문(최근 2년) 중
-   아직 리뷰하지 않은 것(블로그 본문·대기열·sources_done 의 DOI와 대조)
+   리뷰 목록에 없고 아직 리뷰하지 않은 것(목록 작성 이후 나온 논문은 우선 리뷰)
+3) 뉴스레터: 영문 번역까지 끝난 호 중 아직 블로그 글로 만들지 않은 호
+"리뷰함"은 게시된 글(blog_data.json의 doi)·초안 메타데이터·대기열·sources_done 의 DOI로 판단합니다.
+(본문 참고문헌에 인용된 DOI는 세지 않습니다.)
 """
 import glob
 import json
@@ -51,9 +54,11 @@ def crossref(params):
 
 def covered_dois():
     dois = set()
-    for f in glob.glob(os.path.join(ROOT, 'assets', 'posts', '*.md')) + glob.glob(os.path.join(ROOT, '_blog', 'drafts', '*.md')):
+    for f in glob.glob(os.path.join(ROOT, '_blog', 'drafts', '*.json')):
         with open(f, encoding='utf-8') as fh:
-            dois |= {d.lower().rstrip('.') for d in re.findall(r'doi\.org/(10\.[^\s)>\]]+)', fh.read())}
+            doi = json.load(fh).get('doi')
+        if doi:
+            dois.add(str(doi).lower())
     q = load('_blog/queue.json', {})
     dois |= {str(x.get('doi', '')).lower() for x in q.get('items', []) if x.get('doi')}
     dois |= {d.lower() for d in q.get('sources_done', {}).get('dois', [])}
@@ -125,17 +130,38 @@ def paper_candidates():
     return sorted(out, key=lambda x: x['date'], reverse=True)
 
 
+def plan_candidates():
+    plan = load('_blog/review_plan.json', {})
+    covered = covered_dois()
+    return [dict(p, order=i) for i, p in enumerate(plan.get('papers', []), 1) if p['doi'].lower() not in covered]
+
+
 def main():
-    res = {'newsletters': newsletter_candidates(), 'papers': paper_candidates()}
+    plan = plan_candidates()
+    in_plan = {p['doi'].lower() for p in load('_blog/review_plan.json', {}).get('papers', [])}
+    excluded = {e.get('doi', '').lower() for e in load('_blog/review_plan.json', {}).get('excluded', [])}
+    papers = [x for x in paper_candidates() if x['doi'] not in in_plan and x['doi'] not in excluded]
+    src = open(os.path.join(ROOT, 'assets', 'js', 'publications_data.js'), encoding='utf-8').read()
+    pubs = json.loads(src[src.index('['):src.rindex(']') + 1])
+    snbl = {str(p.get('doi', '')).lower() for p in pubs if 'SNBL' in p.get('labs', [])}
+    for x in papers:
+        x['snbl'] = x['doi'] in snbl
+    papers.sort(key=lambda x: (not x['snbl'], x['date']))
+    res = {'plan': plan, 'newsletters': newsletter_candidates(), 'papers': papers}
     if '--json' in sys.argv:
         print(json.dumps(res, ensure_ascii=False, indent=2))
         return
+    print(f"== 리뷰 목록에서 아직 쓰지 않은 논문 {len(plan)}편 (위에서부터 차례로)")
+    for x in plan[:12]:
+        print(f"  #{x['order']} {x['date']} {x['venue'][:30]} | {x['title'][:70]} | {x['doi']} [{x['area']}]")
+    if len(plan) > 12:
+        print(f"  … 외 {len(plan) - 12}편")
     print(f"== 아직 글로 만들지 않은 뉴스레터 {len(res['newsletters'])}호")
     for x in res['newsletters']:
         print(f"  {x['issue']}호 {x['year']}.{x['month']:02d} {x['topic']} (영문 {'있음' if x['english'] else '없음'}, 기사 {len(x['articles'])}건)")
-    print(f"== 리뷰하지 않은 논문 {len(res['papers'])}편")
+    print(f"== 리뷰 목록 밖의 새 논문 {len(res['papers'])}편 (연구실 논문이면 우선 리뷰, 아니면 판단)")
     for x in res['papers']:
-        tag = ('사사' if x['award'] else '') + (' 권형욱' if x['kwon_author'] else '') + ('' if x['on_site'] else ' 논문목록에없음')
+        tag = ('연구실 ' if x['snbl'] else '') + ('사사' if x['award'] else '') + (' 권형욱' if x['kwon_author'] else '') + ('' if x['on_site'] else ' 논문목록에없음')
         print(f"  {x['date']} {x['journal'][:30]} | {x['title'][:70]} | {x['doi']} [{tag.strip()}]")
 
 

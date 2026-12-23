@@ -1,82 +1,124 @@
 {
-  "paused": true,
+  "paused": false,
   "items": [
     {
-      "slug": "review_paper10_CulexWolbachia2026",
-      "doi": "10.3389/fmicb.2026.1984743",
-      "paper_date": "2026-11-18",
-      "title": "볼바키아의 그늘 아래 숨은 지도: 제주와 내륙을 가르는 빨간집모기의 세균 군집",
-      "title_en": "A Map Hidden in Wolbachia's Shadow: The Bacterial Communities That Set Jeju Apart from the Mainland in House Mosquitoes",
-      "summary": "전국 22개 권역의 빨간집모기 복합종 29개 풀을 16S rRNA로 분석해, 군집의 평균 45.1%를 차지하는 Wolbachia의 영향을 걷어내자 제주와 내륙의 세균 군집이 뚜렷이 갈리고 두 형(빨간집모기·지하집모기)의 군집은 비슷함을 밝힌 연구 리뷰입니다.",
-      "summary_en": "A review of the first nationwide 16S rRNA survey of the Culex pipiens complex microbiome in Korea (29 pools from 22 regions), showing that once Wolbachia, which made up 45.1% of the community on average, was accounted for, Jeju and mainland mosquitoes carried distinct bacterial communities while the two host forms (Cx. pipiens pallens and form molestus) were similar.",
+      "slug": "review_2006_AnophelesProboscisOlfaction",
+      "doi": "10.1073/pnas.0601107103",
+      "paper_date": "2006-09-05",
+      "title": "주둥이로도 냄새를 맡는 모기: 말라리아 모기의 미각기관에서 찾은 후각 반응",
+      "title_en": "A Mosquito That Smells with Its Mouthparts: Olfactory Responses in a Gustatory Organ of the Malaria Mosquito",
+      "summary": "전기순판도·단일 감각모 기록, 신경 추적, 후각수용체 발현 분석으로 말라리아 모기 Anopheles gambiae의 구기 순판이 사람 관련 냄새 물질에 반응하고 그 신호 일부가 더듬이엽으로 전달됨을 보여, 구기를 보조 후각기관으로 제시한 PNAS(2006) 논문 리뷰입니다.",
+      "summary_en": "A review of a PNAS (2006) study that used electrolabellogram and single sensillum recordings, neuronal tracing and odorant receptor expression analysis to show that the proboscis labellum of the malaria mosquito Anopheles gambiae responds to human-related odorants and sends part of its signal to the antennal lobes, identifying the proboscis as an accessory olfactory organ.",
       "category": "Mosquitoes & Vectors",
       "category_ko": "모기·매개체",
       "tags": [
-        "Culex_pipiens",
-        "Wolbachia",
-        "Microbiome",
-        "16S_rRNA"
+        "Anopheles_gambiae",
+        "Olfaction",
+        "Odorant_Receptor",
+        "Electrophysiology"
       ],
       "source": "paper",
-      "status": "draft"
+      "note": "PMC(PMC1569196) 전문 기준. 출판사(NAS) 저작권 논문으로 CC 라이선스가 없어 그림은 넣지 않고 원문 그림 링크로 대신함.",
+      "status": "queued"
     },
     {
-      "slug": "review_paper11_ApisCeranaGenome2025",
-      "doi": "10.1038/s41598-025-12338-3",
-      "paper_date": "2025-07-24",
-      "title": "조각 2,431개에서 염색체 16개로: 한국 토종벌 Apis cerana koreana의 염색체 수준 유전체",
-      "title_en": "From 2,431 Fragments to 16 Chromosomes: A Chromosome-Level Genome of the Korean Native Honey Bee, Apis cerana koreana",
-      "summary": "나노포어 장리드와 일루미나 단리드를 결합한 하이브리드 조립으로 한국 토종벌(Apis cerana koreana)의 16개 염색체와 미토콘드리아 유전체를 복원하고, 센트로미어·텔로미어 반복 서열과 서양꿀벌과의 염색체 구조 차이를 밝힌 Scientific Reports(2025) 논문 리뷰입니다.",
-      "summary_en": "A review of a Scientific Reports (2025) paper that used a hybrid assembly of nanopore long reads and Illumina short reads to reconstruct the 16 chromosomes and mitochondrial genome of the Korean native honey bee (Apis cerana koreana), revealing its centromeric and telomeric repeats and its chromosome-structure differences from the Western honey bee.",
-      "category": "Honey Bees",
-      "category_ko": "꿀벌",
+      "slug": "review_2007_AedesOdorantReceptors",
+      "doi": "10.1111/j.1365-2583.2007.00748.x",
+      "paper_date": "2007-07-17",
+      "title": "냄새로 사람을 찾는 모기의 유전자 목록: 이집트숲모기 냄새 수용체 131개의 정체와 분포",
+      "title_en": "The Gene List of a Mosquito That Hunts by Smell: The 131 Odorant Receptors of Aedes aegypti and Where They Are Expressed",
+      "summary": "이집트숲모기 유전체에서 냄새 수용체 후보 131개를 찾아 말라리아 모기 Anopheles gambiae와 비교하고, 성충의 더듬이·주둥이·소악수와 유충 더듬이에서 각 유전자의 발현을 RT–PCR로 조사한 Insect Molecular Biology(2007) 논문 리뷰입니다.",
+      "summary_en": "A review of an Insect Molecular Biology (2007) study that identified 131 candidate odorant receptors in the Aedes aegypti genome, compared them with those of the malaria mosquito Anopheles gambiae, and used RT–PCR to map their expression in adult antennae, proboscis and maxillary palps and in larval antennae.",
+      "category": "Mosquitoes & Vectors",
+      "category_ko": "모기·매개체",
       "tags": [
-        "Apis_cerana",
-        "Genome_Assembly",
-        "Nanopore_Sequencing",
-        "Structural_Variation"
+        "Aedes_aegypti",
+        "Odorant_Receptors",
+        "Olfaction",
+        "Comparative_Genomics"
       ],
       "source": "paper",
-      "status": "draft"
+      "note": "전문은 PubMed Central의 NIH 저자 원고(PMC3100214, NIHMS293649)로 읽음. Wiley 저작권(라이선스 표시 없음)이라 그림은 넣지 않고 원문 그림 2·4와 표 1로 링크함. 저자 원고 본문은 소악수 발현 유전자를 'AaOr9 and AaOr49'로 적었으나 표 1과 이어지는 문장에 따라 AaOr8·AaOr49로 썼다.",
+      "status": "queued"
     },
     {
-      "slug": "review_paper12_HeatMetabolome2026",
-      "doi": "10.3390/ijms27209237",
-      "paper_date": "2026-10-17",
-      "title": "폭염이 꿀벌의 몸에 남긴 흔적: 대사체로 찾은 열 스트레스 지표와 먹이의 역할",
-      "title_en": "What a Heat Wave Leaves in a Honey Bee's Body: Metabolic Markers of Heat Stress and the Role of Diet",
-      "summary": "꿀벌빵과 설탕물, 또는 설탕물만 먹인 일벌을 45 °C에 3시간 노출한 뒤 UPLC-QTOF/MS 대사체 분석으로 열 반응 대사물질을 찾고, 유리 아미노산 증가와 페닐알라닌 대사를 열 스트레스 지표 후보로 제시한 IJMS(2026) 논문 리뷰입니다.",
-      "summary_en": "A review of an IJMS (2026) study that used UPLC-QTOF/MS metabolomics on worker bees fed bee bread plus sucrose or sucrose alone and exposed to 45 °C for 3 hours, identifying an expanded free-amino-acid pool and phenylalanine metabolism as candidate markers of acute heat stress.",
-      "category": "Honey Bees",
-      "category_ko": "꿀벌",
+      "slug": "review_2007_AnophelesMaxillaryPalp",
+      "doi": "10.1016/j.cub.2007.07.062",
+      "paper_date": "2007-09-01",
+      "title": "세 개의 뉴런이 짠 냄새 지도: 말라리아 모기 상악수염은 이산화탄소와 옥텐올을 어떻게 맡는가",
+      "title_en": "An Odor Map Drawn by Three Neurons: How the Malaria Mosquito's Maxillary Palp Smells Carbon Dioxide and Octenol",
+      "summary": "말라리아 모기 Anopheles gambiae 상악수염의 곤봉형 감각모 속 세 후각 뉴런이 각각 이산화탄소(AgGR22·23·24), 1-옥텐-3-올(AgOR8), 넓은 범위의 냄새(AgOR28)를 맡으며 늘 세 개 한 조로 배열됨을 밝힌 연구 리뷰입니다.",
+      "summary_en": "A review of a study showing that the three olfactory neurons in each capitate peg of the Anopheles gambiae maxillary palp detect carbon dioxide (AgGR22, AgGR23, AgGR24), 1-octen-3-ol (AgOR8) and a broad range of odors (AgOR28), respectively, and are always arranged as a stereotyped triad.",
+      "category": "Mosquitoes & Vectors",
+      "category_ko": "모기·매개체",
       "tags": [
-        "Apis_mellifera",
-        "Heat_Stress",
-        "Metabolomics",
-        "Bee_Bread"
+        "Anopheles_gambiae",
+        "Maxillary_palp",
+        "Odorant_receptor",
+        "CO2_detection"
       ],
       "source": "paper",
-      "status": "draft"
+      "note": "PubMed Central의 저자 원고(PMC3113458) 전문을 바탕으로 썼습니다. Experimental Procedures는 보충자료에 있어 읽지 않았습니다. 라이선스는 Elsevier 저작권(open archive 이용 약관, CC 아님)이라 그림을 넣지 않고 원문 그림 3·7 링크를 두었습니다.",
+      "status": "queued"
     },
     {
-      "slug": "review_paper13_HIVE2026",
-      "doi": "10.1016/j.ecoinf.2026.103911",
-      "paper_date": "2026-07-09",
-      "title": "210만 장의 곤충 사진으로 AI에게 분류학을 가르치다: 19단계 계층 해충 데이터셋 HIVE",
-      "title_en": "Teaching AI Taxonomy with 2.1 Million Insect Photos: HIVE, a 19-Level Hierarchical Pest Dataset",
-      "summary": "13,434개 범주, 2,106,735장의 해충 이미지에 19단계 분류 계급 정보를 담은 대규모 벤치마크 데이터셋 HIVE를 구축하여, 여러 분류 계급에 걸친 해충 인식과 처음 보는 해충의 유사종 검색을 가능하게 한 Ecological Informatics(2026) 논문 리뷰입니다.",
-      "summary_en": "A review of an Ecological Informatics (2026) paper that built HIVE, a large-scale benchmark of 2,106,735 pest images in 13,434 categories annotated across 19 taxonomic levels, enabling pest recognition across multiple taxonomic levels and retrieval of look-alike species for unseen pests.",
-      "category": "AI & Sensors",
-      "category_ko": "AI·센서",
+      "slug": "review_2009_AnophelesTRPA1",
+      "doi": "10.1111/j.1460-9568.2009.06901.x",
+      "paper_date": "2009-09-14",
+      "title": "모기는 어떻게 체온을 느끼는가: 말라리아모기 더듬이 끝의 열 감지 채널 TRPA1",
+      "title_en": "How Mosquitoes Feel Body Heat: The Heat-Sensing Channel TRPA1 at the Tip of the Malaria Mosquito's Antenna",
+      "summary": "말라리아모기(Anopheles gambiae) 암컷 더듬이 끝의 작은 강상 감각모에서 온도 상승에 반응하는 신경을 기록하고, 그 신경에서 발현되는 AgTRPA1이 개구리 난모세포에서 25~37 °C의 온도 상승에 의해 활성화되는 열 감지 채널임을 보인 European Journal of Neuroscience(2009) 논문 리뷰입니다.",
+      "summary_en": "A review of a European Journal of Neuroscience (2009) study that recorded heat-responsive neurons in small coeloconic sensilla at the tip of the female Anopheles gambiae antenna and showed that AgTRPA1, expressed in those neurons, is a heat-sensing channel activated by temperature rises from 25 to about 37 °C in frog oocytes.",
+      "category": "Mosquitoes & Vectors",
+      "category_ko": "모기·매개체",
       "tags": [
-        "Pest_Recognition",
-        "Deep_Learning",
-        "Hierarchical_Classification",
-        "Benchmark_Dataset"
+        "Anopheles_gambiae",
+        "TRPA1",
+        "Thermoreception",
+        "Antennal_Sensilla"
       ],
       "source": "paper",
-      "status": "draft",
-      "note": "초록만 읽고 작성(ScienceDirect 전문 접근 불가). 전문 확인 후 모델명·성능 수치·한계 보강 필요."
+      "note": "전문은 PubMed Central의 저자 원고(PMC3106298)로 읽었다. Wiley 출판사 저작권(오픈 라이선스 없음)이라 그림을 넣지 않고 원문 그림 2·4로 링크했다.",
+      "status": "queued"
+    },
+    {
+      "slug": "review_2011_ZanthoxylumRepellent",
+      "doi": "10.1603/me10042",
+      "paper_date": "2011-01-01",
+      "title": "바닐린이 늘린 보호 시간: 개산초 씨앗 기름 모기 기피제를 실험실과 들판에서 시험하다",
+      "title_en": "Protection Time Extended by Vanillin: Testing a Zanthoxylum armatum Seed Oil Mosquito Repellent in the Laboratory and the Field",
+      "summary": "개산초(Zanthoxylum armatum) 씨앗 기름과 바닐린의 1:4 혼합물이 실험실에서 90분까지 같은 양의 DEET보다 이집트숲모기를 잘 막고, 두 물질을 넣은 에어로졸이 파주 들판에서 60분 동안 DEET 10% 제품과 같은 보호 효과를 보였지만 그 뒤로는 DEET에 미치지 못함을 밝힌 연구 리뷰입니다.",
+      "summary_en": "A review of a study showing that a 1:4 mixture of Zanthoxylum armatum seed oil and vanillin repelled Aedes aegypti better than the same dose of DEET through 90 minutes in the laboratory, and that aerosols containing the two matched a 10% DEET product for 60 minutes in field tests in Paju, Korea, but fell short of DEET afterwards.",
+      "category": "Mosquitoes & Vectors",
+      "category_ko": "모기·매개체",
+      "tags": [
+        "Mosquito_Repellent",
+        "Essential_Oil",
+        "Vanillin",
+        "Aedes_aegypti"
+      ],
+      "source": "paper",
+      "status": "queued"
+    },
+    {
+      "slug": "review_2012_EssentialOilVanillin",
+      "doi": "10.1603/ME11127",
+      "paper_date": "2012-07-01",
+      "title": "바닐린이 더한 270분: 식물 정유 혼합물로 이집트숲모기를 막아 내다",
+      "title_en": "270 Minutes with a Little Vanillin: Plant Essential Oil Mixtures That Kept Aedes aegypti at Bay",
+      "summary": "여섯 가지 식물 정유와 바닐린 혼합물을 이집트숲모기 성충에 시험해, 레몬그라스·Xanthoxylum 정유·바닐린(1:3:1) 조성이 15% DEET(247.5분)보다 긴 270분의 완전 보호 시간을 보이고 셀룰로스 구슬 제형으로 2시간 동안 90% 넘는 기피율을 유지함을 보인 Journal of Medical Entomology(2012) 논문 리뷰입니다.",
+      "summary_en": "A review of a Journal of Medical Entomology (2012) study that tested six plant essential oils and vanillin mixtures on adult Aedes aegypti, finding that a lemongrass oil, Xanthoxylum oil and vanillin composition (1:3:1) gave 270 minutes of complete protection, longer than the 247.5 minutes of 15% DEET, and that a porous cellulose bead formulation kept repellency above 90% for 2 hours.",
+      "category": "Mosquitoes & Vectors",
+      "category_ko": "모기·매개체",
+      "tags": [
+        "Aedes_aegypti",
+        "Essential_Oils",
+        "Mosquito_Repellent",
+        "Vanillin"
+      ],
+      "source": "paper",
+      "note": "전문은 출판사(OUP) 비공개 논문이고 학술지·BioOne 페이지가 자동 접근을 막아, PubMed(PMID 22897048)·Crossref의 초록과 서지 정보만으로 썼습니다. 출판사 저작권 논문이라 그림은 넣지 않고 원문 링크로 대신했습니다.",
+      "status": "queued"
     }
   ],
   "sources_done": {
@@ -85,7 +127,13 @@
       "10.3389/fmicb.2026.1984743",
       "10.3390/ijms27209237",
       "10.1016/j.ecoinf.2026.103911",
-      "10.1038/s41598-025-12338-3"
+      "10.1038/s41598-025-12338-3",
+      "10.1073/pnas.0601107103",
+      "10.1111/j.1365-2583.2007.00748.x",
+      "10.1016/j.cub.2007.07.062",
+      "10.1111/j.1460-9568.2009.06901.x",
+      "10.1603/me10042",
+      "10.1603/me11127"
     ]
   }
 }

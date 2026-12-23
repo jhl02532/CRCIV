@@ -12,7 +12,7 @@
     "items": [ {slug, status: "queued"|"draft", ...메타데이터}, ... ],   # 위에서부터 순서대로 게시
     "sources_done": {"newsletter_issues": [...], "dois": [...]}       # 이미 글로 만든 소재(중복 방지)
   }
-본문: _blog/drafts/<slug>.md(한국어), <slug>.en.md(영어, 선택), <slug>.jpg(대표 이미지, 선택)
+본문: _blog/drafts/<slug>.md(한국어), <slug>.en.md(영어, 선택), <slug>.jpg(대표 이미지, 선택), <slug>/figN.jpg(본문 그림, 선택)
 
 게시하면 본문을 assets/posts/(영어는 assets/posts/en/), 이미지를 assets/img/blog/로 옮기고
 blog_data.json 맨 위에 추가한 뒤 sitemap·RSS·공유 페이지를 다시 만듭니다.
@@ -122,6 +122,12 @@ def main():
         shutil.move(md_en, os.path.join(ROOT, 'assets', 'posts', 'en', f'{slug}.md'))
     if os.path.exists(cover):
         shutil.move(cover, os.path.join(ROOT, 'assets', 'img', 'blog', f'{slug}.jpg'))
+    figdir = os.path.join(DRAFTS, slug)
+    if os.path.isdir(figdir):  # 본문 그림(_blog/drafts/<slug>/figN.jpg → assets/img/blog/<slug>/)
+        dest = os.path.join(ROOT, 'assets', 'img', 'blog', slug)
+        if os.path.isdir(dest):
+            shutil.rmtree(dest)
+        shutil.move(figdir, dest)
     meta_file = os.path.join(DRAFTS, f'{slug}.json')
     if os.path.exists(meta_file):
         os.remove(meta_file)
