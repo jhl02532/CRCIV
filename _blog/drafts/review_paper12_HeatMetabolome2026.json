@@ -1,0 +1,13 @@
+{
+  "slug": "review_paper12_HeatMetabolome2026",
+  "doi": "10.3390/ijms27209237",
+  "paper_date": "2026-10-17",
+  "title": "폭염이 꿀벌의 몸에 남긴 흔적: 대사체로 찾은 열 스트레스 지표와 먹이의 역할",
+  "title_en": "What a Heat Wave Leaves in a Honey Bee's Body: Metabolic Markers of Heat Stress and the Role of Diet",
+  "summary": "꿀벌빵과 설탕물, 또는 설탕물만 먹인 일벌을 45 °C에 3시간 노출한 뒤 UPLC-QTOF/MS 대사체 분석으로 열 반응 대사물질을 찾고, 유리 아미노산 증가와 페닐알라닌 대사를 열 스트레스 지표 후보로 제시한 IJMS(2026) 논문 리뷰입니다.",
+  "summary_en": "A review of an IJMS (2026) study that used UPLC-QTOF/MS metabolomics on worker bees fed bee bread plus sucrose or sucrose alone and exposed to 45 °C for 3 hours, identifying an expanded free-amino-acid pool and phenylalanine metabolism as candidate markers of acute heat stress.",
+  "category": "Honey Bees",
+  "category_ko": "꿀벌",
+  "tags": ["Apis_mellifera", "Heat_Stress", "Metabolomics", "Bee_Bread"],
+  "source": "paper"
+}

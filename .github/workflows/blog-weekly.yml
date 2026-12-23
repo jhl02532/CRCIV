@@ -1,0 +1,75 @@
+# 매주 월요일 09:00(KST) 블로그 대기열(_blog/queue.json)에서 글 한 편을 게시합니다.
+# GitHub의 예약 실행은 몇 분~1시간가량 늦을 수 있습니다.
+# 저장소 Actions 탭에서 "Run workflow"로 바로 실행할 수도 있습니다.
+name: Weekly blog post
+
+on:
+  schedule:
+    - cron: '0 0 * * 1'   # 월요일 00:00 UTC = 09:00 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  issues: write
+
+concurrency:
+  group: blog-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Publish the next queued post
+        id: pub
+        run: python3 tools/blog_publish.py
+
+      - name: Validate site data
+        run: python3 tools/validate.py
+
+      - name: Commit and push
+        if: steps.pub.outputs.published != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "blog: ${{ steps.pub.outputs.published }} 게시(자동)"
+          git push
+
+      - name: Rebuild GitHub Pages
+        if: steps.pub.outputs.published != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsS -X POST \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/pages/builds" \
+            || echo "Pages 빌드 요청 실패(푸시로 이미 빌드가 시작됐을 수 있음)"
+
+      - name: Open an issue when the queue runs low
+        if: steps.pub.outputs.paused != 'true' && fromJSON(steps.pub.outputs.remaining || '0') < 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          REMAINING: ${{ steps.pub.outputs.remaining }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          repo, token = os.environ['REPO'], os.environ['GH_TOKEN']
+          title = '블로그 대기열이 거의 비었습니다'
+          def api(url, data=None):
+              req = urllib.request.Request(url, data=json.dumps(data).encode() if data else None,
+                  headers={'Authorization': f'Bearer {token}', 'Accept': 'application/vnd.github+json'})
+              return json.load(urllib.request.urlopen(req))
+          issues = api(f'https://api.github.com/repos/{repo}/issues?state=open&per_page=100')
+          if any(i.get('title') == title for i in issues):
+              print('이미 열린 알림이 있습니다'); raise SystemExit
+          body = (f"게시 대기 글이 {os.environ.get('REMAINING') or 0}편 남았습니다.\n\n"
+                  "이 컴퓨터의 Claude Code에서 `/blog-queue`를 실행해 새 뉴스레터와 새 논문으로 대기열을 채워 주세요.")
+          api(f'https://api.github.com/repos/{repo}/issues', {'title': title, 'body': body})
+          print('알림 이슈를 열었습니다')
+          PY

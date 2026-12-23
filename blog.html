@@ -25,6 +25,7 @@
     <link rel="alternate" hreflang="en" href="https://jhl02532.github.io/CRCIV/blog.html?lang=en">
     <link rel="alternate" hreflang="x-default" href="https://jhl02532.github.io/CRCIV/blog.html">
     <!-- Styles -->
+    <link rel="alternate" type="application/rss+xml" title="CRCIV 블로그" href="feed.xml">
     <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
@@ -294,7 +295,7 @@
                         const target = isExternal ? ' target="_blank" rel="noopener noreferrer"' : '';
                         const linkText = isExternal ? t('blogFullPaper') : t('blogReadReview');
                         const title = L(post, 'title');
-                        const koOnly = isEn && !isExternal && t('koreanOnlyNote')
+                        const koOnly = isEn && !isExternal && post.en !== true && t('koreanOnlyNote')
                             ? `<span class="blog-lang-note" lang="en">${escapeHtml(t('koreanOnlyNote'))}</span>` : '';
 
                         const card = document.createElement('article');

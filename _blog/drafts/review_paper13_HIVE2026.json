@@ -1,0 +1,13 @@
+{
+  "slug": "review_paper13_HIVE2026",
+  "doi": "10.1016/j.ecoinf.2026.103911",
+  "paper_date": "2026-07-09",
+  "title": "210만 장의 곤충 사진으로 AI에게 분류학을 가르치다: 19단계 계층 해충 데이터셋 HIVE",
+  "title_en": "Teaching AI Taxonomy with 2.1 Million Insect Photos: HIVE, a 19-Level Hierarchical Pest Dataset",
+  "summary": "13,434개 범주, 2,106,735장의 해충 이미지에 19단계 분류 계급 정보를 담은 대규모 벤치마크 데이터셋 HIVE를 구축하여, 여러 분류 계급에 걸친 해충 인식과 처음 보는 해충의 유사종 검색을 가능하게 한 Ecological Informatics(2026) 논문 리뷰입니다.",
+  "summary_en": "A review of an Ecological Informatics (2026) paper that built HIVE, a large-scale benchmark of 2,106,735 pest images in 13,434 categories annotated across 19 taxonomic levels, enabling pest recognition across multiple taxonomic levels and retrieval of look-alike species for unseen pests.",
+  "category": "AI & Sensors",
+  "category_ko": "AI·센서",
+  "tags": ["Pest_Recognition", "Deep_Learning", "Hierarchical_Classification", "Benchmark_Dataset"],
+  "source": "paper"
+}

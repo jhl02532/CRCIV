@@ -1,0 +1,91 @@
+{
+  "paused": true,
+  "items": [
+    {
+      "slug": "review_paper10_CulexWolbachia2026",
+      "doi": "10.3389/fmicb.2026.1984743",
+      "paper_date": "2026-11-18",
+      "title": "볼바키아의 그늘 아래 숨은 지도: 제주와 내륙을 가르는 빨간집모기의 세균 군집",
+      "title_en": "A Map Hidden in Wolbachia's Shadow: The Bacterial Communities That Set Jeju Apart from the Mainland in House Mosquitoes",
+      "summary": "전국 22개 권역의 빨간집모기 복합종 29개 풀을 16S rRNA로 분석해, 군집의 평균 45.1%를 차지하는 Wolbachia의 영향을 걷어내자 제주와 내륙의 세균 군집이 뚜렷이 갈리고 두 형(빨간집모기·지하집모기)의 군집은 비슷함을 밝힌 연구 리뷰입니다.",
+      "summary_en": "A review of the first nationwide 16S rRNA survey of the Culex pipiens complex microbiome in Korea (29 pools from 22 regions), showing that once Wolbachia, which made up 45.1% of the community on average, was accounted for, Jeju and mainland mosquitoes carried distinct bacterial communities while the two host forms (Cx. pipiens pallens and form molestus) were similar.",
+      "category": "Mosquitoes & Vectors",
+      "category_ko": "모기·매개체",
+      "tags": [
+        "Culex_pipiens",
+        "Wolbachia",
+        "Microbiome",
+        "16S_rRNA"
+      ],
+      "source": "paper",
+      "status": "draft"
+    },
+    {
+      "slug": "review_paper11_ApisCeranaGenome2025",
+      "doi": "10.1038/s41598-025-12338-3",
+      "paper_date": "2025-07-24",
+      "title": "조각 2,431개에서 염색체 16개로: 한국 토종벌 Apis cerana koreana의 염색체 수준 유전체",
+      "title_en": "From 2,431 Fragments to 16 Chromosomes: A Chromosome-Level Genome of the Korean Native Honey Bee, Apis cerana koreana",
+      "summary": "나노포어 장리드와 일루미나 단리드를 결합한 하이브리드 조립으로 한국 토종벌(Apis cerana koreana)의 16개 염색체와 미토콘드리아 유전체를 복원하고, 센트로미어·텔로미어 반복 서열과 서양꿀벌과의 염색체 구조 차이를 밝힌 Scientific Reports(2025) 논문 리뷰입니다.",
+      "summary_en": "A review of a Scientific Reports (2025) paper that used a hybrid assembly of nanopore long reads and Illumina short reads to reconstruct the 16 chromosomes and mitochondrial genome of the Korean native honey bee (Apis cerana koreana), revealing its centromeric and telomeric repeats and its chromosome-structure differences from the Western honey bee.",
+      "category": "Honey Bees",
+      "category_ko": "꿀벌",
+      "tags": [
+        "Apis_cerana",
+        "Genome_Assembly",
+        "Nanopore_Sequencing",
+        "Structural_Variation"
+      ],
+      "source": "paper",
+      "status": "draft"
+    },
+    {
+      "slug": "review_paper12_HeatMetabolome2026",
+      "doi": "10.3390/ijms27209237",
+      "paper_date": "2026-10-17",
+      "title": "폭염이 꿀벌의 몸에 남긴 흔적: 대사체로 찾은 열 스트레스 지표와 먹이의 역할",
+      "title_en": "What a Heat Wave Leaves in a Honey Bee's Body: Metabolic Markers of Heat Stress and the Role of Diet",
+      "summary": "꿀벌빵과 설탕물, 또는 설탕물만 먹인 일벌을 45 °C에 3시간 노출한 뒤 UPLC-QTOF/MS 대사체 분석으로 열 반응 대사물질을 찾고, 유리 아미노산 증가와 페닐알라닌 대사를 열 스트레스 지표 후보로 제시한 IJMS(2026) 논문 리뷰입니다.",
+      "summary_en": "A review of an IJMS (2026) study that used UPLC-QTOF/MS metabolomics on worker bees fed bee bread plus sucrose or sucrose alone and exposed to 45 °C for 3 hours, identifying an expanded free-amino-acid pool and phenylalanine metabolism as candidate markers of acute heat stress.",
+      "category": "Honey Bees",
+      "category_ko": "꿀벌",
+      "tags": [
+        "Apis_mellifera",
+        "Heat_Stress",
+        "Metabolomics",
+        "Bee_Bread"
+      ],
+      "source": "paper",
+      "status": "draft"
+    },
+    {
+      "slug": "review_paper13_HIVE2026",
+      "doi": "10.1016/j.ecoinf.2026.103911",
+      "paper_date": "2026-07-09",
+      "title": "210만 장의 곤충 사진으로 AI에게 분류학을 가르치다: 19단계 계층 해충 데이터셋 HIVE",
+      "title_en": "Teaching AI Taxonomy with 2.1 Million Insect Photos: HIVE, a 19-Level Hierarchical Pest Dataset",
+      "summary": "13,434개 범주, 2,106,735장의 해충 이미지에 19단계 분류 계급 정보를 담은 대규모 벤치마크 데이터셋 HIVE를 구축하여, 여러 분류 계급에 걸친 해충 인식과 처음 보는 해충의 유사종 검색을 가능하게 한 Ecological Informatics(2026) 논문 리뷰입니다.",
+      "summary_en": "A review of an Ecological Informatics (2026) paper that built HIVE, a large-scale benchmark of 2,106,735 pest images in 13,434 categories annotated across 19 taxonomic levels, enabling pest recognition across multiple taxonomic levels and retrieval of look-alike species for unseen pests.",
+      "category": "AI & Sensors",
+      "category_ko": "AI·센서",
+      "tags": [
+        "Pest_Recognition",
+        "Deep_Learning",
+        "Hierarchical_Classification",
+        "Benchmark_Dataset"
+      ],
+      "source": "paper",
+      "status": "draft",
+      "note": "초록만 읽고 작성(ScienceDirect 전문 접근 불가). 전문 확인 후 모델명·성능 수치·한계 보강 필요."
+    }
+  ],
+  "sources_done": {
+    "newsletter_issues": [],
+    "dois": [
+      "10.3389/fmicb.2026.1984743",
+      "10.3390/ijms27209237",
+      "10.1016/j.ecoinf.2026.103911",
+      "10.1038/s41598-025-12338-3"
+    ]
+  }
+}

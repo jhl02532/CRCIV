@@ -49,6 +49,11 @@
             color: var(--accent-color);
             text-decoration: underline;
         }
+        .post-share { margin-top: 1.5rem; display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; }
+        .btn-share { display: inline-flex; align-items: center; gap: .4rem; padding: .5rem 1rem; border-radius: 999px;
+            border: 1px solid var(--border-color); background: var(--white); color: var(--text-main); font: inherit; font-size: .9rem; cursor: pointer; }
+        .btn-share:hover { border-color: var(--accent-color); color: var(--accent-color); }
+        .post-share-done { font-size: .85rem; color: var(--text-muted); }
         .post-lang-notice {
             margin: 0 0 2rem;
             padding: 0.9rem 1.2rem;
@@ -141,13 +146,20 @@
             </div>
 
             <div class="article-tags" id="post-tags"></div>
+
+            <div class="post-share">
+                <button type="button" class="btn-share" id="post-share" hidden>
+                    <i class="fas fa-link" aria-hidden="true"></i> <span data-translate="postShareCopy">공유 링크 복사</span>
+                </button>
+                <span class="post-share-done" id="post-share-done" role="status" aria-live="polite"></span>
+            </div>
         </article>
 
         <div class="article-footer">
             <img src="assets/img/favicon.svg" alt="" class="author-img" width="80" height="80">
             <div class="author-info">
                 <h4 data-translate="postAuthorTeam">CRCIV 연구팀</h4>
-                <p data-translate="postAuthorNote">본 포스팅은 CRCIV 연구팀에서 작성한 논문 리뷰입니다.</p>
+                <p id="post-author-note" data-translate="postAuthorNote">본 포스팅은 CRCIV 연구팀에서 작성한 논문 리뷰입니다.</p>
             </div>
         </div>
     </main>
@@ -180,7 +192,12 @@
                 postNotFoundTitle: '글을 찾을 수 없습니다',
                 postNotFound: '주소가 잘못되었거나 삭제된 글입니다.',
                 postMissingId: '어떤 글을 볼지 주소에 지정되지 않았습니다.',
-                postBackToBlog: '블로그 목록으로'
+                postBackToBlog: '블로그 목록으로',
+                postShareCopy: '공유 링크 복사',
+                postShareDone: '링크를 복사했습니다',
+                postShareFail: '복사하지 못했습니다. 주소창의 주소를 이용해 주세요.',
+                postNoteNewsletter: '이 글은 CRCIV MAGAZINE {issue}호에 실린 기사를 블로그용으로 옮긴 것입니다.',
+                postNoteNewsletterLink: '뉴스레터 원문 보기'
             },
             en: {
                 pageTitlePost: 'Blog Post | CRCIV',
@@ -202,7 +219,12 @@
                 postNotFoundTitle: 'Post not found',
                 postNotFound: 'The address may be wrong, or the post has been removed.',
                 postMissingId: 'No post was specified in the address.',
-                postBackToBlog: 'Back to the blog'
+                postBackToBlog: 'Back to the blog',
+                postShareCopy: 'Copy share link',
+                postShareDone: 'Link copied',
+                postShareFail: 'Could not copy. Please use the address in the address bar.',
+                postNoteNewsletter: 'This post is adapted from an article in CRCIV MAGAZINE No. {issue}.',
+                postNoteNewsletterLink: 'Read the newsletter'
             }
         });
 
@@ -295,14 +317,37 @@
                         .map(tag => `<span class="article-tag">#${escapeHtml(tag)}</span>`).join('');
 
                     // 본문은 한국어로만 쓰여 있습니다: 영어 화면에서는 안내를 띄웁니다
-                    if (isEn && t('postKoreanOnly')) {
+                    const hasEn = isEn && postMeta.en === true;
+                    if (isEn && !hasEn && t('postKoreanOnly')) {
                         $('post-lang-notice').innerHTML = `<i class="fas fa-language" aria-hidden="true"></i> ${escapeHtml(t('postKoreanOnly'))}`;
                         $('post-lang-notice').hidden = false;
                         body.setAttribute('lang', 'ko');
                     }
 
                     const slug = String(postMeta.slug || postMeta.id).replace(/[^\w.-]/g, '');
-                    const mdPath = `assets/posts/${slug}.md`;
+                    const mdPath = hasEn ? `assets/posts/en/${slug}.md` : `assets/posts/${slug}.md`;
+
+                    // 글 출처에 맞는 맺음말
+                    if (postMeta.source === 'newsletter' && postMeta.newsletter_issue) {
+                        const no = String(postMeta.newsletter_issue).replace(/\D/g, '');
+                        const href = isEn ? `newsletter-issue.html?issue=${no}` : 'newsletter.html';
+                        $('post-author-note').innerHTML = `${escapeHtml(t('postNoteNewsletter').replace('{issue}', no))} <a href="${href}">${escapeHtml(t('postNoteNewsletterLink'))}</a>`;
+                        $('post-author-note').removeAttribute('data-translate');
+                    }
+
+                    // 공유 링크: 글마다 만든 공유 페이지(p/…)를 쓰면 메신저 미리보기에 글 제목·이미지가 나옵니다
+                    const shareBtn = $('post-share');
+                    const shareUrl = new URL((isEn ? 'p/en/' : 'p/') + slug + '.html', location.href).toString();
+                    shareBtn.hidden = false;
+                    shareBtn.addEventListener('click', () => {
+                        const done = msg => { $('post-share-done').textContent = msg; };
+                        if (navigator.share && matchMedia('(pointer: coarse)').matches) {
+                            navigator.share({ title: plainTitle, url: shareUrl }).catch(() => {});
+                            return;
+                        }
+                        (navigator.clipboard ? navigator.clipboard.writeText(shareUrl) : Promise.reject())
+                            .then(() => done(t('postShareDone')), () => done(t('postShareFail')));
+                    });
 
                     return fetch(mdPath)
                         .then(response => {

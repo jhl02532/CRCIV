@@ -108,6 +108,38 @@ for x in blog.get('items', []):
     check_path(f'blog "{x.get("title", "")[:30]}"', x.get('image'))
     if x.get('file'):
         check_path(f'blog "{x.get("title", "")[:30]}"', x.get('file'))
+slugs = collections.Counter(x.get('slug') for x in blog.get('items', []))
+for sl, c in slugs.items():
+    if sl and c > 1:
+        err(f'blog: 같은 slug가 {c}번 → {sl}')
+for x in blog.get('items', []):
+    sl = x.get('slug')
+    if sl and str(x.get('link', '')).startswith('post.html'):
+        check_path(f'blog {sl}', f'assets/posts/{sl}.md')
+        if x.get('en'):
+            check_path(f'blog {sl}', f'assets/posts/en/{sl}.md')
+        if not DATE.match(str(x.get('date', ''))):
+            warn(f'blog {sl}: 날짜 형식이 YYYY-MM-DD가 아님 ({x.get("date")})')
+
+# --- 블로그 대기열 ---
+queue = load_json('_blog/queue.json') if os.path.exists('_blog/queue.json') else None
+if queue is not None:
+    for x in queue.get('items', []):
+        sl = x.get('slug')
+        if not sl:
+            err('_blog/queue.json: slug 없는 항목')
+            continue
+        if x.get('status') not in ('queued', 'draft'):
+            err(f'_blog/queue.json {sl}: status는 queued 또는 draft')
+        if sl in slugs:
+            err(f'_blog/queue.json {sl}: 이미 게시된 글')
+        check_path(f'대기열 {sl}', f'_blog/drafts/{sl}.md')
+        for k in ('title', 'summary', 'category_ko'):
+            if not x.get(k):
+                err(f'_blog/queue.json {sl}: {k} 없음')
+    n_q = sum(1 for x in queue.get('items', []) if x.get('status') == 'queued')
+    if n_q < 3 and not queue.get('paused'):
+        warn(f'블로그 대기열에 게시 대기 글이 {n_q}편뿐입니다(/blog-queue로 채우기)')
 news = load_json('news_data.json') or {}
 for x in news.get('items', []):
     check_path(f'news "{x.get("title", "")[:30]}"', x.get('image'))

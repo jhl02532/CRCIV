@@ -10,5 +10,7 @@ if python3 -c "import pymupdf" 2>/dev/null; then
 else
   echo "pymupdf가 없어 건너뜀 (설치: python3 -m pip install pymupdf)"
 fi
-echo "== 3. 데이터 점검"
+echo "== 3. sitemap·RSS·블로그 공유 페이지"
+python3 tools/build_seo.py
+echo "== 4. 데이터 점검"
 python3 tools/validate.py
