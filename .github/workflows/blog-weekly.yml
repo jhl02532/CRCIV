@@ -76,7 +76,14 @@ jobs:
                   print('이미 열린 이슈가 있습니다:', title); return
               api(f'https://api.github.com/repos/{repo}/issues', {'title': title, 'body': body})
               print('이슈를 열었습니다:', title)
-          papers = json.load(open('/tmp/cand.json')).get('papers', [])
+          cand = json.load(open('/tmp/cand.json'))
+          papers = cand.get('papers', [])
+          missing = cand.get('site_missing', [])
+          if missing:
+              lines = '\n'.join(f"- {p['date']} *{p['journal']}* — {p['title']} (https://doi.org/{p['doi']}) [{'사사' if p.get('award') else '소속'}]" for p in missing)
+              open_issue('논문 목록에 없는 연구소 논문',
+                  f"중점연구소 과제번호를 사사했거나 소속에 매개체감염병연구소가 적힌 논문 중 홈페이지 논문 목록에 없는 {len(missing)}편입니다.\n\n{lines}\n\n"
+                  "이 컴퓨터의 Claude Code에서 `/blog-queue`를 실행하면 논문 목록(CRCIV 탭)에 추가합니다.")
           if papers:
               lines = '\n'.join(f"- {p['date']} *{p['journal']}* — {p['title']} (https://doi.org/{p['doi']})" for p in papers)
               open_issue('새 논문 리뷰 필요',

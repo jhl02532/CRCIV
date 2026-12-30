@@ -367,6 +367,18 @@ const publicationsData = [
         "category": "Ecology"
     },
     {
+        "title": "Acoustofluidic Biosensors",
+        "authors": "Chen, C.-J., Kwon, J.-S., & Chuang, H.-S.",
+        "year": 2026,
+        "date": "2026-04-30",
+        "venue": "Micromachines",
+        "doi": "10.3390/mi17050561",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Biosensors"
+    },
+    {
         "title": "Vitisin B rejuvenates senescence via WBP2NL regulation",
         "authors": "Yoon, J. H., Lee, Y. H., Oh, S., Lee, K. S., Park, J. H., Lee, Y. J., So, B., Kim, D., Kim, M., Kwon, H. W., Byun, Y., Lee, K. Y., & Park, J. T.",
         "year": 2026,
@@ -417,6 +429,18 @@ const publicationsData = [
         "category": "Biosensors"
     },
     {
+        "title": "Liquid Extract from the Bark of Magnolia officinalis Rejuvenates Skin Aging Through Mitochondrial ROS Reduction",
+        "authors": "Lee, Y. H., Jeong, E. Y., Kim, Y. H., Oh, S., Yoon, J. H., Park, J. H., Lee, Y. J., Kim, D., So, B., Kim, M., Kim, S. Y., Kwon, H. W., Byun, Y., Shin, S. S., & Park, J. T.",
+        "year": 2026,
+        "date": "2026-01-15",
+        "venue": "Cosmetics",
+        "doi": "10.3390/cosmetics13010022",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
         "title": "Rapid ecotoxicity and genotoxicity assessment using *Macropodus ocellatus* cells",
         "authors": "Kim, M., Park, J. H., So, B., Lee, H., Yoon, J. H., Lee, Y. J., Kim, D., Kwon, H. W., Park, J., Han, T., Oh, S., Lee, Y. H., & Park, J. T.",
         "year": 2026,
@@ -439,6 +463,30 @@ const publicationsData = [
         "labs": [
             "CRCIV"
         ]
+    },
+    {
+        "title": "Does Coxsackievirus B3 Require Autophagosome Formation for Replication? Evidence for an Autophagosome-Independent Mechanism: Insights into Its Limited Potential as a Therapeutic Target",
+        "authors": "Ga, Y. J., & Yeh, J.-Y.",
+        "year": 2025,
+        "date": "2025-12-11",
+        "venue": "Pharmaceuticals",
+        "doi": "10.3390/ph18121880",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
+        "title": "siRNA Cocktail Targeting Multiple Enterovirus 71 Genes Prevents Escape Mutants and Inhibits Viral Replication",
+        "authors": "Ga, Y. J., & Yeh, J.-Y.",
+        "year": 2025,
+        "date": "2025-10-06",
+        "venue": "International Journal of Molecular Sciences",
+        "doi": "10.3390/ijms26199731",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "Modeling biological age to assess maturation and ageing (*Apis mellifera*)",
@@ -490,6 +538,18 @@ const publicationsData = [
         "category": "Collaborative"
     },
     {
+        "title": "Three New Species of Nolidae (Lepidoptera) from Palawan Island, the Philippines, with Checklists of the Genera Wittonola, Aeneanola, and Evonima",
+        "authors": "Cha, Y.-B., Bayarsaikhan, U., Ko, J.-H., Lee, T.-G., Jang, C.-M., Kim, H., Kim, J.-N., & Bae, Y.-S.",
+        "year": 2025,
+        "date": "2025-07-28",
+        "venue": "Insects",
+        "doi": "10.3390/insects16080775",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Ecology"
+    },
+    {
         "title": "Chromosome level de novo hybrid assembly of Asian honeybee, *Apis cerana* Koreana",
         "authors": "Lee, J.-H., Kim, B.-J., Han, G., Frunze, O., Nah, G., & Kwon, H. W.",
         "year": 2025,
@@ -501,6 +561,18 @@ const publicationsData = [
             "CRCIV"
         ],
         "category": "Genomics"
+    },
+    {
+        "title": "Small Interfering RNAs Targeting VP4, VP3, 2B, or 3A Coding Regions of Enterovirus A71 Inhibit Viral Replication In Vitro",
+        "authors": "Ga, Y. J., Go, Y. Y., & Yeh, J.-Y.",
+        "year": 2025,
+        "date": "2025-07-18",
+        "venue": "Biomedicines",
+        "doi": "10.3390/biomedicines13071760",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "Temporal metabolomics of pea seedlings reveals primary and secondary metabolism dynamics under varying light intensity",
@@ -521,6 +593,42 @@ const publicationsData = [
         "date": "2025-07-08",
         "venue": "Zootaxa",
         "doi": "10.11646/zootaxa.5660.1.9",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
+        "title": "Therapeutic Approaches of Viral Gene Silencing by Small Interfering RNA: Strategies to Prevent the Emergence of Antiviral Resistant Escape Mutants",
+        "authors": "Kang, H., Ga, Y. J., Kim, J. W., Kim, C., Son, S.-H., Gwak, C., & Yeh, J.-Y.",
+        "year": 2025,
+        "date": "2025-07-01",
+        "venue": "Pharmaceuticals",
+        "doi": "10.3390/ph18070987",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
+        "title": "Comparative analysis of primary and secondary metabolites in wheat seedlings ( *Triticum aestivum* L.) cultivated under varying photosynthetic photon flux densities and growth periods",
+        "authors": "Kim, Y. J., Shin, Y., Lee, H., Moon, S., Kim, T. J., Park, S. U., Seo, W. D., & Kim, J. K.",
+        "year": 2025,
+        "date": "2025-06-13",
+        "venue": "Journal of the Science of Food and Agriculture",
+        "doi": "10.1002/jsfa.14432",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
+        "title": "Identification of Metabolic Changes and Comparison of Antioxidant Activities in Two *Pimpinella* Species",
+        "authors": "Lim, J., Kim, T. J., Park, C., Kim, K., Shin, S. Y., Yoo, J. H., Park, H. W., Kim, J. K., Park, S. U., & Sathasivam, R.",
+        "year": 2025,
+        "date": "2025-05-29",
+        "venue": "ACS Omega",
+        "doi": "10.1021/acsomega.5c02839",
         "labs": [
             "CRCIV"
         ],
@@ -558,6 +666,30 @@ const publicationsData = [
         "date": "2025-04-27",
         "venue": "Cell Proliferation",
         "doi": "10.1111/cpr.70049",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
+        "title": "Epigallocatechin Gallate in Camellia sinensis Ameliorates Skin Aging by Reducing Mitochondrial ROS Production",
+        "authors": "Park, J. H., Jeong, E. Y., Kim, Y. H., Cha, S. Y., Kim, H. Y., Nam, Y. K., Park, J. S., Kim, S. Y., Lee, Y. J., Yoon, J. H., So, B., Kim, D., Kim, M., Byun, Y., Lee, Y. H., Shin, S. S., & Park, J. T.",
+        "year": 2025,
+        "date": "2025-04-23",
+        "venue": "Pharmaceuticals",
+        "doi": "10.3390/ph18050612",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
+        "title": "Metabolite Profiling and Antimicrobial Activities of Brassica rapa ssp. narinosa (Tatsoi), Brassica rapa var. narinosa × chinensis (Dacheongchae), and Brassica rapa ssp. chinensis (Pakchoi)",
+        "authors": "Park, C.-H., Yeo, H.-J., Park, Y.-J., Kwon, H., Cho, J., Chung, S.-O., Lee, G.-J., Kim, J.-K., & Park, S.-U.",
+        "year": 2025,
+        "date": "2025-04-10",
+        "venue": "Molecules",
+        "doi": "10.3390/molecules30081693",
         "labs": [
             "CRCIV"
         ],
@@ -613,6 +745,18 @@ const publicationsData = [
         "category": "Collaborative"
     },
     {
+        "title": "Identification of senescence rejuvenation mechanism of Magnolia officinalis extract including honokiol as a core ingredient",
+        "authors": "Lee, Y. H., Jeong, E. Y., Kim, Y. H., Park, J. H., Yoon, J. H., Lee, Y. J., Lee, S. H., Nam, Y. K., Cha, S. Y., Park, J. S., Kim, S. Y., Byun, Y., Shin, S. S., & Park, J. T.",
+        "year": 2025,
+        "date": "2025-02-21",
+        "venue": "Aging",
+        "doi": "10.18632/aging.206207",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
         "title": "In the battle of survival: transcriptome analysis of hypopharyngeal gland of the *Apis mellifera* under temperature-stress",
         "authors": "Maigoro, A. Y., Lee, J. H., Yun, Y., Lee, S., & Kwon, H. W.",
         "year": 2025,
@@ -624,6 +768,30 @@ const publicationsData = [
             "CRCIV"
         ],
         "category": "Genomics"
+    },
+    {
+        "title": "GuideCAD: A Lightweight Multimodal Framework for 3D CAD Model Generation via Prefix Embedding",
+        "authors": "Kim, M., Park, J., Park, S., & Kim, J.",
+        "year": 2025,
+        "date": "2025",
+        "venue": "IEEE Access",
+        "doi": "10.1109/access.2025.3604810",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
+        "title": "Well-defined assembly of plasmonic metal nanoparticles by dielectrophoresis for highly sensitive SERS-active substrates",
+        "authors": "Yeo, Y. S., Park, J., Yoo, S., Nam, D. H., Kim, H., Lee, T. J., Leem, G., Kwon, J.-S., & Lee, S.",
+        "year": 2025,
+        "date": "2025",
+        "venue": "Lab on a Chip",
+        "doi": "10.1039/d5lc00238a",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "The effect of seasonal temperatures on the physiology of the overwintered honey bee",
@@ -675,12 +843,60 @@ const publicationsData = [
         "category": "Collaborative"
     },
     {
+        "title": "Enhancement of Phenylpropanoid Accumulation and Antioxidant Activities of Agastache rugosa Transgenic Hairy Root Cultures by Overexpressing the Maize Lc Transcription Factor",
+        "authors": "Nguyen, B. V., Kim, J. K., Lim, J., Kim, K., Sathasivam, R., Cho, D. H., & Park, S. U.",
+        "year": 2024,
+        "date": "2024-10-21",
+        "venue": "Applied Sciences",
+        "doi": "10.3390/app14209617",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
+        "title": "Senescence Rejuvenation through Reduction in Mitochondrial Reactive Oxygen Species Generation by Polygonum cuspidatum Extract: In Vitro Evidence",
+        "authors": "Yoon, J. H., Kim, Y. H., Jeong, E. Y., Lee, Y. H., Byun, Y., Shin, S. S., & Park, J. T.",
+        "year": 2024,
+        "date": "2024-09-14",
+        "venue": "Antioxidants",
+        "doi": "10.3390/antiox13091110",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
+        "title": "Rapid and Accurate Ecotoxicological Assessment of Heavy Metals Using Cyprinus carpio Cells",
+        "authors": "Lee, Y. H., Kuk, M. U., Park, J. H., Lee, H., Lee, H., So, M. K., Yoon, J. H., Lee, Y. J., Kim, D., So, B., Kim, M., Park, J., Han, T., & Park, J. T.",
+        "year": 2024,
+        "date": "2024-09-05",
+        "venue": "Life",
+        "doi": "10.3390/life14091119",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
         "title": "Identification of Cellular Isoschaftoside-Mediated Anti-Senescence Mechanism in RAC2 and LINC00294",
         "authors": "Lee, Y. H., So, B. H., Lee, K. S., Kuk, M. U., Park, J. H., Yoon, J. H., Lee, Y. J., Kim, D. Y., Kim, M. S., Kwon, H. W., Byun, Y., Lee, K. Y., & Park, J. T.",
         "year": 2024,
         "date": "2024-09-04",
         "venue": "Molecules",
         "doi": "10.3390/molecules29174182",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
+        "title": "Efficacy assessment of miltefosine and curcumin against *Clonorchis sinensis* infection",
+        "authors": "Lee, S.-O., Chu, K. B., Yoon, K.-W., Eom, G.-D., Mao, J., Lee, H., No, J. H., Song, J. H., Hong, S.-J., Kim, S. S., & Quan, F.-S.",
+        "year": 2024,
+        "date": "2024-09-04",
+        "venue": "Antimicrobial Agents and Chemotherapy",
+        "doi": "10.1128/aac.00642-24",
         "labs": [
             "CRCIV"
         ],
@@ -712,6 +928,18 @@ const publicationsData = [
         "category": "Genomics"
     },
     {
+        "title": "Effect of LED Lights on Secondary Metabolites and Antioxidant Activities in Red Pakchoi Baby Leaves",
+        "authors": "Bungala, L. T. d. C., Park, S. U., Nguyen, B. V., Lim, J., Kim, K., Kim, J. K., Park, C. H., Le, A. T., Chung, Y. S., & Yeo, H. J.",
+        "year": 2024,
+        "date": "2024-05-22",
+        "venue": "ACS Omega",
+        "doi": "10.1021/acsomega.3c10261",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
         "title": "Enhancing Honey Bee Health: Evaluating Pollen Substitute Diets in Field and Cage Experiments",
         "authors": "Kim, H., Frunze, O., Lee, J.-H., & Kwon, H.-W.",
         "year": 2024,
@@ -720,6 +948,18 @@ const publicationsData = [
         "doi": "10.3390/insects15050361",
         "labs": [
             "SNBL",
+            "CRCIV"
+        ],
+        "category": "Ecology"
+    },
+    {
+        "title": "Intestinal microbial diversity in domestic honey bees and evaluation of their probiotic properties",
+        "authors": "Cho, E.-S., Kim, H. J., Lee, J. H., Hwang, C. Y., Siziya, I. N., Kwon, H. W., & Seo, M.-J.",
+        "year": 2024,
+        "date": "2024-04-26",
+        "venue": "Journal of Apicultural Research",
+        "doi": "10.1080/00218839.2024.2343980",
+        "labs": [
             "CRCIV"
         ],
         "category": "Ecology"
@@ -736,6 +976,18 @@ const publicationsData = [
             "CRCIV"
         ],
         "category": "Ecology"
+    },
+    {
+        "title": "Metabolic Profiling in Plasma and Brain Induced by 17β-Estradiol Supplementation in Ovariectomized Mice",
+        "authors": "Yang, S. H., Kim, Y. J., Yang, H. R., Park, S. U., Kim, J. G., & Kim, J. K.",
+        "year": 2024,
+        "date": "2024-04-09",
+        "venue": "ACS Omega",
+        "doi": "10.1021/acsomega.3c10399",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "Hydrogen‐Bonding Interactions Between Terpolymers Enable Excellent Device Efficiency and Operational Stability of Non‐Halogenated Solvent‐Processed Polymer Solar Cells",
@@ -800,6 +1052,18 @@ const publicationsData = [
         "category": "Collaborative"
     },
     {
+        "title": "Effects of Different Solvents on the Extraction of Phenolic and Flavonoid Compounds, and Antioxidant Activities, in Scutellaria baicalensis Hairy Roots",
+        "authors": "Lim, J., Kim, K., Kwon, D. Y., Kim, J. K., Sathasivam, R., & Park, S. U.",
+        "year": 2024,
+        "date": "2024-02-09",
+        "venue": "Horticulturae",
+        "doi": "10.3390/horticulturae10020160",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
         "title": "Comparative Study of the Effect of Pollen Substitute Diets on Honey Bees during Early Spring",
         "authors": "Kim, H., Frunze, O., Maigoro, A. Y., Lee, M.-L., Lee, J.-H., & Kwon, H.-W.",
         "year": 2024,
@@ -845,6 +1109,18 @@ const publicationsData = [
         "date": "2024",
         "venue": "Journal of Cancer",
         "doi": "10.7150/jca.89059",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
+        "title": "Multibit, Lead-Free Cs₂SnI₆ Resistive Random Access Memory with Self-Compliance for Improved Accuracy in Binary Neural Network Application",
+        "authors": "Kumar, A., Krishnaiah, M., Park, J., Mishra, D., Dash, B., Jo, H., Lee, G., Youn, S., Kim, H., & Jin, S. H.",
+        "year": 2023,
+        "date": "2023-12-28",
+        "venue": "Advanced Functional Materials",
+        "doi": "10.1002/adfm.202310780",
         "labs": [
             "CRCIV"
         ],
@@ -900,6 +1176,18 @@ const publicationsData = [
         ]
     },
     {
+        "title": "Production of Phenolic Compounds and Antioxidant Activity in Hairy Root Cultures of Salvia plebeia",
+        "authors": "Choi, M., Yoon, J., Yang, S. H., Kim, J. K., & Park, S. U.",
+        "year": 2023,
+        "date": "2023-11-13",
+        "venue": "Plants",
+        "doi": "10.3390/plants12223840",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
         "title": "New findings of soil mites (Acari: Oribatida) from Korea",
         "authors": "Bayartogtokh, B., & Bae, Y.-S.",
         "year": 2023,
@@ -922,6 +1210,18 @@ const publicationsData = [
         "labs": [
             "CRCIV"
         ]
+    },
+    {
+        "title": "Metabolite Changes in Soybean (*Glycine max*) Leaves during the Entire Growth Period",
+        "authors": "Park, Y. J., Lee, J. S., Park, S., Kim, Y. J., Mani, V., Lee, K., Kwon, S. J., Park, S. U., & Kim, J. K.",
+        "year": 2023,
+        "date": "2023-10-24",
+        "venue": "ACS Omega",
+        "doi": "10.1021/acsomega.3c06043",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "Cognitive impairment caused by abdominal exposure with fluvalinate in the Western honey bee, *Apis mellifera*",
@@ -985,6 +1285,18 @@ const publicationsData = [
         ]
     },
     {
+        "title": "Influence of Different Types of Carbon Sources on Glucosinolate and Phenolic Compounds in Radish Sprouts",
+        "authors": "Park, C. H., Choi, M., Park, Y. E., Yeo, H. J., Kim, J. K., Kim, Y. B., Sankaranarayanan, S., Sathasivam, R., & Park, S. U.",
+        "year": 2023,
+        "date": "2023-06-08",
+        "venue": "Horticulturae",
+        "doi": "10.3390/horticulturae9060679",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
         "title": "The relationships between microbiome diversity and epidemiology in domestic species of malaria-mediated mosquitoes of Korea",
         "authors": "Lee, J. H., Kim, H.-W., Mustafa, B., Lee, H. I., & Kwon, H. W.",
         "year": 2023,
@@ -1020,6 +1332,30 @@ const publicationsData = [
         "labs": [
             "CRCIV"
         ]
+    },
+    {
+        "title": "Synthesis of ultra-small gold nanorods: Effect of reducing agent on reaction rate control",
+        "authors": "Yoo, S., Youn, G., Lee, H., Kwon, J., Lee, Y., & Lee, S.",
+        "year": 2023,
+        "date": "2023-05-22",
+        "venue": "Bulletin of the Korean Chemical Society",
+        "doi": "10.1002/bkcs.12706",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
+        "title": "Kudoa septempunctata Spores Cause Acute Gastroenteric Symptoms in Mouse and Musk Shrew Models as Evidenced In Vitro in Human Colon Cells",
+        "authors": "Hong, S.-H., Kwon, J.-Y., Lee, S.-O., Lee, H.-I., Hong, S.-J., & Ju, J.-W.",
+        "year": 2023,
+        "date": "2023-05-20",
+        "venue": "Pathogens",
+        "doi": "10.3390/pathogens12050739",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "Two new species of the genus Stericta Lederer (Lepidoptera, Pyralidae, Epipaschiinae) from Laos and Cambodia",
@@ -1058,6 +1394,18 @@ const publicationsData = [
         ]
     },
     {
+        "title": "Impact of Light and Dark Treatment on Phenylpropanoid Pathway Genes, Primary and Secondary Metabolites in Agastache rugosa Transgenic Hairy Root Cultures by Overexpressing Arabidopsis Transcription Factor AtMYB12",
+        "authors": "Do, T. M. H., Choi, M., Kim, J. K., Kim, Y. J., Park, C., Park, C. H., Park, N. I., Kim, C., Sathasivam, R., & Park, S. U.",
+        "year": 2023,
+        "date": "2023-04-19",
+        "venue": "Life",
+        "doi": "10.3390/life13041042",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
         "title": "Targeting Mitochondrial Oxidative Stress as a Strategy to Treat Aging and Age-Related Diseases",
         "authors": "Lee, Y. H., Kuk, M. U., So, M. K., Song, E. S., Lee, H., Ahn, S. K., Kwon, H. W., Park, J. T., & Park, S. C.",
         "year": 2023,
@@ -1080,6 +1428,18 @@ const publicationsData = [
         "labs": [
             "CRCIV"
         ]
+    },
+    {
+        "title": "Comparative Analysis of Glucosinolate and Phenolic Compounds in Green and Red Kimchi Cabbage (Brassica rapa L. ssp. pekinensis) Hairy Roots after Exposure to Light and Dark Conditions",
+        "authors": "Lee, S. Y., Kwon, H., Kim, J. K., Park, C. H., Sathasivam, R., & Park, S. U.",
+        "year": 2023,
+        "date": "2023-04-07",
+        "venue": "Horticulturae",
+        "doi": "10.3390/horticulturae9040466",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "Porous Organic Cages",
@@ -1142,6 +1502,18 @@ const publicationsData = [
         ]
     },
     {
+        "title": "Metabolic Profiling of Primary and Secondary Metabolites in Kohlrabi (Brassica oleracea var. gongylodes) Sprouts Exposed to Different Light-Emitting Diodes",
+        "authors": "Sathasivam, R., Park, S. U., Kim, J. K., Park, Y. J., Kim, M. C., Nguyen, B. V., & Lee, S. Y.",
+        "year": 2023,
+        "date": "2023-03-13",
+        "venue": "Plants",
+        "doi": "10.3390/plants12061296",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
         "title": "Lattice Structure and Spatial Network Models Incorporating into Simulating Human-Mediated Dispersal of the Western Conifer Seed Bug Populations in South Korea",
         "authors": "Zhang, X., Lee, D.-S., Park, Y.-S., Heo, M., Eom, I.-K., Bae, Y.-S., Lee, T.-G., & Chon, T.-S.",
         "year": 2023,
@@ -1200,6 +1572,18 @@ const publicationsData = [
         "labs": [
             "CRCIV"
         ]
+    },
+    {
+        "title": "Metabolite Profiling to Evaluate Metabolic Changes in Genetically Modified Protopanaxadiol-Enriched Rice",
+        "authors": "Sim, J.-E., Oh, S.-D., Kang, K., Shin, Y.-M., Yun, D.-W., Baek, S.-H., Choi, Y.-E., Park, S.-U., & Kim, J.-K.",
+        "year": 2023,
+        "date": "2023-02-08",
+        "venue": "Plants",
+        "doi": "10.3390/plants12040758",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "Effective Size Reduction of the Metallic Waveguide Bandpass Filter with Metamaterial Resonators and Its 3D-Printed Version",
@@ -1301,11 +1685,11 @@ const publicationsData = [
     },
     {
         "title": "Formation of Value-Added Cyclic Carbonates by Coupling of Epoxides and CO2by Ruthenium Pincer Hydrazone Complexes under Atmospheric Pressure",
-        "authors": "",
+        "authors": "Ullah, H., Ullah, Z., Khattak, Z. A. K., Marwat, M. A., Yu, B., Kwon, H. W., Kim, H. Y., & Verpoort, F.",
         "year": 2023,
-        "date": "2023",
-        "venue": "",
-        "doi": "#",
+        "date": "2023-01-18",
+        "venue": "Energy & Fuels",
+        "doi": "10.1021/acs.energyfuels.2c03611",
         "category": "Collaborative",
         "labs": [
             "CRCIV"
@@ -1346,6 +1730,18 @@ const publicationsData = [
         "labs": [
             "CRCIV"
         ]
+    },
+    {
+        "title": "Seroprevalence of Measles IgG Antibodies in Married Immigrant Women from Multicultural Families in Korea",
+        "authors": "Lee, W., Shin, M. Y., Go, E., Lim, H.-C., Jeon, J.-Y., Kwon, Y., Lee, Y., Kim, T.-S., Lee, S.-K., & Bahk, Y. Y.",
+        "year": 2023,
+        "date": "2023",
+        "venue": "Infection & Chemotherapy",
+        "doi": "10.3947/ic.2023.0026",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "Improvement of Tol2 Transposon System by Modification of Tol2 Transposase",
@@ -1520,6 +1916,18 @@ const publicationsData = [
         ]
     },
     {
+        "title": "Effects of Chilling Treatment on Baicalin, Baicalein, and Wogonin Biosynthesis in Scutellaria baicalensis Plantlets",
+        "authors": "Yeo, H. J., Park, C. H., Kim, J. K., Sathasivam, R., Jeong, J. C., Kim, C. Y., & Park, S. U.",
+        "year": 2022,
+        "date": "2022-11-02",
+        "venue": "Plants",
+        "doi": "10.3390/plants11212958",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
         "title": "Role of IGZO thickness for oxygen reservoir control in stacked IGZO/ZrOx layers: Towards reliable, uniform performance of flexible random-access memories",
         "authors": "Kumar, A., Krishnaiah, M., Mishra, D., Jo, H., & Jin, S. H.",
         "year": 2022,
@@ -1664,6 +2072,30 @@ const publicationsData = [
         ]
     },
     {
+        "title": "Metabolic Analyses and Evaluation of Antioxidant Activity in Purple Kohlrabi Sprouts after Exposed to UVB Radiation",
+        "authors": "Yeo, H. J., Lim, S.-Y., Park, C. H., Kim, C. Y., Sathasivam, R., Kim, J. K., & Park, S. U.",
+        "year": 2022,
+        "date": "2022-07-25",
+        "venue": "Antioxidants",
+        "doi": "10.3390/antiox11081443",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
+        "title": "Heterologous Expression of Three Transcription Factors Differently Regulated Astragalosides Metabolic Biosynthesis in Astragalus membranaceus Hairy Roots",
+        "authors": "Li, X. H., Kim, J. K., & Park, S. U.",
+        "year": 2022,
+        "date": "2022-07-21",
+        "venue": "Plants",
+        "doi": "10.3390/plants11141897",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
         "title": "DFT investigations on conformational analysis, solvation effects, reactivity studies, chemical descriptors and docking of two anti-cancerous drugs, Lenvatinib and Regorafenib",
         "authors": "Al‐Otaibi, J. S., Ullah, Z., Mary, Y. S., Mary, Y. S., Soman, S., Thirunavukkarasu, M., & Kwon, H. W.",
         "year": 2022,
@@ -1806,6 +2238,18 @@ const publicationsData = [
         "labs": [
             "CRCIV"
         ]
+    },
+    {
+        "title": "A foundational theoretical Al₁₂E₁₂ (E = N, P) adsorption and quinolone docking study: cage–quinolone pairs, optics and possible therapeutic and diagnostic applications",
+        "authors": "Ullah, Z., Sonawane, P. M., Mary, Y. S., Mary, Y. S., Yohannan Panicker, C., & Churchill, D. G.",
+        "year": 2022,
+        "date": "2022-04-05",
+        "venue": "Journal of Biomolecular Structure and Dynamics",
+        "doi": "10.1080/07391102.2022.2053742",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "The translational landscape as regulated by the RNA helicase DDX3",
@@ -2302,7 +2746,8 @@ const publicationsData = [
         "venue": "Molecules",
         "doi": "10.3390/molecules25184225",
         "labs": [
-            "SNBL"
+            "SNBL",
+            "CRCIV"
         ],
         "category": "Ecology"
     },
@@ -2362,9 +2807,22 @@ const publicationsData = [
         "venue": "Journal of Apicultural Science",
         "doi": "10.2478/JAS-2019-0024",
         "labs": [
-            "SNBL"
+            "SNBL",
+            "CRCIV"
         ],
         "category": "Genomics"
+    },
+    {
+        "title": "Transcriptome Analysis and Metabolic Profiling of Lycoris Radiata",
+        "authors": "Park, C. H., Yeo, H. J., Park, Y. E., Baek, S.-A., Kim, J. K., & Park, S. U.",
+        "year": 2019,
+        "date": "2019-08-29",
+        "venue": "Biology",
+        "doi": "10.3390/biology8030063",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "Characterization and its implication of a novel taste receptor detecting nutrients in the honey bee, *Apis mellifera*",
@@ -2386,7 +2844,8 @@ const publicationsData = [
         "venue": "Journal of Apicultural Research",
         "doi": "10.1080/00218839.2019.1622320",
         "labs": [
-            "SNBL"
+            "SNBL",
+            "CRCIV"
         ],
         "category": "Genomics"
     },
@@ -2403,6 +2862,18 @@ const publicationsData = [
         "category": "Vector Control"
     },
     {
+        "title": "Metabolic Profiling of Nine Mentha Species and Prediction of Their Antioxidant Properties Using Chemometrics",
+        "authors": "Park, Y. J., Baek, S.-A., Choi, Y., Kim, J. K., & Park, S. U.",
+        "year": 2019,
+        "date": "2019-01-11",
+        "venue": "Molecules",
+        "doi": "10.3390/molecules24020258",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
         "title": "Phylogenetic uniqueness of honeybee *Apis cerana* from the Korean Peninsula inferred from the mitochondrial, nuclear, and morphological data",
         "authors": "Ilyasov, R. A., Park, J., Takahashi, J., & Kwon, H. W.",
         "year": 2018,
@@ -2410,7 +2881,8 @@ const publicationsData = [
         "venue": "Journal of Apicultural Science",
         "doi": "10.2478/JAS-2018-0018",
         "labs": [
-            "SNBL"
+            "SNBL",
+            "CRCIV"
         ],
         "category": "Genomics"
     },
@@ -2422,9 +2894,46 @@ const publicationsData = [
         "venue": "International Journal of Molecular Sciences",
         "doi": "10.3390/ijms19102855",
         "labs": [
-            "SNBL"
+            "SNBL",
+            "CRCIV"
         ],
         "category": "Sensory"
+    },
+    {
+        "title": "Transcriptome Analysis in Chinese Cabbage (Brassica rapa ssp. pekinensis) Provides the Role of Glucosinolate Metabolism in Response to Drought Stress",
+        "authors": "Eom, S., Baek, S.-A., Kim, J., & Hyun, T.",
+        "year": 2018,
+        "date": "2018-05-15",
+        "venue": "Molecules",
+        "doi": "10.3390/molecules23051186",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
+        "title": "Expression of Carotenoid Biosynthetic Genes and Carotenoid Biosynthesis during Seedling Development of *Momordica charantia*",
+        "authors": "Cuong, D. M., Kim, J. K., Jeon, J., Kim, T. J., Park, J. S., & Park, S. U.",
+        "year": 2018,
+        "date": "2018-03-01",
+        "venue": "Natural Product Communications",
+        "doi": "10.1177/1934578x1801300312",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
+    },
+    {
+        "title": "Metabolite Profiling of Peppers of Various Colors Reveals Relationships Between Tocopherol, Carotenoid, and Phytosterol Content",
+        "authors": "Kim, T. J., Choi, J., Kim, K. W., Ahn, S. K., Ha, S., Choi, Y., Park, N. I., & Kim, J. K.",
+        "year": 2017,
+        "date": "2017-11-10",
+        "venue": "Journal of Food Science",
+        "doi": "10.1111/1750-3841.13968",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "Larvicidal and Nematicidal Activities of 3-Acylbarbituric Acid Analogues against Asian Tiger Mosquito, *Aedes albopictus*, and Pine Wood Nematode, Bursaphelenchus xylophilus",
@@ -2434,9 +2943,22 @@ const publicationsData = [
         "venue": "Molecules",
         "doi": "10.3390/molecules22071196",
         "labs": [
-            "SNBL"
+            "SNBL",
+            "CRCIV"
         ],
         "category": "Vector Control"
+    },
+    {
+        "title": "Accumulation of Carotenoids and Metabolic Profiling in Different Cultivars of Tagetes Flowers",
+        "authors": "Park, Y., Park, S.-Y., Valan Arasu, M., Al-Dhabi, N., Ahn, H.-g., Kim, J., & Park, S.",
+        "year": 2017,
+        "date": "2017-02-18",
+        "venue": "Molecules",
+        "doi": "10.3390/molecules22020313",
+        "labs": [
+            "CRCIV"
+        ],
+        "category": "Collaborative"
     },
     {
         "title": "Identification and expression patterns of two TRPV channel genes in antennae and Johnston's organ of the dengue and Zika virus vector mosquito, *Aedes aegypti*",
