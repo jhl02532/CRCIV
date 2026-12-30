@@ -92,7 +92,7 @@ CRCIV의 공식 홈페이지입니다. 곤충 감각생리, 질병 매개체 제
 - **연구실 논문은 나오는 대로 바로 리뷰해서 게시합니다.** 이 폴더에서 Claude Code로 `/blog-queue`를 실행하면 리뷰하지 않은 연구실 논문의 한·영 리뷰를 써서 바로 게시합니다(`.claude/skills/blog-queue/SKILL.md`).
 - **새 연구실 논문이 없으면** `/blog-queue`가 관련 분야 동향 논문이나 Nature·Science·Cell급 주요 논문 후보를 골라 보여 주고, 고른 것만 리뷰합니다.
 - **매주 월요일 09:00(KST)** GitHub Actions(`.github/workflows/blog-weekly.yml`)가 Crossref에서 새 논문을 찾아 "새 논문 리뷰 필요" 이슈를, 새 논문도 게시 대기 글도 없으면 "블로그 글 상의" 이슈를 엽니다(GitHub가 이메일로 알려 줌). 대기열(`_blog/queue.json`)에 글이 있으면 그 주에 한 편 게시합니다.
-- 블로그는 두 섹션으로 나뉩니다: **우리 연구**(연구실 논문·뉴스레터 글)와 **연구 동향**(다른 연구진 논문, 메타데이터 `source: "external"`). 연구 동향 섹션 주소는 `blog.html?section=trends`입니다.
+- 블로그는 두 섹션으로 나뉩니다: **SNBL 논문 리뷰**(연구실 논문·뉴스레터 글)와 **연구 동향**(다른 연구진 논문, 메타데이터 `source: "external"`). 연구 동향 섹션 주소는 `blog.html?section=trends`입니다.
 - 리뷰한 연구실 논문 목록은 `_blog/review_plan.json`(리뷰 대상 `papers`, 제외한 논문 `excluded`), 글쓰기 규칙은 `_blog/guidelines.md`에 있습니다.
 
 ## 🔧 데이터 갱신과 점검

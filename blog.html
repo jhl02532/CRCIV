@@ -231,7 +231,7 @@
             color: #fff;
         }
         .blog-filter .count { opacity: 0.7; margin-left: 0.25rem; }
-        /* 섹션 탭: 우리 연구 / 연구 동향 */
+        /* 섹션 탭: SNBL 논문 리뷰 / 연구 동향 */
         .blog-sections {
             display: inline-flex;
             gap: 0.35rem;
@@ -341,9 +341,9 @@
                 blogPaperYear: '{y}년 논문',
                 blogFilterLabel: '분류별 보기',
                 blogSectionLabel: '블로그 섹션',
-                blogSecOurs: '우리 연구',
+                blogSecOurs: 'SNBL 논문 리뷰',
                 blogSecTrends: '연구 동향',
-                blogSecOursDesc: '감각인지뇌과학연구실(SNBL)과 매개체감염병연구소가 발표한 논문과 소식을 직접 소개합니다.',
+                blogSecOursDesc: '감각인지뇌과학연구실(SNBL)이 발표한 논문을 연구실이 직접 소개합니다.',
                 blogSecTrendsDesc: '다른 연구진이 발표한 논문 가운데 우리 연구 분야에서 주목할 만한 것을 골라 소개합니다.',
                 koreanOnlyNote: ''
             },
@@ -361,9 +361,9 @@
                 blogPaperYear: 'Paper from {y}',
                 blogFilterLabel: 'Filter by category',
                 blogSectionLabel: 'Blog sections',
-                blogSecOurs: 'Our Research',
+                blogSecOurs: 'SNBL Paper Reviews',
                 blogSecTrends: 'Research Trends',
-                blogSecOursDesc: 'Papers and news from the Sensory Neurobiology Brain Laboratory (SNBL) and CRCIV, introduced by our own team.',
+                blogSecOursDesc: 'Papers published by the Sensory Neurobiology Brain Laboratory (SNBL), introduced by the lab itself.',
                 blogSecTrendsDesc: 'Notable papers by other research groups in our fields, selected and reviewed by our team.',
                 koreanOnlyNote: 'In Korean'
             }
@@ -395,7 +395,7 @@
                             || String(b.paper_date || '').localeCompare(String(a.paper_date || '')));
                     if (!all.length) { showStatus(t('blogEmpty')); return; }
                     const PAGE = 12;
-                    // 섹션: 우리 연구(연구실 논문·뉴스레터) / 연구 동향(다른 연구진 논문, source "external")
+                    // 섹션: SNBL 논문 리뷰(연구실 논문·뉴스레터) / 연구 동향(다른 연구진 논문, source "external")
                     const SECTIONS = {
                         ours: { label: 'blogSecOurs', desc: 'blogSecOursDesc', test: p => p.source !== 'external' },
                         trends: { label: 'blogSecTrends', desc: 'blogSecTrendsDesc', test: p => p.source === 'external' }
