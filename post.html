@@ -148,7 +148,7 @@
                 <h1 class="article-title" id="post-title" data-translate="postLoadingTitle">포스트를 불러오는 중...</h1>
                 <div class="article-meta">
                     <span id="post-date" hidden><i class="far fa-calendar-alt" aria-hidden="true"></i> <time></time></span>
-                    <span><i class="far fa-user" aria-hidden="true"></i> <span data-translate="postAuthorShort">CRCIV 연구팀</span></span>
+                    <span><i class="far fa-user" aria-hidden="true"></i> <span id="post-author" data-translate="postAuthorShort">작성자: 이정현</span></span>
                 </div>
             </div>
 
@@ -198,7 +198,8 @@
                 loading: '불러오는 중...',
                 postLoadingTitle: '포스트를 불러오는 중...',
                 postLoadingBody: '본문을 불러오는 중입니다...',
-                postAuthorShort: 'CRCIV 연구팀',
+                postAuthorShort: '작성자: 이정현',
+                postAuthorFmt: '작성자: {name}',
                 postAuthorTeam: 'CRCIV 연구팀',
                 postAuthorNote: '본 포스팅은 CRCIV 연구팀에서 작성한 논문 리뷰입니다.',
                 postKoreanOnly: '',
@@ -226,7 +227,8 @@
                 loading: 'Loading...',
                 postLoadingTitle: 'Loading post...',
                 postLoadingBody: 'Loading article...',
-                postAuthorShort: 'CRCIV Team',
+                postAuthorShort: 'Author: Jeong-Hyeon Lee',
+                postAuthorFmt: 'Author: {name}',
                 postAuthorTeam: 'CRCIV Research Team',
                 postAuthorNote: 'This post is a paper review written by the CRCIV research team.',
                 postKoreanOnly: 'This review is written in Korean. The title and summary are translated; the full text is available in Korean only.',
@@ -334,6 +336,12 @@
                     $('post-category').hidden = !category;
                     $('post-category-breadcrumb').textContent = category || plainTitle;
                     $('post-category-breadcrumb').removeAttribute('data-translate');
+                    // 작성자: 글 메타데이터에 author(author_en)가 있으면 그 이름, 없으면 기본값(이정현)
+                    const authorName = L(postMeta, 'author');
+                    if (authorName) {
+                        $('post-author').textContent = t('postAuthorFmt').replace('{name}', authorName);
+                        $('post-author').removeAttribute('data-translate');
+                    }
                     const dateEl = $('post-date');
                     dateEl.querySelector('time').textContent = postMeta.date || '';
                     dateEl.querySelector('time').setAttribute('datetime', postMeta.date || '');
