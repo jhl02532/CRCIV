@@ -6,7 +6,31 @@
   <atom:link href="https://jhl02532.github.io/CRCIV/feed.xml" rel="self" type="application/rss+xml"/>
   <description>인천대학교 매개체감염병연구소(CRCIV) 연구팀의 논문 리뷰와 연구 소식</description>
   <language>ko</language>
-  <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>꿀벌이 싫어하는 냄새를 컴퓨터로 찾다: 머신러닝이 고른 기피 물질, 들판의 꿀벌을 돌려세우다</title>
+    <link>https://jhl02532.github.io/CRCIV/post.html?id=trend_2026_HoneyBeeRepellentML</link>
+    <guid isPermaLink="true">https://jhl02532.github.io/CRCIV/post.html?id=trend_2026_HoneyBeeRepellentML</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    <category>연구 동향</category>
+    <description>UC 리버사이드 연구진이 분자의 3차원 구조로 꿀벌 기피 여부를 예측하는 머신러닝 모델을 만들고 실험실 시험 결과로 다시 학습시켜, 고른 후보들이 실험실 두 선택 시험과 들판 도봉 시험에서 서양꿀벌(Apis mellifera)을 물리치면서 초파리는 쫓지 않음을 보인 eLife(2026) 논문 리뷰입니다.</description>
+  </item>
+  <item>
+    <title>한 신경세포에 여러 수용체: 이집트숲모기 더듬이 신경 4만 6천 개로 다시 그린 냄새 수용체 지도</title>
+    <link>https://jhl02532.github.io/CRCIV/post.html?id=trend_2026_AedesReceptorCoexpression</link>
+    <guid isPermaLink="true">https://jhl02532.github.io/CRCIV/post.html?id=trend_2026_AedesReceptorCoexpression</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    <category>연구 동향</category>
+    <description>미국 프린스턴대학교 McBride 연구팀이 이집트숲모기 암컷 더듬이 신경세포 핵 46,073개의 전사체를 읽어, 후각 신경세포 유형의 절반이 여러 수용체를 함께 발현하지만 거의 모두 같은 가족끼리이고 OR 일부는 여러 신경 유형에 다중 발현됨을 보인 Nature Communications(2026) 논문 리뷰입니다.</description>
+  </item>
+  <item>
+    <title>꿀벌을 위한 유익균은 꿀벌의 장에서: 국내 꿀벌 장내 세균의 다양성과 프로바이오틱 후보 균주</title>
+    <link>https://jhl02532.github.io/CRCIV/post.html?id=review_2024_HoneyBeeGutProbiotics</link>
+    <guid isPermaLink="true">https://jhl02532.github.io/CRCIV/post.html?id=review_2024_HoneyBeeGutProbiotics</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+    <category>꿀벌</category>
+    <description>여러 먹이를 먹인 국내 꿀벌의 장내 세균을 배양 의존적·비의존적 방법으로 조사하고, 분리 균주의 소화 효소·항균·항산화 활성을 평가해 Bacillus subtilis MBLB2796과 B. tequilensis MBLB2834를 꿀벌용 프로바이오틱 후보로 제시한 Journal of Apicultural Research(2024) 논문 리뷰입니다.</description>
+  </item>
   <item>
     <title>꽃가루 없는 봄 먹이를 벌통에서 시험하다: 콩 기반 대용 사료 세 가지의 현장 평가</title>
     <link>https://jhl02532.github.io/CRCIV/post.html?id=review_2026_SoybeanDietField</link>
@@ -222,30 +246,6 @@
     <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
     <category>모기·매개체</category>
     <description>2021년 8월 전국 철새 도래지에서 채집한 일본뇌염 매개 모기 작은빨간집모기(Culex tritaeniorhynchus)와 Culex orientalis의 세균 군집을 16S rRNA 분석으로 비교해, 두 종의 군집은 구별되지 않을 만큼 닮았고 군집 구성은 채집 지점에 따라 갈렸음을 보인 Insects(2024) 논문 리뷰입니다.</description>
-  </item>
-  <item>
-    <title>꽃이 피기 전 꿀벌의 식탁: 이른 봄 대용 화분 여섯 가지를 견주다</title>
-    <link>https://jhl02532.github.io/CRCIV/post.html?id=review_2024_PollenSubstituteSpring</link>
-    <guid isPermaLink="true">https://jhl02532.github.io/CRCIV/post.html?id=review_2024_PollenSubstituteSpring</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    <category>꿀벌</category>
-    <description>꽃가루가 없는 이른 봄 강릉 양봉장의 꿀벌 군집에 연구진이 개발한 대용 화분 다섯 가지와 상용 제품을 63일 동안 먹여 비교하고, 사과즙을 넣은 먹이가 가장 많이 소비되고 일벌 수와 봉개 봉충 면적을 가장 크게 늘렸으며 상용 제품과 함께 가장 높은 비텔로제닌 발현을 보였음을 밝힌 Insects(2024) 논문 리뷰입니다.</description>
-  </item>
-  <item>
-    <title>애벌레에서 외역벌까지: 여름 꿀벌의 장내 세균은 자라면서 어떻게 바뀌는가</title>
-    <link>https://jhl02532.github.io/CRCIV/post.html?id=review_2024_HoneyBeeGutOntogeny</link>
-    <guid isPermaLink="true">https://jhl02532.github.io/CRCIV/post.html?id=review_2024_HoneyBeeGutOntogeny</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    <category>꿀벌</category>
-    <description>2023년 여름 서양꿀벌(Apis mellifera)의 5령 유충, 갓 출방한 벌, 육아벌, 외역벌의 장내 세균을 16S rRNA 유전자로 비교하고, LPS 내독소 생산 잠재력을 in silico로 예측해 5령 유충과 외역벌에서 높게 나타남을 보인 Pathogens 논문 리뷰입니다.</description>
-  </item>
-  <item>
-    <title>겨울을 난 꿀벌의 면역은 숨을 고르고 있었다: 계절과 일에 따라 달라지는 꿀벌 건강 분자 지표</title>
-    <link>https://jhl02532.github.io/CRCIV/post.html?id=review_2023_HoneyBeeSeasonalImmunity</link>
-    <guid isPermaLink="true">https://jhl02532.github.io/CRCIV/post.html?id=review_2023_HoneyBeeSeasonalImmunity</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-    <category>꿀벌</category>
-    <description>강릉 양봉장의 서양꿀벌(Apis mellifera ligustica) 월동벌과 봄의 갓 출방한 벌, 외역벌에서 방어 체계 유전자 10개의 발현과 상관관계를 비교해 계절 지표(spz, domeless), 일 지표(apid-1), 일반 건강 지표(SOD, defensin-2)를 제시한 Biomolecules 논문 리뷰입니다.</description>
   </item>
 </channel>
 </rss>

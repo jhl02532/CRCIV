@@ -960,6 +960,7 @@ const publicationsData = [
         "venue": "Journal of Apicultural Research",
         "doi": "10.1080/00218839.2024.2343980",
         "labs": [
+            "SNBL",
             "CRCIV"
         ],
         "category": "Ecology"

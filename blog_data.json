@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": 71,
+      "slug": "trend_2026_HoneyBeeRepellentML",
+      "title": "꿀벌이 싫어하는 냄새를 컴퓨터로 찾다: 머신러닝이 고른 기피 물질, 들판의 꿀벌을 돌려세우다",
+      "title_en": "Finding the Smells Honey Bees Dislike by Computer: Repellents Chosen by Machine Learning Turn Away Bees in the Field",
+      "summary": "UC 리버사이드 연구진이 분자의 3차원 구조로 꿀벌 기피 여부를 예측하는 머신러닝 모델을 만들고 실험실 시험 결과로 다시 학습시켜, 고른 후보들이 실험실 두 선택 시험과 들판 도봉 시험에서 서양꿀벌(Apis mellifera)을 물리치면서 초파리는 쫓지 않음을 보인 eLife(2026) 논문 리뷰입니다.",
+      "summary_en": "A review of an eLife (2026) study by researchers at UC Riverside who built a machine-learning model that predicts honey bee repellency from 3D molecular structure, retrained it with laboratory test results, and showed that the selected candidates repelled Western honey bees (Apis mellifera) in laboratory two-choice assays and field robbing assays without repelling fruit flies.",
+      "category": "Research Trends",
+      "category_ko": "연구 동향",
+      "tags": [
+        "Apis_mellifera",
+        "Machine_Learning",
+        "Insect_Repellent",
+        "Olfactory_Behavior"
+      ],
+      "source": "external",
+      "doi": "10.7554/eLife.104831",
+      "paper_date": "2026-09-23",
+      "date": "2026-12-30",
+      "readTime": "14 min read",
+      "image": "assets/img/blog/trend_2026_HoneyBeeRepellentML.jpg",
+      "link": "post.html?id=trend_2026_HoneyBeeRepellentML",
+      "en": true
+    },
+    {
+      "id": 70,
+      "slug": "trend_2026_AedesReceptorCoexpression",
+      "title": "한 신경세포에 여러 수용체: 이집트숲모기 더듬이 신경 4만 6천 개로 다시 그린 냄새 수용체 지도",
+      "title_en": "Many Receptors in One Neuron: An Odorant Receptor Map of the Dengue Mosquito Redrawn from 46,000 Antennal Neurons",
+      "summary": "미국 프린스턴대학교 McBride 연구팀이 이집트숲모기 암컷 더듬이 신경세포 핵 46,073개의 전사체를 읽어, 후각 신경세포 유형의 절반이 여러 수용체를 함께 발현하지만 거의 모두 같은 가족끼리이고 OR 일부는 여러 신경 유형에 다중 발현됨을 보인 Nature Communications(2026) 논문 리뷰입니다.",
+      "summary_en": "A review of a Nature Communications (2026) study from Carolyn McBride's team at Princeton University that sequenced 46,073 antennal neuron nuclei from female Aedes aegypti and found that half of olfactory neuron subtypes coexpress multiple receptors, almost always from the same family, and that some odorant receptors are multi-expressed across several neuron subtypes.",
+      "category": "Research Trends",
+      "category_ko": "연구 동향",
+      "tags": [
+        "Aedes_aegypti",
+        "Odorant_Receptors",
+        "Single_Nucleus_RNA_seq",
+        "Olfaction"
+      ],
+      "source": "external",
+      "doi": "10.1038/s41467-026-76682-2",
+      "paper_date": "2026-08-15",
+      "date": "2026-12-30",
+      "readTime": "14 min read",
+      "image": "assets/img/blog/trend_2026_AedesReceptorCoexpression.jpg",
+      "link": "post.html?id=trend_2026_AedesReceptorCoexpression",
+      "en": true
+    },
+    {
+      "id": 69,
+      "slug": "review_2024_HoneyBeeGutProbiotics",
+      "title": "꿀벌을 위한 유익균은 꿀벌의 장에서: 국내 꿀벌 장내 세균의 다양성과 프로바이오틱 후보 균주",
+      "title_en": "Probiotics for Honey Bees, from the Honey Bee Gut: Gut Bacterial Diversity of Korean Honey Bees and Candidate Probiotic Strains",
+      "summary": "여러 먹이를 먹인 국내 꿀벌의 장내 세균을 배양 의존적·비의존적 방법으로 조사하고, 분리 균주의 소화 효소·항균·항산화 활성을 평가해 Bacillus subtilis MBLB2796과 B. tequilensis MBLB2834를 꿀벌용 프로바이오틱 후보로 제시한 Journal of Apicultural Research(2024) 논문 리뷰입니다.",
+      "summary_en": "A review of a Journal of Apicultural Research (2024) study that surveyed the gut bacteria of Korean honey bees fed several diets with culture-dependent and culture-independent approaches, evaluated the digestive enzyme, antibacterial and antioxidant activities of the isolated strains, and highlighted Bacillus subtilis MBLB2796 and B. tequilensis MBLB2834 as candidate honey bee probiotics.",
+      "category": "Honey Bees",
+      "category_ko": "꿀벌",
+      "tags": [
+        "Honey_Bee_Gut_Microbiota",
+        "Probiotics",
+        "Bacillus",
+        "Paenibacillus_larvae"
+      ],
+      "source": "paper",
+      "doi": "10.1080/00218839.2024.2343980",
+      "paper_date": "2024-04-26",
+      "date": "2026-12-30",
+      "readTime": "9 min read",
+      "image": "assets/img/blog/review_2024_HoneyBeeGutProbiotics.jpg",
+      "link": "post.html?id=review_2024_HoneyBeeGutProbiotics",
+      "en": true
+    },
+    {
       "id": 68,
       "slug": "review_2026_SoybeanDietField",
       "title": "꽃가루 없는 봄 먹이를 벌통에서 시험하다: 콩 기반 대용 사료 세 가지의 현장 평가",
