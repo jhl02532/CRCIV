@@ -246,6 +246,19 @@
             }
         });
 
+        // 마크다운 표준(CommonMark)은 닫는 ** 바로 앞이 괄호 같은 문장부호이고 뒤에 글자가 붙으면
+        // (예: **구기(proboscis)**는) 굵게로 보지 않아 별표가 그대로 보입니다. 한국어 조사가 붙는 경우가 많아,
+        // 한 줄 안의 **…** 쌍을 마크다운 해석 전에 <strong>으로 바꿉니다(코드 블록은 건드리지 않음).
+        function fixBold(md) {
+            let inCode = false;
+            return md.split('\n').map(line => {
+                if (/^\s*(```|~~~)/.test(line)) { inCode = !inCode; return line; }
+                if (inCode) return line;
+                // 안쪽에 *기울임*이 들어 있어도 되고(***학명*** 포함), 별표 세 개 이상이 이어진 자리에서는 시작하지 않습니다
+                return line.replace(/(?<!\*)\*\*(?!\s)((?:[^*\n]|\*[^*\n]+\*)+?)(?<!\s)\*\*(?!\*)/g, '<strong>$1</strong>');
+            }).join('\n');
+        }
+
         // marked 결과를 innerHTML에 넣기 전에 위험한 요소·속성을 걷어냅니다.
         function sanitizeHtml(html) {
             const tpl = document.createElement('template');
@@ -379,13 +392,13 @@
                         })
                         .then(text => {
                             // 본문 첫 줄의 "# 제목"은 위의 <h1>과 겹치므로 뺍니다
-                            const md = text.replace(/^\uFEFF?\s*#\s[^\n]*\n/, '');
+                            const md = fixBold(text.replace(/^\uFEFF?\s*#\s[^\n]*\n/, ''));
                             let html;
                             if (typeof marked !== 'undefined') {
                                 html = typeof marked.parse === 'function' ? marked.parse(md) : marked(md);
                             } else {
                                 // CDN을 못 불러온 경우: 문단만 나눠 글자 그대로 보여 줍니다
-                                html = md.split(/\n{2,}/).map(p => `<p>${escapeHtml(p).replace(/\n/g, '<br>')}</p>`).join('');
+                                html = md.split(/\n{2,}/).map(p => `<p>${escapeHtml(p.replace(/<\/?strong>/g, '')).replace(/\n/g, '<br>')}</p>`).join('');
                             }
                             // 본문 안의 제목은 <h1> 아래 단계가 되도록 h1 → h2
                             body.innerHTML = sanitizeHtml(html).replace(/<(\/?)h1(\s|>)/gi, '<$1h2$2');
