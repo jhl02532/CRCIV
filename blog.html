@@ -334,7 +334,6 @@
                 blogSub: '곤충 감각인지생리의 최신 연구 동향과 성과를 공유합니다.',
                 blogFullPaper: '논문 원문',
                 blogReadReview: '리뷰 읽기',
-                readTimeFmt: '{n}분 분량',
                 blogEmpty: '등록된 글이 없습니다.',
                 blogAll: '전체',
                 blogMore: '더 보기 ({n}편 남음)',
@@ -354,7 +353,6 @@
                 blogSub: 'We share the latest research trends and achievements in insect sensory neurobiology and physiology.',
                 blogFullPaper: 'Full Paper',
                 blogReadReview: 'Read Review',
-                readTimeFmt: '{n} min read',
                 blogEmpty: 'No posts yet.',
                 blogAll: 'All',
                 blogMore: 'Show more ({n} left)',
@@ -374,11 +372,6 @@
             const isEn = labInfo.currentLang === 'en';
             const showStatus = msg => {
                 container.innerHTML = `<div class="blog-status" role="status">${escapeHtml(msg)}</div>`;
-            };
-            // blog_data의 readTime("10 min read")에서 숫자만 꺼내 현재 언어로 씁니다
-            const readTime = post => {
-                const n = post.readTimeMin || (String(post.readTime || '').match(/\d+/) || [])[0];
-                return n ? t('readTimeFmt').replace('{n}', n) : escapeHtml(post.readTime || '');
             };
             // 내부 글(post.html)과 외부 링크(http)만 허용합니다
             const safeLink = href => /^(https?:\/\/|post\.html\?)/.test(String(href || '')) ? String(href) : '#';
@@ -479,7 +472,6 @@
                             <div class="blog-content">
                                 <div class="blog-meta">
                                     <span><i class="far fa-calendar" aria-hidden="true"></i> <time datetime="${escapeHtml(post.date)}">${escapeHtml(post.date)}</time></span>
-                                    <span><i class="far fa-clock" aria-hidden="true"></i> ${readTime(post)}</span>
                                     ${post.paper_date ? `<span><i class="far fa-file-lines" aria-hidden="true"></i> ${escapeHtml(t('blogPaperYear').replace('{y}', String(post.paper_date).slice(0, 4)))}</span>` : ''}
                                     ${koOnly}
                                 </div>
