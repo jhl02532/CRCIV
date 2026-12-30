@@ -69,6 +69,8 @@ for i, p in enumerate(pubs):
         err(f'{tag}: date 형식 오류 {p["date"]}')
     if not set(p.get('labs') or []) <= {'SNBL', 'CRCIV'} or not p.get('labs'):
         err(f'{tag}: labs 값 오류 {p.get("labs")}')
+    if 'CRCIV' in (p.get('labs') or []) and isinstance(p.get('year'), int) and p['year'] < 2020:
+        err(f'{tag}: 연구소 지정(2020년) 이전 논문에 CRCIV 표시')
     if p.get('category') not in {'Sensory', 'Vector Control', 'Genomics', 'Biosensors', 'Ecology', 'Collaborative'}:
         err(f'{tag}: category 값 오류 {p.get("category")}')
     doi = p.get('doi') or '#'

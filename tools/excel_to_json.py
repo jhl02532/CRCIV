@@ -78,6 +78,8 @@ def parse_excel_date(serial_val):
     except ValueError:
         return str(serial_val)
 
+CRCIV_SINCE = 2020  # 교육부 대학중점연구소 지정 연도: 이 해부터 나온 논문만 연구소(CRCIV) 논문으로 본다
+
 # Query Crossref API to retrieve detailed paper metadata by title
 def fetch_paper_metadata(title):
     print(f"Querying Crossref for: '{title[:60]}...'")
@@ -318,8 +320,14 @@ def process_publications():
         except Exception:
             pass
 
+        # 연구소 논문은 대학중점연구소 지정(2020년) 이후 논문만 싣는다
+        if excel_year < CRCIV_SINCE:
+            continue
+
         # Call Crossref to build metadata
         meta = fetch_paper_metadata(title)
+        if meta and int(meta.get('year') or 0) < CRCIV_SINCE:
+            continue
         if meta:
             updated_pubs.append(meta)
         else:

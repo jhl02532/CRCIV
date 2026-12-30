@@ -2807,22 +2807,9 @@ const publicationsData = [
         "venue": "Journal of Apicultural Science",
         "doi": "10.2478/JAS-2019-0024",
         "labs": [
-            "SNBL",
-            "CRCIV"
+            "SNBL"
         ],
         "category": "Genomics"
-    },
-    {
-        "title": "Transcriptome Analysis and Metabolic Profiling of Lycoris Radiata",
-        "authors": "Park, C. H., Yeo, H. J., Park, Y. E., Baek, S.-A., Kim, J. K., & Park, S. U.",
-        "year": 2019,
-        "date": "2019-08-29",
-        "venue": "Biology",
-        "doi": "10.3390/biology8030063",
-        "labs": [
-            "CRCIV"
-        ],
-        "category": "Collaborative"
     },
     {
         "title": "Characterization and its implication of a novel taste receptor detecting nutrients in the honey bee, *Apis mellifera*",
@@ -2844,8 +2831,7 @@ const publicationsData = [
         "venue": "Journal of Apicultural Research",
         "doi": "10.1080/00218839.2019.1622320",
         "labs": [
-            "SNBL",
-            "CRCIV"
+            "SNBL"
         ],
         "category": "Genomics"
     },
@@ -2862,18 +2848,6 @@ const publicationsData = [
         "category": "Vector Control"
     },
     {
-        "title": "Metabolic Profiling of Nine Mentha Species and Prediction of Their Antioxidant Properties Using Chemometrics",
-        "authors": "Park, Y. J., Baek, S.-A., Choi, Y., Kim, J. K., & Park, S. U.",
-        "year": 2019,
-        "date": "2019-01-11",
-        "venue": "Molecules",
-        "doi": "10.3390/molecules24020258",
-        "labs": [
-            "CRCIV"
-        ],
-        "category": "Collaborative"
-    },
-    {
         "title": "Phylogenetic uniqueness of honeybee *Apis cerana* from the Korean Peninsula inferred from the mitochondrial, nuclear, and morphological data",
         "authors": "Ilyasov, R. A., Park, J., Takahashi, J., & Kwon, H. W.",
         "year": 2018,
@@ -2881,8 +2855,7 @@ const publicationsData = [
         "venue": "Journal of Apicultural Science",
         "doi": "10.2478/JAS-2018-0018",
         "labs": [
-            "SNBL",
-            "CRCIV"
+            "SNBL"
         ],
         "category": "Genomics"
     },
@@ -2894,46 +2867,9 @@ const publicationsData = [
         "venue": "International Journal of Molecular Sciences",
         "doi": "10.3390/ijms19102855",
         "labs": [
-            "SNBL",
-            "CRCIV"
+            "SNBL"
         ],
         "category": "Sensory"
-    },
-    {
-        "title": "Transcriptome Analysis in Chinese Cabbage (Brassica rapa ssp. pekinensis) Provides the Role of Glucosinolate Metabolism in Response to Drought Stress",
-        "authors": "Eom, S., Baek, S.-A., Kim, J., & Hyun, T.",
-        "year": 2018,
-        "date": "2018-05-15",
-        "venue": "Molecules",
-        "doi": "10.3390/molecules23051186",
-        "labs": [
-            "CRCIV"
-        ],
-        "category": "Collaborative"
-    },
-    {
-        "title": "Expression of Carotenoid Biosynthetic Genes and Carotenoid Biosynthesis during Seedling Development of *Momordica charantia*",
-        "authors": "Cuong, D. M., Kim, J. K., Jeon, J., Kim, T. J., Park, J. S., & Park, S. U.",
-        "year": 2018,
-        "date": "2018-03-01",
-        "venue": "Natural Product Communications",
-        "doi": "10.1177/1934578x1801300312",
-        "labs": [
-            "CRCIV"
-        ],
-        "category": "Collaborative"
-    },
-    {
-        "title": "Metabolite Profiling of Peppers of Various Colors Reveals Relationships Between Tocopherol, Carotenoid, and Phytosterol Content",
-        "authors": "Kim, T. J., Choi, J., Kim, K. W., Ahn, S. K., Ha, S., Choi, Y., Park, N. I., & Kim, J. K.",
-        "year": 2017,
-        "date": "2017-11-10",
-        "venue": "Journal of Food Science",
-        "doi": "10.1111/1750-3841.13968",
-        "labs": [
-            "CRCIV"
-        ],
-        "category": "Collaborative"
     },
     {
         "title": "Larvicidal and Nematicidal Activities of 3-Acylbarbituric Acid Analogues against Asian Tiger Mosquito, *Aedes albopictus*, and Pine Wood Nematode, Bursaphelenchus xylophilus",
@@ -2943,22 +2879,9 @@ const publicationsData = [
         "venue": "Molecules",
         "doi": "10.3390/molecules22071196",
         "labs": [
-            "SNBL",
-            "CRCIV"
+            "SNBL"
         ],
         "category": "Vector Control"
-    },
-    {
-        "title": "Accumulation of Carotenoids and Metabolic Profiling in Different Cultivars of Tagetes Flowers",
-        "authors": "Park, Y., Park, S.-Y., Valan Arasu, M., Al-Dhabi, N., Ahn, H.-g., Kim, J., & Park, S.",
-        "year": 2017,
-        "date": "2017-02-18",
-        "venue": "Molecules",
-        "doi": "10.3390/molecules22020313",
-        "labs": [
-            "CRCIV"
-        ],
-        "category": "Collaborative"
     },
     {
         "title": "Identification and expression patterns of two TRPV channel genes in antennae and Johnston's organ of the dengue and Zika virus vector mosquito, *Aedes aegypti*",
@@ -3100,8 +3023,7 @@ const publicationsData = [
         "venue": "Journal of Asia-Pacific Entomology",
         "doi": "10.1016/j.aspen.2014.01.012",
         "labs": [
-            "SNBL",
-            "CRCIV"
+            "SNBL"
         ],
         "category": "Sensory"
     },

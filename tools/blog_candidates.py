@@ -148,6 +148,7 @@ def paper_candidates():
     out.sort(key=lambda x: x['date'], reverse=True)
     # 논문 목록(publications_data.js)에 아직 없는 연구소 논문: 사사 또는 소속이 확인된 것
     missing = [x for x in found.values() if not x['on_site'] and (x['award'] or x['crciv_aff'])
+               and x['date'][:4] >= '2020'  # 대학중점연구소 지정(2020년) 이후 논문만 연구소 논문
                and x['type'] in ('journal-article', None)
                and not re.match(r'(correction|erratum|retraction)', x['title'], re.I)]
     missing.sort(key=lambda x: x['date'], reverse=True)

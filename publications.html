@@ -49,6 +49,17 @@
         [data-theme="dark"] .badge-high-cited { background: rgba(245,158,11,0.15); color: #fcd34d; border-color: rgba(252,211,77,0.35); }
         [data-theme="dark"] .badge-impact { background: rgba(34,197,94,0.15); color: #86efac; border-color: rgba(134,239,172,0.35); }
 
+        .year-filter {
+            display: flex; align-items: center; justify-content: center; gap: 0.6rem;
+            margin: -1rem 0 1.5rem; font-size: 0.95rem; color: var(--text-muted);
+        }
+        .year-filter label { font-weight: 600; }
+        .year-filter select {
+            padding: 0.45rem 2rem 0.45rem 0.9rem; border-radius: 999px;
+            border: 1px solid var(--border-color); background-color: var(--bg-light); color: var(--text-main);
+            font: inherit; cursor: pointer;
+        }
+        .year-filter select:focus-visible { outline: 2px solid var(--accent-color); outline-offset: 2px; }
         .pub-count {
             text-align: center;
             color: var(--text-muted);
@@ -118,6 +129,11 @@
             <button class="filter-btn" aria-pressed="false" data-filter="Collaborative" data-translate="catCollaborative">Other &amp; Interdisciplinary</button>
         </div>
 
+        <div class="year-filter">
+            <label for="year-select" data-translate="yearLabel">연도</label>
+            <select id="year-select"></select>
+        </div>
+
         <p class="pub-count" id="pub-count" aria-live="polite"></p>
 
         <div class="pub-list" id="pub-list">
@@ -144,8 +160,10 @@
                 labBtnSNBL: 'SNBL (감각인지뇌과학연구실)',
                 labBtnCRCIV: 'CRCIV (매개체감염병연구소)',
                 labDescSNBL: 'SNBL(감각인지뇌과학연구실)의 모든 연구 실적입니다.',
-                labDescCRCIV: '매개체감염병연구소(CRCIV) 주도의 대학중점연구소 사업 성과입니다.',
-                pubsEmpty: '해당 분야의 논문이 없습니다.',
+                labDescCRCIV: '2020년 교육부 대학중점연구소 지정 이후 매개체감염병연구소(CRCIV)의 연구 성과입니다.',
+                yearLabel: '연도',
+                yearAll: '전체 연도',
+                pubsEmpty: '선택한 조건에 맞는 논문이 없습니다.',
                 pubInKorean: ''
             },
             en: {
@@ -157,8 +175,10 @@
                 labBtnSNBL: 'SNBL (Sensory Neurobiology Brain Laboratory)',
                 labBtnCRCIV: 'CRCIV (Research Center)',
                 labDescSNBL: 'All research publications of SNBL (Sensory Neurobiology Brain Laboratory).',
-                labDescCRCIV: 'Research outputs of the University Key Research Institute Program led by CRCIV.',
-                pubsEmpty: 'No publications in this category.',
+                labDescCRCIV: 'Research outputs of CRCIV since its designation as a University Key Research Institute by the Ministry of Education in 2020.',
+                yearLabel: 'Year',
+                yearAll: 'All years',
+                pubsEmpty: 'No publications match the selected filters.',
                 pubInKorean: '(in Korean)'
             }
         });
@@ -172,6 +192,21 @@
 
             let currentLab = 'SNBL';
             let currentCat = 'all';
+            let currentYear = 'all';
+            const yearSelect = document.getElementById('year-select');
+
+            // 연도 목록은 선택한 연구실(탭)의 논문 연도로 만든다. 고른 연도가 새 탭에 없으면 전체로 돌린다
+            function buildYearOptions() {
+                const counts = {};
+                publicationsData.filter(p => p.labs && p.labs.includes(currentLab))
+                    .forEach(p => { const y = String(p.year || ''); if (y) counts[y] = (counts[y] || 0) + 1; });
+                const years = Object.keys(counts).sort((a, b) => b - a);
+                if (currentYear !== 'all' && !counts[currentYear]) currentYear = 'all';
+                yearSelect.innerHTML = `<option value="all">${escapeHtml(t('yearAll'))}</option>`
+                    + years.map(y => `<option value="${y}">${y} (${counts[y]})</option>`).join('');
+                yearSelect.value = currentYear;
+            }
+            yearSelect.addEventListener('change', () => { currentYear = yearSelect.value; renderPublications(); });
 
             const catKeys = {
                 'Sensory': 'catSensory', 'Vector Control': 'vectorControl', 'Genomics': 'genomics',
@@ -206,7 +241,8 @@
                 pubList.innerHTML = '';
 
                 const labPubs = publicationsData.filter(pub => pub.labs && pub.labs.includes(currentLab));
-                const filtered = labPubs.filter(pub => currentCat === 'all' || pub.category === currentCat);
+                const filtered = labPubs.filter(pub => (currentCat === 'all' || pub.category === currentCat)
+                    && (currentYear === 'all' || String(pub.year) === currentYear));
 
                 // 최신순: 연도 → 게재일(date, YYYY-MM-DD) 내림차순. 날짜가 없으면 그 해의 맨 뒤.
                 const sortKey = pub => {
@@ -275,6 +311,7 @@
                     setPressed(labBtns, btn);
                     currentLab = btn.dataset.lab;
                     updateLabText();
+                    buildYearOptions();
                     renderPublications();
                 });
             });
@@ -289,6 +326,7 @@
 
             // Initial render
             updateLabText();
+            buildYearOptions();
             renderPublications();
         });
     </script>
