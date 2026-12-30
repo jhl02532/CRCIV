@@ -354,6 +354,8 @@
                     } else if (postMeta.source === 'external') {
                         $('post-author-note').textContent = t('postNoteExternal');
                         $('post-author-note').removeAttribute('data-translate');
+                        // 연구 동향 글은 블로그로 돌아갈 때 연구 동향 섹션을 엽니다
+                        document.querySelectorAll('a[href="blog.html"]').forEach(el => el.setAttribute('href', 'blog.html?section=trends'));
                     }
 
                     // 공유 링크: 글마다 만든 공유 페이지(p/…)를 쓰면 메신저 미리보기에 글 제목·이미지가 나옵니다

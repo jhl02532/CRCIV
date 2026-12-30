@@ -231,6 +231,44 @@
             color: #fff;
         }
         .blog-filter .count { opacity: 0.7; margin-left: 0.25rem; }
+        /* 섹션 탭: 우리 연구 / 연구 동향 */
+        .blog-sections {
+            display: inline-flex;
+            gap: 0.35rem;
+            margin-top: 2.25rem;
+            padding: 0.35rem;
+            border: 1px solid var(--border-color);
+            border-radius: 999px;
+            background: var(--white);
+        }
+        .blog-section-tab {
+            border: 0;
+            background: transparent;
+            color: var(--text-main);
+            border-radius: 999px;
+            padding: 0.7rem 1.6rem;
+            font: inherit;
+            font-size: 1.05rem;
+            font-weight: 700;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+        .blog-section-tab:hover { color: var(--accent-color); }
+        .blog-section-tab[aria-selected="true"] {
+            background: var(--primary-color);
+            color: #fff;
+        }
+        [data-theme="dark"] .blog-section-tab[aria-selected="true"] { background: var(--accent-color); }
+        .blog-section-tab .count { font-weight: 500; opacity: 0.75; margin-left: 0.35rem; font-size: 0.9rem; }
+        .blog-section-desc {
+            margin: 1rem auto 0;
+            max-width: 40rem;
+            color: var(--text-muted);
+            font-size: 0.98rem;
+        }
+        @media (max-width: 480px) {
+            .blog-section-tab { padding: 0.6rem 1.1rem; font-size: 0.98rem; }
+        }
         .blog-more-wrap {
             text-align: center;
             margin: -3rem auto 6rem;
@@ -268,6 +306,8 @@
         <section class="blog-hero">
             <h1 data-translate="blogTitle">논문 리뷰 &amp; 소식</h1>
             <p class="subtitle" data-translate="blogSub">곤충 감각인지생리의 최신 연구 동향과 성과를 공유합니다.</p>
+            <div class="blog-sections" id="blog-sections" role="tablist" aria-label="블로그 섹션"></div>
+            <p class="blog-section-desc" id="blog-section-desc"></p>
             <div class="blog-filters" id="blog-filters" role="group" aria-label="분류별 보기"></div>
         </section>
 
@@ -300,6 +340,11 @@
                 blogMore: '더 보기 ({n}편 남음)',
                 blogPaperYear: '{y}년 논문',
                 blogFilterLabel: '분류별 보기',
+                blogSectionLabel: '블로그 섹션',
+                blogSecOurs: '우리 연구',
+                blogSecTrends: '연구 동향',
+                blogSecOursDesc: '감각인지뇌과학연구실(SNBL)과 매개체감염병연구소가 발표한 논문과 소식을 직접 소개합니다.',
+                blogSecTrendsDesc: '다른 연구진이 발표한 논문 가운데 우리 연구 분야에서 주목할 만한 것을 골라 소개합니다.',
                 koreanOnlyNote: ''
             },
             en: {
@@ -315,6 +360,11 @@
                 blogMore: 'Show more ({n} left)',
                 blogPaperYear: 'Paper from {y}',
                 blogFilterLabel: 'Filter by category',
+                blogSectionLabel: 'Blog sections',
+                blogSecOurs: 'Our Research',
+                blogSecTrends: 'Research Trends',
+                blogSecOursDesc: 'Papers and news from the Sensory Neurobiology Brain Laboratory (SNBL) and CRCIV, introduced by our own team.',
+                blogSecTrendsDesc: 'Notable papers by other research groups in our fields, selected and reviewed by our team.',
                 koreanOnlyNote: 'In Korean'
             }
         });
@@ -345,18 +395,47 @@
                             || String(b.paper_date || '').localeCompare(String(a.paper_date || '')));
                     if (!all.length) { showStatus(t('blogEmpty')); return; }
                     const PAGE = 12;
+                    // 섹션: 우리 연구(연구실 논문·뉴스레터) / 연구 동향(다른 연구진 논문, source "external")
+                    const SECTIONS = {
+                        ours: { label: 'blogSecOurs', desc: 'blogSecOursDesc', test: p => p.source !== 'external' },
+                        trends: { label: 'blogSecTrends', desc: 'blogSecTrendsDesc', test: p => p.source === 'external' }
+                    };
+                    const params = new URLSearchParams(location.search);
+                    let section = SECTIONS[params.get('section')] ? params.get('section') : 'ours';
+                    const inSection = () => all.filter(SECTIONS[section].test);
+                    const sectionsEl = document.getElementById('blog-sections');
+                    sectionsEl.setAttribute('aria-label', t('blogSectionLabel'));
+                    const drawSections = () => {
+                        sectionsEl.innerHTML = Object.entries(SECTIONS).map(([key, s]) =>
+                            `<button type="button" role="tab" class="blog-section-tab" data-section="${key}" aria-selected="${key === section}">${escapeHtml(t(s.label))}<span class="count">${all.filter(s.test).length}</span></button>`).join('');
+                        document.getElementById('blog-section-desc').textContent = t(SECTIONS[section].desc);
+                    };
+                    sectionsEl.addEventListener('click', e => {
+                        const b = e.target.closest('.blog-section-tab');
+                        if (!b || b.dataset.section === section) return;
+                        section = b.dataset.section; current = 'all'; shown = PAGE;
+                        // 주소에 섹션을 남겨 공유할 수 있게 합니다(다른 매개변수는 유지)
+                        const q = new URLSearchParams(location.search);
+                        if (section === 'ours') q.delete('section'); else q.set('section', section);
+                        history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash);
+                        drawSections(); drawFilters(); render();
+                    });
                     let current = 'all', shown = PAGE;
                     const moreBtn = document.getElementById('blog-more');
                     const filters = document.getElementById('blog-filters');
                     filters.setAttribute('aria-label', t('blogFilterLabel'));
-                    const cats = [];
-                    all.forEach(p => { if (p.category_ko && !cats.includes(p.category_ko)) cats.push(p.category_ko); });
+                    const sectionCats = () => {
+                        const cats = [];
+                        inSection().forEach(p => { if (p.category_ko && !cats.includes(p.category_ko)) cats.push(p.category_ko); });
+                        return cats;
+                    };
                     const catLabel = ko => { const p = all.find(x => x.category_ko === ko); return isEn ? (p.category || ko) : ko; };
                     const chip = (key, label, n) => `<button type="button" class="blog-filter" data-cat="${escapeHtml(key)}" aria-pressed="${key === current}">${escapeHtml(label)}<span class="count">${n}</span></button>`;
                     const drawFilters = () => {
+                        const list = inSection(), cats = sectionCats();
                         if (cats.length < 2) { filters.innerHTML = ''; return; }
-                        filters.innerHTML = chip('all', t('blogAll'), all.length)
-                            + cats.map(c => chip(c, catLabel(c), all.filter(p => p.category_ko === c).length)).join('');
+                        filters.innerHTML = chip('all', t('blogAll'), list.length)
+                            + cats.map(c => chip(c, catLabel(c), list.filter(p => p.category_ko === c).length)).join('');
                     };
                     filters.addEventListener('click', e => {
                         const b = e.target.closest('.blog-filter');
@@ -366,8 +445,10 @@
                     });
                     moreBtn.addEventListener('click', () => { shown += PAGE; render(); });
                     const render = () => {
-                    const list = current === 'all' ? all : all.filter(p => p.category_ko === current);
+                    const pool = inSection();
+                    const list = current === 'all' ? pool : pool.filter(p => p.category_ko === current);
                     container.innerHTML = '';
+                    if (!list.length) { showStatus(t('blogEmpty')); moreBtn.hidden = true; return; }
                     const left = list.length - shown;
                     moreBtn.hidden = left <= 0;
                     moreBtn.textContent = t('blogMore').replace('{n}', Math.max(left, 0));
@@ -417,6 +498,7 @@
                         container.appendChild(card);
                     });
                     };
+                    drawSections();
                     drawFilters();
                     render();
                 })
